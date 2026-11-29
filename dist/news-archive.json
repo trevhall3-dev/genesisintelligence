@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T14:25:41.372Z",
-  "count": 65,
+  "updated_at": "2026-11-29T14:32:58.402Z",
+  "count": 66,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,29 @@
     }
   ],
   "items": [
+    {
+      "id": "weekly-genesis-intelligence-issue-004-2026-11-29",
+      "title": "Weekly Genesis Intelligence Briefing — Issue 004 (Nov 22–28, 2026)",
+      "summary": "Genesis at One Year: What Researchers Can Do Now. A Livermore chemistry result, an X-ray experiment at Argonne, who can use the Science Cloud, and a $20 million partnership preview.",
+      "source": "Genesis Intel",
+      "url": "https://genesisintelhub.com/briefings/2026-11-29.html",
+      "source_published_at": "2026-11-29",
+      "gih_added_at": "2026-11-29T14:32:58.402Z",
+      "gih_added_date": "2026-11-29",
+      "date": "2026-11-29",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "kind": "weekly-briefing",
+      "source_method": "editorial-synthesis-of-linked-original-sources",
+      "classification": "Independent editorial briefing",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "briefing_issue": "004",
+      "briefing_period": "November 22–28, 2026",
+      "briefing_teaser": "A Livermore chemistry result, an X-ray experiment at Argonne, who can use the Science Cloud, and a $20 million partnership preview.",
+      "briefing_path": "/briefings/2026-11-29"
+    },
     {
       "id": "sandia-staisys-grid-ai-testing-2026-10-19",
       "title": "Sandia details STAISYS testbed for evaluating grid AI security",
