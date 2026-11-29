@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T01:36:09.477227+00:00",
-  "count": 64,
+  "updated_at": "2026-11-29T14:25:41.372Z",
+  "count": 65,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,54 @@
     }
   ],
   "items": [
+    {
+      "id": "sandia-staisys-grid-ai-testing-2026-10-19",
+      "title": "Sandia details STAISYS testbed for evaluating grid AI security",
+      "url": "https://energy.sandia.gov/news/doe-ceser-and-sandia-advance-scaled-ai-testing-for-critical-infrastructure-security/",
+      "official_source": "https://energy.sandia.gov/news/doe-ceser-and-sandia-advance-scaled-ai-testing-for-critical-infrastructure-security/",
+      "source": "Sandia National Laboratories",
+      "source_published_at": "2026-10-19",
+      "published_at_source": "2026-10-19",
+      "source_date_note": "Sandia published the detailed report October 19; DOE CESER published a shorter follow-up November 16. Reviewed November 27 and added to the news feed November 29.",
+      "gih_added_at": "2026-11-29T14:25:41.372Z",
+      "gih_added_date": "2026-11-29",
+      "date": "2026-11-29",
+      "date_basis": "Actual first addition to the news feed; America/New_York. Review-queue discovery date and original source publication date retained separately.",
+      "discovered_at": "2026-11-27T12:06:21Z",
+      "last_seen": "2026-11-27T12:06:21Z",
+      "discovery_query": "Official DOE/laboratory daily watch; independently investigated AI-FORTS and STAISYS affiliation",
+      "source_method": "editorially-verified-primary-source",
+      "group": "Labs",
+      "category": "Infrastructure",
+      "project": "STAISYS — Scaled Testing for AI Systems / AI-FORTS",
+      "project_ids": [],
+      "participants": [
+        "DOE Office of Cybersecurity, Energy Security, and Emergency Response",
+        "Sandia National Laboratories"
+      ],
+      "summary": "Sandia describes repeatable cyber-physical test environments for grid AI and reports an existing proof-of-concept evaluating an AI-enabled industrial-control intrusion detector. STAISYS combines emulation, threat modeling and statistical testing across operating configurations.",
+      "what_changed": "Provides implementation and proof-of-concept details beyond the earlier AI-FORTS funding announcement; DOE's November 16 follow-up highlights the grid-resilience use case.",
+      "significance": "Tests AI as part of an operational energy system, helping identify vulnerabilities and readiness limits before deployment. No quantitative security-performance gain is established in these reports.",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "affiliation_evidence": "STAISYS is explicitly an AI-FORTS-funded project. CESER's AI-FORTS page states alignment with executive actions including Genesis, but does not establish STAISYS as a Genesis project. No project-specific connection was found in the official reports or the 297-project registry; thematic overlap and Sandia participation were not treated as affiliation.",
+      "evidence_urls": [
+        "https://energy.sandia.gov/news/doe-ceser-and-sandia-advance-scaled-ai-testing-for-critical-infrastructure-security/",
+        "https://www.energy.gov/ceser/articles/ceser-and-sandia-national-laboratory-test-super-intelligence-systems-support-grid",
+        "https://www.energy.gov/ceser/artificial-intelligence-operationally-resilient-technologies-and-systems",
+        "https://energy.sandia.gov/news/multiple-teams-receive-funding-to-protect-energy-infrastructure-against-ai-enabled-threats/"
+      ],
+      "suggested_visible_label": "NOT GENESIS",
+      "review_status": "approved",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "deduplication_note": "Absent from archive and review queue. Preserve the detailed Sandia article as the candidate; DOE's shorter restatement is linked as supporting evidence. No existing AIGM Lite approval is changed.",
+      "kind": "discovery",
+      "review_queue_added_at": "2026-11-27T12:06:21Z",
+      "review_queue_added_date": "2026-11-27",
+      "approved_at": "2026-11-29T14:25:41.372Z"
+    },
     {
       "id": "gmc-platform-rd-partnerships-preview",
       "title": "Genesis consortium previews approximately $20 million for platform R&D partnerships",
