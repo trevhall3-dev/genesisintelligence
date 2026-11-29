@@ -1,0 +1,159 @@
+{
+  "checked_at": "2026-11-29T12:08:26Z",
+  "check_date": "2026-11-29",
+  "display_timezone": "America/New_York",
+  "result": "No new substantive qualifying finding. No article published, promoted or newly queued. Evidence review saved separately from the news feed.",
+  "approved_added_ids": [],
+  "published_items": [],
+  "new_pending_items": [],
+  "comparison": {
+    "prior_review": "review/genesis-watch-2026-11-28.json",
+    "archive_count": 64,
+    "queue_count": 78,
+    "project_registry_count": 297,
+    "challenge_count": 33,
+    "archive_blob": "90687b42bd7d1bb0eb62a6199b4533ac06e73bac",
+    "queue_blob": "c2034f2b595b6fd999939bbd8724a7144572e564",
+    "baseline_publication_commit": "f4435bd518bf04c2e5acd64706914d4e4ab1148d",
+    "existing_added_at_and_source_dates_preserved_across_collector_refreshes": true,
+    "discovery_crosscheck": "November 29 Google News Discovery completed with 0 Add / 0 Review / 0 Published; recorded result matched the latest run. This watch independently searched official sources and evaluated candidates."
+  },
+  "research_scope": {
+    "sources": "DOE official Genesis news and mission resources; recent web searches spanning all 17 national laboratories; targeted primary-source checks of returned candidates and organizational documentation.",
+    "laboratory_domains": [
+      "anl.gov",
+      "bnl.gov",
+      "fnal.gov",
+      "lbl.gov",
+      "llnl.gov",
+      "lanl.gov",
+      "ornl.gov",
+      "pnnl.gov",
+      "sandia.gov",
+      "inl.gov",
+      "ameslab.gov",
+      "netl.doe.gov",
+      "nlr.gov",
+      "nrel.gov",
+      "pppl.gov",
+      "slac.stanford.edu",
+      "srnl.gov",
+      "jlab.org"
+    ],
+    "date_focus": "New or updated coverage since November 26, with older primary documents used to establish provenance and distinguish resurfaced coverage from substantive changes.",
+    "limitations": [
+      "Search-indexing and retrieval limits mean coverage is not exhaustive.",
+      "The repository collector and live source monitor report 10 of 16 configured endpoints reachable; manual official-source web searches supplement this incomplete collector coverage.",
+      "One secondary Yahoo Finance item returned HTTP 429; its full text was not assessed and no publication decision relied on unseen text."
+    ]
+  },
+  "reviewed": [
+    {
+      "project": "Securing U.S. Leadership in Data Centers",
+      "participants": [
+        "U.S. Department of Energy",
+        "Lawrence Berkeley National Laboratory — Center of Expertise for Data Center Energy"
+      ],
+      "official_source": "https://www.energy.gov/undersecretaryforscience/genesis-mission/securing-us-leadership-data-centers",
+      "source_published_at": "unknown",
+      "source_updated_at": "2026-11-27",
+      "classification": "confirmed Genesis",
+      "suggested_visible_label": "",
+      "editorial_status": "skip_no_substantive_change",
+      "what_changed": "The webpage displays a November 27 update date. Its challenge, AI solution, justification and national-impact text match the official challenge catalog; no new award, result or milestone was established.",
+      "affiliation_evidence": "Explicit official DOE Genesis challenge page, corroborated by the official challenge catalog, PDF page 13. Existing repository challenge official-challenge-09 already records this challenge.",
+      "evidence_urls": [
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/securing-us-leadership-data-centers",
+        "https://www.energy.gov/documents/genesis-mission-national-science-technology-challenges"
+      ],
+      "significance": "An update timestamp alone does not justify a new news entry."
+    },
+    {
+      "project": "Oklo / NVIDIA / Los Alamos nuclear-fuel validation collaboration",
+      "participants": [
+        "Oklo",
+        "NVIDIA",
+        "Los Alamos National Laboratory"
+      ],
+      "lead_url": "https://www.tokenpost.com/news/business/64277",
+      "lead_publication_date": "2026-11-28",
+      "official_source": "https://oklo.com/newsroom/oklo-nvidia-and-los-alamos-national-laboratory-collaborate-to-advance-nuclear-fuel-validation-at",
+      "source_published_at": "2026-04-23",
+      "classification": "confirmed Genesis",
+      "suggested_visible_label": "",
+      "editorial_status": "skip_no_new_substantive_development",
+      "what_changed": "The November 28 secondary story revisits the April 23 collaboration. It supplies no new validated fuel-research result, deployment milestone or changed collaboration terms. Its added commercial-fuel context does not establish an advance in this Genesis work.",
+      "affiliation_evidence": "Oklo's original organizational announcement explicitly names Genesis support. Its September prospectus independently documents the April NVIDIA/LANL collaboration as Genesis-related and describes a separate May connection to INL's verified Prometheus platform.",
+      "evidence_urls": [
+        "https://oklo.com/newsroom/oklo-nvidia-and-los-alamos-national-laboratory-collaborate-to-advance-nuclear-fuel-validation-at",
+        "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001849056/b862e4f6-5250-47fd-aa57-d5fb9bb6196d.pdf",
+        "https://www.tokenpost.com/news/business/64277"
+      ],
+      "significance": "Historical collaboration is documented; resurfaced coverage does not establish a new material finding for this watch. No claim that lab participation alone establishes affiliation.",
+      "deduplication_note": "No matching article was found in the current feed or queue. This is an editorial freshness/substance decision, not suppression based solely on shared topic."
+    },
+    {
+      "project": "Genesis Mission Platform R&D Partnerships Program",
+      "official_source": "https://genesismissionconsortium.org/",
+      "source_published_at": "unknown",
+      "classification": "confirmed Genesis",
+      "suggested_visible_label": "",
+      "editorial_status": "already_archived",
+      "what_changed": "No substantive change from November 28 verification. Program remains Coming Soon; approximately $20 million is prospective with anticipated release Q1 FY27.",
+      "existing_record_id": "gmc-platform-rd-partnerships-preview",
+      "existing_gih_added_at": "2026-11-28T12:05:42Z"
+    },
+    {
+      "project": "ORNL postdoctoral recruitment — AI for quantum computing",
+      "official_source": "https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-AI-for-Quantum-Computing-TN-37830/1446358300/",
+      "source_published_at": "2026-11-28",
+      "classification": "Genesis link not confirmed",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "skip_quality_threshold",
+      "affiliation_evidence": "Posting references the Learning Systems Group and Quantum Science Center, but no project-specific Genesis connection was established. ORNL employment alone was not treated as evidence.",
+      "reason": "Routine hiring notice, not a material research or program milestone; not eligible for the approval queue."
+    }
+  ],
+  "existing_pending_items": [
+    {
+      "id": "sandia-staisys-grid-ai-testing-2026-10-19",
+      "editorial_status": "pending_user_approval",
+      "gih_added_at": "2026-11-27T12:06:21Z",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "action": "Unchanged; no approval inferred and no promotion."
+    }
+  ],
+  "approved_exception": "AIGM Lite remains approved and displayed as GENESIS LINK NOT CONFIRMED. No approval requested again.",
+  "implementation_audit": {
+    "live_url": "https://genesisintelhub.com/",
+    "live_count": 64,
+    "live_default_sort": "Newest first",
+    "live_first_title": "Genesis consortium previews approximately $20 million for platform R&D partnerships",
+    "live_first_date_display": "Added to Genesis Intel Nov 28, 2026 · Published Date unavailable",
+    "live_first_has_affiliation_badge": false,
+    "live_second_date_display": "Added to Genesis Intel Nov 27, 2026 · Published Nov 18, 2026",
+    "stitch_maggie": {
+      "gih_added_at": "2026-11-10T13:37:21Z",
+      "gih_added_date": "2026-11-10",
+      "source_published_at": "2026-11-04",
+      "live_display": "Added to Genesis Intel Nov 10, 2026 · Published Nov 4, 2026",
+      "verified": true
+    },
+    "timezone_check": "Lux retains 2026-11-17T02:58:59Z and displays November 16 in America/New_York.",
+    "unconfirmed_label": "GENESIS LINK NOT CONFIRMED",
+    "exact_unconfirmed_label_verified": true,
+    "unified_feed_retained": true,
+    "frontend_review": "Current app uses gih_added_at as primary newest-first sort key, derives displayed addition date in America/New_York, and labels source publication separately.",
+    "refresh_validation": "Compared all 64 current archive records with the November 28 publication commit: existing added-at, added-date and source-publication fields are preserved. No routine-check timestamps were assigned.",
+    "known_gap": {
+      "legacy_records_without_added_at": 33,
+      "note": "33 historical records still lack added-at. Full historical date compliance is not claimed; no dates were fabricated."
+    },
+    "database_observation": "Live health now reports 64 archived D1 articles, matching the 64-item live feed, and displays D1 synchronized. This resolves the previously observed count mismatch; no direct D1 row-level inspection or write was performed in this run.",
+    "feed_write_performed": false,
+    "queue_write_performed": false,
+    "database_write_performed": false,
+    "code_changes": []
+  },
+  "notification": "No new qualifying news; retain run history without a new-item alert."
+}
