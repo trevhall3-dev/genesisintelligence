@@ -295,6 +295,27 @@ def collect(channel):
         raise ValueError("No first-party source reachable; archive preserved")
     return list(all_items.values()),source_status
 
+
+def queued_additions():
+    """Read first-addition evidence before a collector promotes a queued URL."""
+    records={}
+    for path in (Path("review/science-discoveries.json"),Path("review/google-discoveries.json")):
+        if not path.exists():continue
+        for item in json.loads(path.read_text(encoding="utf-8")).get("candidates",[]):
+            if item.get("url"):records.setdefault(normurl(item["url"]),[]).append(item)
+    return records
+
+def earliest_queued_addition(items):
+    """Return an evidenced timestamp; unresolved legacy queue dates need review."""
+    dated=[]
+    for item in items:
+        try:
+            instant=datetime.fromisoformat(item["gih_added_at"].replace("Z","+00:00"))
+            if instant.tzinfo is None:return None
+        except (KeyError,TypeError,ValueError):return None
+        dated.append((instant,item))
+    return min(dated,key=lambda pair:pair[0])[1] if dated else None
+
 def merge(channel,found,source_status):
     old=json.loads(ARCHIVE.read_text(encoding="utf-8")) if ARCHIVE.exists() else {"items":[]}
     records={}
@@ -303,9 +324,24 @@ def merge(channel,found,source_status):
         if not u.startswith("https://") or urlparse(u).hostname in ("news.google.com","www.google.com"):continue
         records[normurl(u)]=d
     added_at=datetime.now(timezone.utc)
+    queued=queued_additions()
     for d in found:
         key=normurl(d["url"])
         previous=records.get(key)
+        incoming_published_at=d.get("source_published_at") or d.get("date") or "unknown"
+        queued_matches=queued.get(key,[])
+        if not previous and queued_matches:
+            queued_item=earliest_queued_addition(queued_matches)
+            if queued_item is None:
+                print("First repository addition needs history recovery; retaining in review:",key)
+                continue
+            approved=next((item for item in queued_matches if item.get("publication_approved") is True),None)
+            if approved is None:
+                print("Queued candidate has not been approved; retaining in review:",key)
+                continue
+            previous={**approved,"gih_added_at":queued_item["gih_added_at"],
+                      "gih_added_date":queued_item.get("gih_added_date"),
+                      "date_basis":"First repository addition to editorial review queue, preserved on feed promotion; America/New_York. Source publication date retained separately."}
         if previous and previous.get("project_ids") and not d.get("project_ids"):
             d["project_ids"]=previous["project_ids"]
         # A restored source must not overwrite reviewed summaries or affiliation labels.
@@ -317,14 +353,15 @@ def merge(channel,found,source_status):
             for field in ("gih_added_at","gih_added_date","date_basis"):
                 if field in previous:
                     d[field]=previous[field]
-            d["source_published_at"]=previous.get("source_published_at") or d.get("source_published_at") or d.get("date") or "unknown"
+            prior_published_at=previous.get("source_published_at")
+            d["source_published_at"]=prior_published_at if prior_published_at and prior_published_at!="unknown" else incoming_published_at
             if previous.get("gih_added_at"):
                 instant=datetime.fromisoformat(previous["gih_added_at"].replace("Z","+00:00"))
                 d["gih_added_date"]=instant.astimezone(ZoneInfo("America/New_York")).date().isoformat()
             if d.get("gih_added_date"):
                 d["date"]=d["gih_added_date"]
         else:
-            d["source_published_at"]=d.get("source_published_at") or d.get("date") or "unknown"
+            d["source_published_at"]=incoming_published_at
             d["gih_added_at"]=added_at.isoformat()
             d["gih_added_date"]=added_at.astimezone(ZoneInfo("America/New_York")).date().isoformat()
             d["date"]=d["gih_added_date"]
