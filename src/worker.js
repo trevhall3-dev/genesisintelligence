@@ -68,6 +68,8 @@ async function archivedDocument(env){
 }
 async function syncNews(env){
  const db=env.DB,doc=await archivedDocument(env),hash=await digest(JSON.stringify(doc.items));
+ // Reconcile an earlier documented first addition, but never bump it on refresh or promotion.
+ await sendBatches(db,doc.items.filter(i=>i.gih_added_at||i.gih_added_date).map(i=>db.prepare("INSERT INTO news_editorial(url,gih_added_at,gih_added_date) VALUES(?,?,?) ON CONFLICT(url) DO UPDATE SET gih_added_at=excluded.gih_added_at,gih_added_date=excluded.gih_added_date WHERE COALESCE(julianday(excluded.gih_added_at),julianday(excluded.gih_added_date)) IS NOT NULL AND (COALESCE(julianday(news_editorial.gih_added_at),julianday(news_editorial.gih_added_date)) IS NULL OR COALESCE(julianday(excluded.gih_added_at),julianday(excluded.gih_added_date)) < COALESCE(julianday(news_editorial.gih_added_at),julianday(news_editorial.gih_added_date)))").bind(i.url,i.gih_added_at||null,i.gih_added_date||null)));
  if(hash===await previousHash(db,"news"))return {changed:false,count:doc.items.length};
  const inserts=[];
  for(const item of doc.items){
@@ -75,7 +77,6 @@ async function syncNews(env){
   inserts.push(db.prepare("INSERT INTO news(id,title,summary,source,url,published_at,category,source_group) VALUES(?,?,?,?,?,?,?,?) ON CONFLICT(url) DO UPDATE SET title=excluded.title,summary=excluded.summary,source=excluded.source,published_at=excluded.published_at,category=excluded.category,source_group=excluded.source_group").bind(id,item.title,String(item.summary||"").slice(0,480),item.source||group,item.url,item.source_published_at||item.date||"",item.category||"National challenges",group));
  }
  await sendBatches(db,inserts);
- await sendBatches(db,doc.items.filter(i=>i.gih_added_at||i.gih_added_date).map(i=>db.prepare("INSERT INTO news_editorial(url,gih_added_at,gih_added_date) VALUES(?,?,?) ON CONFLICT(url) DO NOTHING").bind(i.url,i.gih_added_at||null,i.gih_added_date||null)));
  // Preserve project identities found within official publisher article bodies by the
  // rotating project watchlist collector. These are provisional article links only.
  const knownIds=new Set((await db.prepare("SELECT id FROM projects LIMIT 1400").all()).results.map(x=>x.id));
