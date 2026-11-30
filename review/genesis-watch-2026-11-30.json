@@ -1,0 +1,264 @@
+{
+  "checked_at": "2026-11-30T12:23:22Z",
+  "check_date": "2026-11-30",
+  "display_timezone": "America/New_York",
+  "result": "No new substantive qualifying finding. No article added, promoted or newly queued by this watch. Corrected existing date/label regressions and repaired first-addition handling in collectors and database import code.",
+  "approved_added_ids": [],
+  "published_items": [],
+  "new_pending_items": [],
+  "comparison": {
+    "prior_review": "review/genesis-watch-2026-11-29.json",
+    "archive_count": 66,
+    "queue_count": 78,
+    "project_registry_count": 297,
+    "challenge_count": 33,
+    "archive_baseline_blob": "c743947f1fd6167d2a661d3ebc2e80cf846c25a0",
+    "queue_baseline_blob": "fc160cd29f3ec136a7fa66191d457acf58cfb4da",
+    "archive_verified_blob": "ee07a6e92a3855d67b0a58ebf1ab7379894f5451",
+    "queue_verified_blob": "60413963fc2d38f320cf8923730d96b1c5206f7d",
+    "changed_archive_record_ids": [
+      "sandia-staisys-grid-ai-testing-2026-10-19",
+      null,
+      null,
+      null
+    ],
+    "changed_queue_record_ids": [
+      "sandia-staisys-grid-ai-testing-2026-10-19"
+    ],
+    "other_65_archive_records_unchanged": false,
+    "change_since_prior_watch": "The user approved and published STAISYS on November 29; Weekly Briefing Issue 004 was also added November 29. Both existing additions and STAISYS approval were retained.",
+    "crosscheck_limit": "Current archive and review queue were read in full. GitHub code searches for the LLNL podcast URL, July background URL and MatGym returned no results, but code-search indexing was not treated as exhaustive."
+  },
+  "research_scope": {
+    "sources": "DOE official Genesis news and mission resources; recent web searches spanning all 17 national laboratories; primary-source review of returned leads and organizational documentation.",
+    "laboratory_domains": [
+      "anl.gov",
+      "bnl.gov",
+      "fnal.gov",
+      "lbl.gov",
+      "llnl.gov",
+      "lanl.gov",
+      "ornl.gov",
+      "pnnl.gov",
+      "sandia.gov",
+      "inl.gov",
+      "ameslab.gov",
+      "netl.doe.gov",
+      "nlr.gov",
+      "nrel.gov",
+      "pppl.gov",
+      "slac.stanford.edu",
+      "srnl.gov",
+      "jlab.org"
+    ],
+    "date_focus": "November 29–30 and recent changes since the previous review, with older documents examined for affiliation evidence and substantive novelty.",
+    "limitations": [
+      "Search-indexing and retrieval limits mean coverage is not exhaustive.",
+      "The configured repository collector and live source monitor report 10 of 16 endpoints reachable. Official-source web searches supplemented incomplete collector coverage.",
+      "Collector failures persisted for ALCF, Argonne, Berkeley Lab, the older LANL news path, Caltech and Stanford.",
+      "review/google-discoveries.json was not present at the checked repository path. The Google discovery script exists; no active production Google search credential or execution was inferred."
+    ]
+  },
+  "reviewed": [
+    {
+      "project": "Genesis Mission Platform R&D Partnerships Program",
+      "participants": [
+        "Genesis Mission Consortium",
+        "RTI International / TechWerx"
+      ],
+      "official_source": "https://genesismissionconsortium.org/",
+      "source_published_at": "unknown",
+      "classification": "confirmed Genesis",
+      "suggested_visible_label": "",
+      "editorial_status": "already_archived",
+      "what_changed": "No substantive change established from the existing November 28 preview; the prospective funding program remains Coming Soon.",
+      "significance": "No new award or application opening was verified.",
+      "affiliation_evidence": "Official Genesis Mission Consortium program page; previously verified and archived.",
+      "evidence_urls": [
+        "https://genesismissionconsortium.org/"
+      ],
+      "existing_record_id": "gmc-platform-rd-partnerships-preview",
+      "existing_gih_added_at": "2026-11-28T12:05:42Z"
+    },
+    {
+      "project": "LLNL autonomous experimentation — MatGym and ARMOR",
+      "participants": [
+        "Lawrence Livermore National Laboratory",
+        "Aldair Gongora",
+        "Chris Spadaccini",
+        "Brian Giera"
+      ],
+      "title": "Big Ideas Lab explores the rise of autonomous laboratories at LLNL",
+      "official_source": "https://www.llnl.gov/article/55216/big-ideas-lab-explores-rise-autonomous-laboratories-llnl",
+      "source_published_at": "2026-11-10",
+      "classification": "Genesis link not confirmed",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "skip_quality_threshold",
+      "what_changed": "A podcast overview describes adaptive experimentation and human oversight. It does not establish a new validated research result or deployment milestone for this review.",
+      "significance": "Relevant scientific-AI background, but the qualitative overview does not meet the material-research threshold for a new alert.",
+      "affiliation_evidence": "The July project account identifies ARMOR/APEX as LDRD-supported and describes broad Genesis alignment. The November Genesis review documents related manufacturing workflows, but neither establishes MatGym or ARMOR as a Genesis project. Shared personnel and lab affiliation were not treated as sufficient.",
+      "evidence_urls": [
+        "https://www.llnl.gov/article/55216/big-ideas-lab-explores-rise-autonomous-laboratories-llnl",
+        "https://www.llnl.gov/article/54736/how-llnl-using-ai-robotics-automation-accelerate-advanced-manufacturing",
+        "https://www.llnl.gov/article/55306/national-security-scientific-discovery-llnl-advances-genesis-mission-its-first-year",
+        "https://www.llnl.gov/article/54711/llnl-selected-lead-10-projects-under-does-genesis-mission",
+        "https://people.llnl.gov/gongora1"
+      ],
+      "deduplication_note": "No matching current feed/queue record was found. This is an editorial substance decision, not deletion or suppression based solely on shared topic. The July account was retained as background evidence; the podcast was assessed separately."
+    },
+    {
+      "project": "Orbital AI data-center economics",
+      "lead_url": "https://www.universetoday.com/articles/can-orbital-ai-data-centers-ever-beat-earth-on-price",
+      "source_published_at": "2026-11-29",
+      "classification": "irrelevant",
+      "editorial_status": "excluded_scope",
+      "what_changed": "A secondary article discusses orbital computing economics.",
+      "affiliation_evidence": "The examined story centers on NASA/JPL research; ORNL appears as a Frontier image credit, not documented project participation. No DOE/laboratory research role or Genesis connection was established.",
+      "evidence_urls": [
+        "https://www.universetoday.com/articles/can-orbital-ai-data-centers-ever-beat-earth-on-price"
+      ],
+      "significance": "Does not qualify for this DOE/laboratory research watch."
+    },
+    {
+      "project": "Oklo / NVIDIA / Los Alamos nuclear-fuel validation collaboration",
+      "lead_url": "https://www.tokenpost.com/news/business/64277",
+      "lead_publication_date": "2026-11-28",
+      "official_source": "https://oklo.com/newsroom/oklo-nvidia-and-los-alamos-national-laboratory-collaborate-to-advance-nuclear-fuel-validation-at",
+      "source_published_at": "2026-04-23",
+      "classification": "confirmed Genesis",
+      "suggested_visible_label": "",
+      "editorial_status": "previously_reviewed_no_new_development",
+      "what_changed": "The same secondary lead reviewed November 29 resurfaced; no new substantive development was established.",
+      "significance": "No new alert warranted.",
+      "affiliation_evidence": "Prior review independently verified the original announcement and organizational filing. That evidence was retained; laboratory participation alone was not used.",
+      "evidence_urls": [
+        "https://oklo.com/newsroom/oklo-nvidia-and-los-alamos-national-laboratory-collaborate-to-advance-nuclear-fuel-validation-at",
+        "https://www.tokenpost.com/news/business/64277"
+      ],
+      "prior_evidence_record": "review/genesis-watch-2026-11-29.json"
+    }
+  ],
+  "approvals": {
+    "staisys": "Already approved and feed-published November 29. Approval and publication retained; no repeat approval requested.",
+    "aigm_lite": "Already approved; exact GENESIS LINK NOT CONFIRMED label verified live. No repeat approval requested."
+  },
+  "implementation_audit": {
+    "live_url": "https://genesisintelhub.com/",
+    "live_count": 66,
+    "live_default_sort": "Newest first",
+    "live_top_rows": [
+      {
+        "title": "Weekly Genesis Intelligence Briefing — Issue 004 (Nov 22–28, 2026)",
+        "gih_date": "2026-11-29",
+        "source_published_at": "2026-11-29"
+      },
+      {
+        "title": "Genesis consortium previews approximately $20 million for platform R&D partnerships",
+        "gih_date": "2026-11-28",
+        "source_published_at": "unknown"
+      },
+      {
+        "title": "Sandia details STAISYS testbed for evaluating grid AI security",
+        "gih_date": "2026-11-27",
+        "source_published_at": "2026-10-19",
+        "label": "GENESIS LINK NOT CONFIRMED"
+      },
+      {
+        "title": "INL launches Arco GPU supercomputer to support Genesis nuclear research",
+        "gih_date": "2026-11-27",
+        "source_published_at": "2026-11-18"
+      }
+    ],
+    "staisys_correction": {
+      "original_queue_evidence_ref": "4fae06e14a2a3806aa955fb472e6271b672eef35",
+      "original_queue_evidence_path": "review/science-discoveries.json",
+      "erroneous_promoted_gih_added_at": "2026-11-29T14:25:41.372Z",
+      "restored_gih_added_at": "2026-11-27T12:06:21Z",
+      "gih_added_date": "2026-11-27",
+      "source_published_at": "2026-10-19",
+      "approved_at": "2026-11-29T14:25:41.372Z",
+      "feed_published_at": "2026-11-29T14:25:41.372Z",
+      "live_display": "Added to Genesis Intel Nov 27, 2026 · Published Oct 19, 2026 GENESIS LINK NOT CONFIRMED",
+      "write_verified": true,
+      "live_verified": true
+    },
+    "stitch_maggie": {
+      "gih_added_at": "2026-11-10T13:37:21Z",
+      "gih_added_date": "2026-11-10",
+      "source_published_at": "2026-11-04",
+      "live_display": "Added to Genesis Intel Nov 10, 2026 · Published Nov 4, 2026",
+      "verified": true
+    },
+    "exact_unconfirmed_label": "GENESIS LINK NOT CONFIRMED",
+    "exact_label_verified_live": true,
+    "confirmed_articles_without_badge_verified": true,
+    "unified_feed_retained": true,
+    "date_preservation": "Restored one documented first-addition timestamp after promotion; no other article was bumped by this review. Source publication dates remain separate.",
+    "database_import_fix": "news_editorial reconciliation now accepts only earlier valid documented addition dates and runs before the unchanged-source-hash early return.",
+    "database_observation": "Live health reports 66 archived articles and D1 synchronized. This is count/health evidence only; the STAISYS D1 row's corrected timestamp was not directly verified.",
+    "direct_database_write_performed": false,
+    "database_row_correction_verified": false,
+    "collector_fixes": [
+      "Science and Google discovery assign persistent gih_added_at per new record and America/New_York gih_added_date, with separate source_published_at.",
+      "Collector refreshes preserve existing addition timestamps. Discovery checks other queues and the archive before re-adding the same URL, ignoring fragments.",
+      "Feed promotion reuses the earliest documented queue addition and preserves approved editorial metadata. Unapproved queued items remain in review.",
+      "Queued legacy items without a reliable first-addition timestamp remain in review until history recovery; no refresh timestamp is substituted.",
+      "Repository queue ordering prioritizes GIH added-at, with existing discovery-date fallback only for legacy records."
+    ],
+    "verification": [
+      "Exact GitHub readbacks for all seven modified files.",
+      "JavaScript syntax checks passed for app and Worker.",
+      "SQLite tests passed for restoring an earlier documented date, resisting refresh/promotion bumps, retaining older date-only evidence, and rejecting invalid corrections.",
+      "Frontend function checks passed for America/New_York date boundaries, added-at ordering, and exact affiliation badge output.",
+      "Offline collector tests passed for new timestamps, New York midnight conversion, repeated refreshes, cross-queue/archive duplicate URLs, approval gating, earliest-date promotion, preserved source dates, and no invented legacy dates.",
+      "Collector network responses were mocked and unused network/parser imports stubbed for offline date tests; no production collection run was triggered.",
+      "The actual live dashboard showed the corrected order, dates, badge text and 66-record count."
+    ],
+    "known_gaps": {
+      "legacy_archive_records_without_gih_added_at": 33,
+      "legacy_science_candidates_without_gih_added_at": 77,
+      "history_recovery_required": true,
+      "note": "No historical addition times were fabricated. Full historical compliance, row-level D1 repair, and a subsequent production run of the changed collectors are not claimed."
+    },
+    "feed_metadata_write_performed": true,
+    "queue_metadata_write_performed": true,
+    "code_changes": [
+      {
+        "path": "src/worker.js",
+        "commit_sha": "0eb8e55441debc8c6a3e3841d2c50e092806f3ee",
+        "content_sha": "3caaff3a72fddf14c8f4f5a1ffee49d46dbfbd7c"
+      },
+      {
+        "path": "dist/app.js",
+        "commit_sha": "9ca023dbd8f68515eb989eacdbc4e3e4676d0460",
+        "content_sha": "12279f12213f477dc9eaf6adcf32bd1eb4c7c01f"
+      },
+      {
+        "path": "dist/news-archive.json",
+        "commit_sha": "3a475d41aabe3b683654e6bd280ccda475bec023",
+        "content_sha": "ee07a6e92a3855d67b0a58ebf1ab7379894f5451"
+      },
+      {
+        "path": "review/science-discoveries.json",
+        "commit_sha": "f04fa10dbda015b5b3eb8311b44946c19b201ae7",
+        "content_sha": "60413963fc2d38f320cf8923730d96b1c5206f7d"
+      },
+      {
+        "path": "scripts/science_discovery.py",
+        "commit_sha": "1ccb59befb861c9cbe0043a3a1fe3f98ba2b974d",
+        "content_sha": "8db38442b41fc159733585e540f835066efb588e"
+      },
+      {
+        "path": "scripts/google_discovery.py",
+        "commit_sha": "9b02e654f7d0e9fd05a153652754406bbb5f9ad8",
+        "content_sha": "4cb1fd080915bc3259a1f27649ea36d3533994e8"
+      },
+      {
+        "path": "scripts/collect_genesis_news.py",
+        "commit_sha": "0877bda2ae84bfd8fac92b7c1bbee10a012f6bf8",
+        "content_sha": "fecc8f51e28e67b8e96ce5634a1a32689847c5cd"
+      }
+    ]
+  },
+  "notification": "No new qualifying news; retain review history without a new-item alert."
+}
