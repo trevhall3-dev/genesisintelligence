@@ -13,6 +13,7 @@ import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path("dist")
 OUT = pathlib.Path("review/science-discoveries.json")
@@ -44,8 +45,19 @@ def search_terms():
                 terms.append(term)
     return terms[:8] or ["machine learning materials", "machine learning fusion", "scientific foundation models"]
 
+
+def repository_urls():
+    """Avoid re-adding a URL already held by another queue or the news archive."""
+    urls=set()
+    for path in (pathlib.Path("dist/news-archive.json"),pathlib.Path("review/science-discoveries.json"),pathlib.Path("review/google-discoveries.json")):
+        if not path.exists():continue
+        doc=json.loads(path.read_text(encoding="utf-8"))
+        urls.update(urllib.parse.urldefrag(item["url"])[0] for item in doc.get("items",doc.get("candidates",[])) if item.get("url"))
+    return urls
+
 def main():
     now = dt.datetime.now(dt.timezone.utc).isoformat()
+    known_urls = repository_urls()
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
     by_url = {x["url"]: x for x in old.get("candidates", []) if x.get("url")}
     terms = search_terms()
@@ -67,6 +79,10 @@ def main():
             if url in by_url:
                 by_url[url]["last_seen"] = now
                 continue
+            if urllib.parse.urldefrag(url)[0] in known_urls:
+                continue
+            added_at = dt.datetime.now(dt.timezone.utc)
+            added_date = added_at.astimezone(ZoneInfo("America/New_York")).date().isoformat()
             by_url[url] = {
                 "id": hashlib.sha256(url.encode()).hexdigest()[:20],
                 "url": url,
@@ -74,6 +90,11 @@ def main():
                 "abstract_unverified": " ".join((entry.findtext(ATOM + "summary") or "").split())[:750],
                 "source": "arXiv",
                 "published_at_source": entry.findtext(ATOM + "published"),
+                "source_published_at": entry.findtext(ATOM + "published") or "unknown",
+                "gih_added_at": added_at.isoformat(),
+                "gih_added_date": added_date,
+                "date": added_date,
+                "date_basis": "Actual first repository addition to editorial review queue; America/New_York. Preserve on feed promotion; source publication date retained separately.",
                 "discovery_query": term,
                 "discovered_at": now,
                 "last_seen": now,
@@ -85,7 +106,7 @@ def main():
         if idx < len(terms) - 1:
             time.sleep(3)
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps({"updated_at": now, "policy": "Preprints are unreviewed discovery leads, not verified Genesis projects. Confirm source, date, affiliation and relevance before approval; never publish automatically.", "queries": terms, "candidates": sorted(by_url.values(), key=lambda x: x.get("discovered_at", ""), reverse=True)[:1500]}, indent=2) + "\n")
+    OUT.write_text(json.dumps({"updated_at": now, "policy": "Preprints are unreviewed discovery leads, not verified Genesis projects. Confirm source, date, affiliation and relevance before approval; never publish automatically.", "queries": terms, "candidates": sorted(by_url.values(), key=lambda x: x.get("gih_added_at") or x.get("gih_added_date") or x.get("discovered_at", ""), reverse=True)[:1500]}, indent=2) + "\n")
     print("Pending science candidates:", len(by_url))
 if __name__ == "__main__":
     main()
