@@ -17,15 +17,12 @@
     "archive_verified_blob": "ee07a6e92a3855d67b0a58ebf1ab7379894f5451",
     "queue_verified_blob": "60413963fc2d38f320cf8923730d96b1c5206f7d",
     "changed_archive_record_ids": [
-      "sandia-staisys-grid-ai-testing-2026-10-19",
-      null,
-      null,
-      null
+      "sandia-staisys-grid-ai-testing-2026-10-19"
     ],
     "changed_queue_record_ids": [
       "sandia-staisys-grid-ai-testing-2026-10-19"
     ],
-    "other_65_archive_records_unchanged": false,
+    "other_65_archive_records_unchanged": true,
     "change_since_prior_watch": "The user approved and published STAISYS on November 29; Weekly Briefing Issue 004 was also added November 29. Both existing additions and STAISYS approval were retained.",
     "crosscheck_limit": "Current archive and review queue were read in full. GitHub code searches for the LLNL podcast URL, July background URL and MatGym returned no results, but code-search indexing was not treated as exhaustive."
   },
