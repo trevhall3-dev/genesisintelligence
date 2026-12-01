@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T03:07:19.218520+00:00",
-  "count": 66,
+  "updated_at": "2026-12-01T12:08:56Z",
+  "count": 68,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,104 @@
     }
   ],
   "items": [
+    {
+      "date": "2026-12-01",
+      "gih_added_at": "2026-12-01T12:08:56Z",
+      "gih_added_date": "2026-12-01",
+      "date_basis": "Actual first repository addition; America/New_York. Source publication date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-01T12:08:56Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "project_ids": [],
+      "id": "anl-madsci-autonomous-labs-2026-11-30",
+      "title": "MADSci connects robots, instruments and data for autonomous laboratories",
+      "source": "Argonne National Laboratory",
+      "group": "Labs",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Data"
+      ],
+      "url": "https://www.anl.gov/article/from-robots-to-reactors-madsci-is-the-engine-powering-tomorrows-autonomous-labs",
+      "official_source": "https://www.anl.gov/article/from-robots-to-reactors-madsci-is-the-engine-powering-tomorrows-autonomous-labs",
+      "source_published_at": "2026-11-30",
+      "project": "MADSci — Modular Autonomous Discovery for Science; documented connection through PoLARIS",
+      "participants": [
+        "Argonne National Laboratory / Rapid Prototyping Laboratory",
+        "University of Chicago",
+        "Northwestern University",
+        "Ryan Lewis",
+        "Ian Foster",
+        "Noah Paulson"
+      ],
+      "summary": "Argonne details MADSci's coordination of laboratory equipment, experiments and data, including biological workflows. The open-source software is a documented component of PoLARIS, part of NSF's Genesis Mission contribution.",
+      "what_changed": "New implementation and use-case reporting about existing software; not a new software release.",
+      "significance": "Reusable coordination tools can reduce laboratory integration work and support reproducible autonomous experiments.",
+      "affiliation_evidence": "Argonne's October 14 PoLARIS announcement explicitly names MADSci as a component. It identifies PoLARIS with NSF's PCL Test Bed initiative; NSF's July 22 announcement explicitly identifies those investments as a core Genesis Mission contribution. This confirms a documented project connection, not a separate DOE Genesis award to MADSci.",
+      "evidence_urls": [
+        "https://www.anl.gov/article/from-robots-to-reactors-madsci-is-the-engine-powering-tomorrows-autonomous-labs",
+        "https://www.anl.gov/article/national-science-foundation-awards-20m-for-an-aidriven-network-for-softmaterials-discovery",
+        "https://www.nsf.gov/tip/updates/nsf-announces-400m-investment-new-national-network-ai",
+        "https://joss.theoj.org/papers/10.21105/joss.09416",
+        "https://rpl.cels.anl.gov/"
+      ],
+      "deduplication_note": "No matching URL or substantially identical report in the current archive/review queue. Existing Argonne Genesis and inference-service stories concern different systems and demonstrations; retain this distinct software account.",
+      "editorial_note": "JOSS dates the underlying software paper March 6, 2026. November 30 is the Argonne article publication date."
+    },
+    {
+      "date": "2026-12-01",
+      "gih_added_at": "2026-12-01T12:08:56Z",
+      "gih_added_date": "2026-12-01",
+      "date_basis": "Actual first repository addition; America/New_York. Source publication date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-01T12:08:56Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "project_ids": [],
+      "id": "mit-gil-genesis-open-models-2026-11-30",
+      "title": "Gil urges university–laboratory collaboration on open scientific AI models at MIT",
+      "source": "MIT News / MIT.nano",
+      "group": "Partners",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "Data",
+        "Infrastructure"
+      ],
+      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+      "official_source": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+      "source_published_at": "2026-11-30",
+      "project": "Genesis Mission — open scientific models and research infrastructure",
+      "participants": [
+        "U.S. Department of Energy",
+        "Darío Gil",
+        "MIT / MIT.nano",
+        "Anantha Chandrakasan",
+        "Vladimir Bulović"
+      ],
+      "summary": "MIT reports Gil's call for national laboratories and universities to develop adaptable scientific AI models and shared datasets, supported by computing and domain expertise. The report also emphasizes training scientists who combine disciplinary knowledge with AI.",
+      "what_changed": "Distinct Nano Summit coverage adds university and shared-facility perspectives; it announces no new model release or funding award.",
+      "significance": "Clarifies the scientific community's proposed role in developing Genesis capabilities.",
+      "affiliation_evidence": "MIT directly reports Gil discussing the Genesis Mission. DOE's official Genesis Open Models Initiative announcement independently establishes the relevant program.",
+      "evidence_urls": [
+        "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+        "https://www.energy.gov/undersecretaryforscience/articles/us-department-energy-launches-genesis-open-models-initiative"
+      ],
+      "deduplication_note": "Separate event reporting from the archived AIP and FedScoop interviews and August DOE initiative announcement. Preserve the different institutional perspective; a secondary Superpower Daily summary adds no independently verified reporting and is not separately added.",
+      "editorial_note": "November 30 is the source article's publication date; no summit event date is inferred."
+    },
     {
       "id": "weekly-genesis-intelligence-issue-004-2026-11-29",
       "title": "Weekly Genesis Intelligence Briefing — Issue 004 (Nov 22–28, 2026)",
