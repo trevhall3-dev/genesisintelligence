@@ -1,0 +1,285 @@
+{
+  "checked_at": "2026-12-01T12:13:52Z",
+  "check_date": "2026-12-01",
+  "display_timezone": "America/New_York",
+  "result": "Two verified Genesis-related articles published and verified live; one relevant PNNL-coauthored perspective saved for user approval. Five newly collected research leads were classified out of scope without deletion.",
+  "published_items": [
+    {
+      "id": "anl-madsci-autonomous-labs-2026-11-30",
+      "title": "MADSci connects robots, instruments and data for autonomous laboratories",
+      "url": "https://www.anl.gov/article/from-robots-to-reactors-madsci-is-the-engine-powering-tomorrows-autonomous-labs",
+      "source_published_at": "2026-11-30",
+      "gih_added_at": "2026-12-01T12:08:56Z",
+      "gih_added_date": "2026-12-01",
+      "classification": "confirmed Genesis",
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "full_metadata_record": "dist/news-archive.json",
+      "live_verified": true
+    },
+    {
+      "id": "mit-gil-genesis-open-models-2026-11-30",
+      "title": "Gil urges university–laboratory collaboration on open scientific AI models at MIT",
+      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+      "source_published_at": "2026-11-30",
+      "gih_added_at": "2026-12-01T12:08:56Z",
+      "gih_added_date": "2026-12-01",
+      "classification": "confirmed Genesis",
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "full_metadata_record": "dist/news-archive.json",
+      "live_verified": true
+    }
+  ],
+  "new_pending_items": [
+    {
+      "id": "pnnl-kalinin-autonomy-rewards-workflows-2026-11-20",
+      "title": "PNNL-coauthored perspective sets out design principles for autonomous laboratories",
+      "url": "https://www.nature.com/articles/s42256-026-01339-0",
+      "source_published_at": "2026-11-20",
+      "gih_added_at": "2026-12-01T12:09:43Z",
+      "gih_added_date": "2026-12-01",
+      "classification": "Genesis link not confirmed",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending_user_approval",
+      "full_metadata_record": "review/science-discoveries.json",
+      "publication_approved": false,
+      "feed_published": false
+    }
+  ],
+  "metadata_note": "Each full record contains project, participants, original publisher, official source, what changed, significance, affiliation evidence and URLs, label, editorial status and separate dates.",
+  "comparison": {
+    "prior_review": "review/genesis-watch-2026-11-30.json",
+    "archive_before": 66,
+    "archive_after": 68,
+    "queue_before": 83,
+    "queue_after": 84,
+    "project_registry_count": 297,
+    "current_archive_blob": "abf73fa1d13c0739c4b1c7957949cef68455166d",
+    "current_queue_blob": "e4d8177e4b786c2b20db44601cde42c3d08f2fbb",
+    "all_existing_archive_records_unchanged": true,
+    "existing_archive_dates_preserved": true,
+    "existing_queue_dates_preserved": true,
+    "overnight_refresh_date_comparison": {
+      "archive_changed_date_ids": [],
+      "queue_changed_date_ids": []
+    },
+    "duplicate_handling": "Both published stories and the queued perspective were compared with current feed/queue records. Distinct subject coverage and institutional perspectives were retained; no existing articles were removed.",
+    "derivative_summary_not_added": {
+      "url": "https://superpowerdaily.com/posts/dar-o-gil-urges-open-ai-models-and-shared-data-for-federal-science-mission",
+      "source_published_at": "2026-11-30",
+      "reason": "Secondary summary of the MIT report without independently verified additional reporting."
+    }
+  },
+  "affiliation_verification": {
+    "madsci": {
+      "conclusion": "confirmed Genesis",
+      "basis": "Documented use in PoLARIS, an NSF PCL Test Bed project. NSF explicitly identifies the PCL investments as a core contribution to Genesis. This is a documented project connection, not an assertion of a separate DOE award.",
+      "evidence_urls": [
+        "https://www.anl.gov/article/national-science-foundation-awards-20m-for-an-aidriven-network-for-softmaterials-discovery",
+        "https://www.nsf.gov/tip/updates/nsf-announces-400m-investment-new-national-network-ai",
+        "https://joss.theoj.org/papers/10.21105/joss.09416",
+        "https://rpl.cels.anl.gov/"
+      ],
+      "background_documents_only": "The older PoLARIS announcement and JOSS paper were used to verify this current article; neither was represented as a new December award or software release.",
+      "not_used_as_affiliation": "Laboratory participation, adjacent homepage links and generic thematic overlap."
+    },
+    "mit_gil": {
+      "conclusion": "confirmed Genesis",
+      "evidence_urls": [
+        "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+        "https://www.energy.gov/undersecretaryforscience/articles/us-department-energy-launches-genesis-open-models-initiative"
+      ],
+      "basis": "The university's direct report explicitly concerns Genesis; DOE independently documents the relevant open-model program."
+    },
+    "autonomy_perspective": {
+      "conclusion": "Genesis link not confirmed",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s42256-026-01339-0",
+        "https://doi.org/10.26434/chemrxiv.10002018/v1",
+        "https://www.pnnl.gov/publications/accelerating-materials-discovery-ai",
+        "https://www.pnnl.gov/news-media/autonomy-accelerates-science-national-scale"
+      ],
+      "basis": "Primary publisher metadata confirms PNNL coauthorship; project-specific Genesis linkage was not established. General PNNL autonomous-science participation is insufficient.",
+      "access_limit": "Direct Nature full-text retrieval and individual NSF award pages were inaccessible. Publisher-indexed abstract, affiliations, acknowledgements and publication metadata, plus the author preprint and official PNNL organizational context, were examined. No empirical performance result was inferred."
+    }
+  },
+  "research_scope": {
+    "sources": "Official DOE mission/news resources; recent searches covering all 17 national laboratories; primary project, institutional and research-publication documents.",
+    "laboratory_domains": [
+      "anl.gov",
+      "bnl.gov",
+      "fnal.gov",
+      "lbl.gov",
+      "llnl.gov",
+      "lanl.gov",
+      "ornl.gov",
+      "pnnl.gov",
+      "sandia.gov",
+      "inl.gov",
+      "ameslab.gov",
+      "netl.doe.gov",
+      "nlr.gov",
+      "nrel.gov",
+      "pppl.gov",
+      "slac.stanford.edu",
+      "srnl.gov",
+      "jlab.org"
+    ],
+    "date_focus": "Announcements and substantive new coverage since the previous watch, including November 30 and December 1. Older official documents used for affiliation verification.",
+    "coverage_limit": "Search indexing is not exhaustive. The configured source monitor remains 10/16 reachable; independent official-source web searches supplemented the collector.",
+    "unchanged_source_urls": [
+      "https://www.energy.gov/undersecretaryforscience/genesis-mission/listings/genesis-mission-news",
+      "https://genesismissionconsortium.org/"
+    ],
+    "other_leads": [
+      {
+        "url": "https://www6.slac.stanford.edu/news/2026-11-30-slac-team-reports-first-direct-measurement-shortest-ever-high-energy-x-ray-pulses",
+        "source_published_at": "2026-11-30",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "reason": "A physical X-ray measurement advance; no AI/SI research role or project-specific Genesis connection established. National-lab publication alone was not enough."
+      },
+      {
+        "url": "https://inl.gov/feature-story/inl-brings-national-partners-together-to-secure-advanced-reactors/",
+        "source_published_at": "2026-11-30",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "reason": "Report of an August nuclear-cybersecurity summit and future priorities; no material AI/SI result or documented Genesis project link established."
+      },
+      {
+        "url": "https://www.anl.gov/mcs/article/exploiting-heterogeneous-computing-systems-for-scalability-and-energy-efficiency",
+        "source_published_at": "2026-11-30",
+        "editorial_status": "not_qualified_insufficient_verification",
+        "reason": "Official search excerpt describes a journal special issue; full article retrieval failed. No publication decision relied on unseen content."
+      },
+      {
+        "url": "https://www.energy.gov/science/ber/articles/repurposing-plastic-waste-engineered-bacteria-make-industrial-precursors",
+        "source_published_at": "2026-11-30",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "reason": "Biochemical upcycling research; no AI/SI or documented Genesis role established in the reviewed official description."
+      }
+    ]
+  },
+  "screened_existing_queue_items": [
+    {
+      "id": "3f1c9e9454c9da9bd1aa",
+      "classification": "irrelevant",
+      "editorial_status": "excluded_scope",
+      "reason": "NTT Social Informatics Laboratories software-security study; no DOE/laboratory participation or project-specific Genesis connection established.",
+      "evidence_urls": [
+        "https://arxiv.org/html/2611.31744v2"
+      ],
+      "action": "Record retained; approval remains false; first-addition and source-publication dates unchanged."
+    },
+    {
+      "id": "b64bbc679f762bc89467",
+      "classification": "irrelevant",
+      "editorial_status": "excluded_scope",
+      "reason": "Penetration-testing study lists institutions in China, Hong Kong and Australia; no DOE/laboratory participation or Genesis project connection established.",
+      "evidence_urls": [
+        "https://arxiv.org/html/2611.35039v1"
+      ],
+      "action": "Record retained; approval remains false; first-addition and source-publication dates unchanged."
+    },
+    {
+      "id": "7127b994a83c61208b95",
+      "classification": "irrelevant",
+      "editorial_status": "excluded_scope",
+      "reason": "HKUST/HKUST(GZ) model-inference study; no DOE/laboratory participation or Genesis project connection established.",
+      "evidence_urls": [
+        "https://arxiv.org/html/2611.34010v2"
+      ],
+      "action": "Record retained; approval remains false; first-addition and source-publication dates unchanged."
+    },
+    {
+      "id": "aa553dd77e3452da5a9e",
+      "classification": "irrelevant",
+      "editorial_status": "excluded_scope",
+      "reason": "Georgia State University / Johns Hopkins Applied Physics Laboratory solar-weather study. These are not DOE national laboratories; no Genesis project connection established.",
+      "evidence_urls": [
+        "https://arxiv.org/pdf/2611.36675v1"
+      ],
+      "action": "Record retained; approval remains false; first-addition and source-publication dates unchanged."
+    },
+    {
+      "id": "d3fd556afada295be69e",
+      "classification": "irrelevant",
+      "editorial_status": "excluded_scope",
+      "reason": "Chinese Academy of Sciences and Beijing Jiaotong University software-security study; no DOE/laboratory participation or Genesis project connection established.",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.37035v1"
+      ],
+      "action": "Record retained; approval remains false; first-addition and source-publication dates unchanged."
+    }
+  ],
+  "approvals_preserved": {
+    "aigm_lite": "Previously approved November 5 Sandia article remains published with GENESIS LINK NOT CONFIRMED; no approval requested again.",
+    "staisys": "November 29 approval retained; first repository addition remains November 27, with October 19 source publication."
+  },
+  "implementation_audit": {
+    "live_url": "https://genesisintelhub.com/",
+    "live_count": 68,
+    "live_default_sort": "Newest first",
+    "live_top_rows": [
+      {
+        "id": "anl-madsci-autonomous-labs-2026-11-30",
+        "title": "MADSci connects robots, instruments and data for autonomous laboratories",
+        "displayed_dates": "Added to Genesis Intel Dec 1, 2026 · Published Nov 30, 2026",
+        "has_affiliation_badge": false
+      },
+      {
+        "id": "mit-gil-genesis-open-models-2026-11-30",
+        "title": "Gil urges university–laboratory collaboration on open scientific AI models at MIT",
+        "displayed_dates": "Added to Genesis Intel Dec 1, 2026 · Published Nov 30, 2026",
+        "has_affiliation_badge": false
+      }
+    ],
+    "stitch_maggie": {
+      "gih_added_at": "2026-11-10T13:37:21Z",
+      "gih_added_date": "2026-11-10",
+      "source_published_at": "2026-11-04",
+      "live_display": "Added to Genesis Intel Nov 10, 2026 · Published Nov 4, 2026",
+      "verified": true
+    },
+    "exact_unconfirmed_label": "GENESIS LINK NOT CONFIRMED",
+    "exact_label_verified_live_on_existing_articles": true,
+    "one_unified_feed": true,
+    "no_separate_doe_ai_si_category": true,
+    "automated_additions_observed": "Five November 30 science-collector additions carry persistent GIH added-at timestamps, America/New_York dates and separate source publication dates. Their timestamps were retained during today's editorial screening.",
+    "refresh_preservation_observed": "All pre-existing archive and queue date fields matched the November 30 review snapshot after intervening collector refreshes.",
+    "frontend_blob": "12279f12213f477dc9eaf6adcf32bd1eb4c7c01f",
+    "worker_blob": "3caaff3a72fddf14c8f4f5a1ffee49d46dbfbd7c",
+    "code_changes_this_run": [],
+    "database_observation": {
+      "health_article_count": 66,
+      "live_feed_count": 68,
+      "health_label": "D1 synchronized",
+      "interpretation": "The health label does not verify import of today's two additions. Database synchronization is unverified; a count mismatch remains.",
+      "direct_database_write_performed": false,
+      "row_level_date_verification": false
+    },
+    "known_gaps": {
+      "archive_records_without_gih_added_at": 33,
+      "science_candidates_without_gih_added_at": 77,
+      "note": "Legacy timestamps still require repository-history recovery; none fabricated."
+    },
+    "writes": [
+      {
+        "path": "dist/news-archive.json",
+        "commit_sha": "8504b3a43100959833be5c5d90fd09803fa12f55",
+        "content_sha": "abf73fa1d13c0739c4b1c7957949cef68455166d",
+        "exact_readback": true,
+        "live_verified": true
+      },
+      {
+        "path": "review/science-discoveries.json",
+        "commit_sha": "0e113a248a054f25e81d3258a1ca1b2055503fb0",
+        "content_sha": "e4d8177e4b786c2b20db44601cde42c3d08f2fbb",
+        "exact_readback": true
+      }
+    ]
+  },
+  "notification": "Notify about the two published articles and one newly queued significant perspective; do not ask again about previously approved Sandia articles."
+}
