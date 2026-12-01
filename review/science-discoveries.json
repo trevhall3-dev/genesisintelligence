@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T23:38:32.554596+00:00",
+  "updated_at": "2026-12-01T12:09:43Z",
   "policy": "Preprints are unreviewed discovery leads, not verified Genesis projects. Confirm source, date, affiliation and relevance before approval; never publish automatically.",
   "queries": [
     "finding root causes",
@@ -12,6 +12,55 @@
     "recentering microelectronics america"
   ],
   "candidates": [
+    {
+      "id": "pnnl-kalinin-autonomy-rewards-workflows-2026-11-20",
+      "title": "PNNL-coauthored perspective sets out design principles for autonomous laboratories",
+      "url": "https://www.nature.com/articles/s42256-026-01339-0",
+      "official_source": "https://www.nature.com/articles/s42256-026-01339-0",
+      "source": "Nature Machine Intelligence",
+      "group": "Partners",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "Infrastructure"
+      ],
+      "source_published_at": "2026-11-20",
+      "published_at_source": "2026-11-20",
+      "gih_added_at": "2026-12-01T12:09:43Z",
+      "gih_added_date": "2026-12-01",
+      "date": "2026-12-01",
+      "date_basis": "Actual first repository addition to editorial review queue; America/New_York. Preserve on feed promotion; source publication date retained separately.",
+      "discovered_at": "2026-12-01T12:09:43Z",
+      "last_seen": "2026-12-01T12:09:43Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "project": "Laboratory autonomy — reward functions and executable workflows",
+      "participants": [
+        "Sergei V. Kalinin — University of Tennessee / Pacific Northwest National Laboratory",
+        "University of Tennessee coauthors",
+        "Timur Bazhirov — Mat3ra.com"
+      ],
+      "summary": "A peer-reviewed perspective proposes cost-aware information gathering, hypotheses translated into executable experimental actions, and explicit reward design for autonomous laboratories. It offers design principles rather than a demonstrated performance improvement.",
+      "what_changed": "The November 20 journal publication develops a practical framework for connecting AI planning with physical experiments; newly reviewed for GIH on December 1.",
+      "significance": "Addresses the gap between language-based planning and reliable instrument execution, relevant to scientific-AI laboratory design.",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "affiliation_evidence": "The publisher lists Kalinin's PNNL affiliation and NSF support; PNNL independently documents his joint appointment. No project-specific Genesis linkage was verified in the paper metadata, acknowledgements, mission searches or project registry. PNNL's broader Genesis autonomy work does not establish this paper's affiliation.",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s42256-026-01339-0",
+        "https://doi.org/10.26434/chemrxiv.10002018/v1",
+        "https://www.pnnl.gov/publications/accelerating-materials-discovery-ai",
+        "https://www.pnnl.gov/news-media/autonomy-accelerates-science-national-scale"
+      ],
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "review_status": "pending_user_approval",
+      "editorial_status": "pending_user_approval",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "deduplication_note": "No matching paper or substantially identical article was found in the current archive or queue. Different from the existing PNNL alloy-discovery study and campaign announcements.",
+      "verification_limit": "Publisher-indexed abstract, author affiliations, acknowledgements and publication metadata were available; direct full-text retrieval failed. Individual NSF award pages were inaccessible. No full-text experimental claim is made."
+    },
     {
       "id": "3f1c9e9454c9da9bd1aa",
       "url": "https://arxiv.org/abs/2611.31744v2",
@@ -27,10 +76,18 @@
       "discovery_query": "finding root causes",
       "discovered_at": "2026-11-30T23:38:32.554596+00:00",
       "last_seen": "2026-11-30T23:38:32.554596+00:00",
-      "classification": "unclassified",
-      "review_status": "pending",
+      "classification": "irrelevant",
+      "review_status": "reviewed_out_of_scope",
       "verified_genesis_affiliation": false,
-      "publication_approved": false
+      "publication_approved": false,
+      "editorial_status": "excluded_scope",
+      "reviewed_at": "2026-12-01T12:09:43Z",
+      "affiliation_evidence": "NTT Social Informatics Laboratories software-security study; no DOE/laboratory participation or project-specific Genesis connection established.",
+      "evidence_urls": [
+        "https://arxiv.org/html/2611.31744v2"
+      ],
+      "editorial_note": "Keyword discovery lead screened against primary author affiliations; outside the DOE/laboratory or verified Genesis scope.",
+      "suggested_visible_label": ""
     },
     {
       "id": "b64bbc679f762bc89467",
@@ -47,10 +104,18 @@
       "discovery_query": "finding root causes",
       "discovered_at": "2026-11-30T23:38:32.554596+00:00",
       "last_seen": "2026-11-30T23:38:32.554596+00:00",
-      "classification": "unclassified",
-      "review_status": "pending",
+      "classification": "irrelevant",
+      "review_status": "reviewed_out_of_scope",
       "verified_genesis_affiliation": false,
-      "publication_approved": false
+      "publication_approved": false,
+      "editorial_status": "excluded_scope",
+      "reviewed_at": "2026-12-01T12:09:43Z",
+      "affiliation_evidence": "Penetration-testing study lists institutions in China, Hong Kong and Australia; no DOE/laboratory participation or Genesis project connection established.",
+      "evidence_urls": [
+        "https://arxiv.org/html/2611.35039v1"
+      ],
+      "editorial_note": "Keyword discovery lead screened against primary author affiliations; outside the DOE/laboratory or verified Genesis scope.",
+      "suggested_visible_label": ""
     },
     {
       "id": "7127b994a83c61208b95",
@@ -67,10 +132,18 @@
       "discovery_query": "finding root causes",
       "discovered_at": "2026-11-30T23:38:32.554596+00:00",
       "last_seen": "2026-11-30T23:38:32.554596+00:00",
-      "classification": "unclassified",
-      "review_status": "pending",
+      "classification": "irrelevant",
+      "review_status": "reviewed_out_of_scope",
       "verified_genesis_affiliation": false,
-      "publication_approved": false
+      "publication_approved": false,
+      "editorial_status": "excluded_scope",
+      "reviewed_at": "2026-12-01T12:09:43Z",
+      "affiliation_evidence": "HKUST/HKUST(GZ) model-inference study; no DOE/laboratory participation or Genesis project connection established.",
+      "evidence_urls": [
+        "https://arxiv.org/html/2611.34010v2"
+      ],
+      "editorial_note": "Keyword discovery lead screened against primary author affiliations; outside the DOE/laboratory or verified Genesis scope.",
+      "suggested_visible_label": ""
     },
     {
       "id": "aa553dd77e3452da5a9e",
@@ -87,10 +160,18 @@
       "discovery_query": "finding root causes",
       "discovered_at": "2026-11-30T23:38:32.554596+00:00",
       "last_seen": "2026-11-30T23:38:32.554596+00:00",
-      "classification": "unclassified",
-      "review_status": "pending",
+      "classification": "irrelevant",
+      "review_status": "reviewed_out_of_scope",
       "verified_genesis_affiliation": false,
-      "publication_approved": false
+      "publication_approved": false,
+      "editorial_status": "excluded_scope",
+      "reviewed_at": "2026-12-01T12:09:43Z",
+      "affiliation_evidence": "Georgia State University / Johns Hopkins Applied Physics Laboratory solar-weather study. These are not DOE national laboratories; no Genesis project connection established.",
+      "evidence_urls": [
+        "https://arxiv.org/pdf/2611.36675v1"
+      ],
+      "editorial_note": "Keyword discovery lead screened against primary author affiliations; outside the DOE/laboratory or verified Genesis scope.",
+      "suggested_visible_label": ""
     },
     {
       "id": "d3fd556afada295be69e",
@@ -107,10 +188,18 @@
       "discovery_query": "finding root causes",
       "discovered_at": "2026-11-30T23:38:32.554596+00:00",
       "last_seen": "2026-11-30T23:38:32.554596+00:00",
-      "classification": "unclassified",
-      "review_status": "pending",
+      "classification": "irrelevant",
+      "review_status": "reviewed_out_of_scope",
       "verified_genesis_affiliation": false,
-      "publication_approved": false
+      "publication_approved": false,
+      "editorial_status": "excluded_scope",
+      "reviewed_at": "2026-12-01T12:09:43Z",
+      "affiliation_evidence": "Chinese Academy of Sciences and Beijing Jiaotong University software-security study; no DOE/laboratory participation or Genesis project connection established.",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.37035v1"
+      ],
+      "editorial_note": "Keyword discovery lead screened against primary author affiliations; outside the DOE/laboratory or verified Genesis scope.",
+      "suggested_visible_label": ""
     },
     {
       "id": "sandia-staisys-grid-ai-testing-2026-10-19",
@@ -131,7 +220,7 @@
       "source_method": "editorially-verified-primary-source",
       "group": "Labs",
       "category": "Infrastructure",
-      "project": "STAISYS \u2014 Scaled Testing for AI Systems / AI-FORTS",
+      "project": "STAISYS — Scaled Testing for AI Systems / AI-FORTS",
       "project_ids": [],
       "participants": [
         "DOE Office of Cybersecurity, Energy Security, and Emergency Response",
@@ -238,7 +327,7 @@
       "id": "ff091e75db301b0a9d4d",
       "url": "https://arxiv.org/abs/2611.27179v1",
       "title": "Inject, Encode, Navigate: Feature-Wise Time Injection for Rectified Flow with Bidirectional Feature Encoding",
-      "abstract_unverified": "Vision-model-based robotic navigation has gained increasing popularity, yet existing approaches still struggle to deliver effective and efficient navigation performance, \\textit{e.g.}, diffusion-based policies that require costly iterative denoising. In this work, we propose three improvements to bridge these gaps. First, we adopt a rectified flow framework to reduce the required inference steps to one while achieving comparable or even superior performance. Second, we leverage a bidirectional Mamba-based visual encoder that employs selective state-space modeling to more effectively capture bidirectional temporal dependencies across observation frames, even with longer input sequences. Most importantly, we find that na\u00efvely combining these ",
+      "abstract_unverified": "Vision-model-based robotic navigation has gained increasing popularity, yet existing approaches still struggle to deliver effective and efficient navigation performance, \\textit{e.g.}, diffusion-based policies that require costly iterative denoising. In this work, we propose three improvements to bridge these gaps. First, we adopt a rectified flow framework to reduce the required inference steps to one while achieving comparable or even superior performance. Second, we leverage a bidirectional Mamba-based visual encoder that employs selective state-space modeling to more effectively capture bidirectional temporal dependencies across observation frames, even with longer input sequences. Most importantly, we find that naïvely combining these ",
       "source": "arXiv",
       "published_at_source": "2026-11-20T06:10:09Z",
       "discovery_query": "finding root causes",
@@ -373,7 +462,7 @@
       "id": "ff846a0b256155fb3378",
       "url": "https://arxiv.org/abs/2611.18700v1",
       "title": "Optical Appearances and Multiple Lensed Rings of Self-Interacting Boson Stars with a Double-Well Potential",
-      "abstract_unverified": "As horizon-scale imaging opens a new era of strong-field gravity tests, self-interacting boson stars have emerged as compelling dark matter candidates and natural black hole mimickers. We systematically investigate the optical appearances and multiple lensed rings of such horizonless objects illuminated by a geometrically thin accretion disk. To overcome the severe numerical stiffness caused by the slowly decaying scalar tail, we introduce a robust hybrid metric reconstruction framework---seamlessly bridging an interior 6-parameter Pad\u00e9 approximant to the exact exterior Schwarzschild spacetime via a globally $C^2$-continuous cubic spline. This ensures high-precision ray-tracing across the entire domain. For the adopted double-well potential",
+      "abstract_unverified": "As horizon-scale imaging opens a new era of strong-field gravity tests, self-interacting boson stars have emerged as compelling dark matter candidates and natural black hole mimickers. We systematically investigate the optical appearances and multiple lensed rings of such horizonless objects illuminated by a geometrically thin accretion disk. To overcome the severe numerical stiffness caused by the slowly decaying scalar tail, we introduce a robust hybrid metric reconstruction framework---seamlessly bridging an interior 6-parameter Padé approximant to the exact exterior Schwarzschild spacetime via a globally $C^2$-continuous cubic spline. This ensures high-precision ray-tracing across the entire domain. For the adopted double-well potential",
       "source": "arXiv",
       "published_at_source": "2026-11-05T13:48:51Z",
       "discovery_query": "finding root causes",
@@ -643,7 +732,7 @@
       "id": "4f47f18dbf9fb50e3f1b",
       "url": "https://arxiv.org/abs/2610.30624v1",
       "title": "Robust M-Estimation for Spliced Power-Law Models Under Cusp-Type Non-Regularity",
-      "abstract_unverified": "Statistical modeling of heavy-tailed data with bounded or finite body behaviour often relies on composite or spliced distributions characterized by structural thresholds. Because the probability density function features a sharp directional shift (a cusp) at the join point, the classical log-likelihood function exhibits a discontinuity in its first derivative, causing standard Cram\u00e9r-Rao regularity conditions and maximum likelihood frameworks to break down. To overcome this non-regularity, we develop a robust, log-transformed asymmetric Huber M-estimation framework for the structural threshold, coupled with conditional shape maximum likelihood estimators. We derive a closed-form parameter-balancing condition that analytically guarantees Fis",
+      "abstract_unverified": "Statistical modeling of heavy-tailed data with bounded or finite body behaviour often relies on composite or spliced distributions characterized by structural thresholds. Because the probability density function features a sharp directional shift (a cusp) at the join point, the classical log-likelihood function exhibits a discontinuity in its first derivative, causing standard Cramér-Rao regularity conditions and maximum likelihood frameworks to break down. To overcome this non-regularity, we develop a robust, log-transformed asymmetric Huber M-estimation framework for the structural threshold, coupled with conditional shape maximum likelihood estimators. We derive a closed-form parameter-balancing condition that analytically guarantees Fis",
       "source": "arXiv",
       "published_at_source": "2026-10-22T02:38:39Z",
       "discovery_query": "finding root causes",
@@ -733,7 +822,7 @@
       "id": "788bc37391ebbb0ff364",
       "url": "https://arxiv.org/abs/2610.20436v2",
       "title": "LAO+: Focused, Multi-Replica Accelerated Orthogonal Sampling for Robust Binding Free Energy Predictions",
-      "abstract_unverified": "We introduce Lambda-ABF-OPES+ ($\\text{LAO+}$), a multi-replica framework for absolute binding free energy (ABFE) calculations that accelerates both the alchemical transformation and the slow ``orthogonal'' motions coupled to it. At the core of $\\text{LAO+}$ is a partitioned $\u03bb$-dynamics scheme that concentrates sampling on the abrupt rehydration of the binding pocket, the main bottleneck of ligand decoupling, while Hamiltonian replica exchange relays configurations along the entire alchemical path. This drives a fourfold gain in convergence speed for the rate-limiting leg over our previous $\\text{LAO}$ method, which was itself up to ninefold faster than Lambda-ABF, an overall gain of up to $\\sim$36-fold. Applied to 28 protein--ligand comple",
+      "abstract_unverified": "We introduce Lambda-ABF-OPES+ ($\\text{LAO+}$), a multi-replica framework for absolute binding free energy (ABFE) calculations that accelerates both the alchemical transformation and the slow ``orthogonal'' motions coupled to it. At the core of $\\text{LAO+}$ is a partitioned $λ$-dynamics scheme that concentrates sampling on the abrupt rehydration of the binding pocket, the main bottleneck of ligand decoupling, while Hamiltonian replica exchange relays configurations along the entire alchemical path. This drives a fourfold gain in convergence speed for the rate-limiting leg over our previous $\\text{LAO}$ method, which was itself up to ninefold faster than Lambda-ABF, an overall gain of up to $\\sim$36-fold. Applied to 28 protein--ligand comple",
       "source": "arXiv",
       "published_at_source": "2026-10-14T16:25:51Z",
       "discovery_query": "accelerating drug discovery",
