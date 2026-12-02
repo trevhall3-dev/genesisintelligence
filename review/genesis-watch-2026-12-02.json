@@ -1,0 +1,329 @@
+{
+  "checked_at": "2026-12-02T12:08:20Z",
+  "check_date": "2026-12-02",
+  "display_timezone": "America/New_York",
+  "result": "Five verified Genesis-related articles published and verified live; one relevant laboratory-coauthored data specification saved for user approval.",
+  "published_items": [
+    {
+      "id": "nvidia-cuplasma-genesis-fusion-2026-12-01",
+      "title": "NVIDIA introduces cuPlasma for Genesis-linked fusion simulations",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "official_source": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "source_published_at": "2026-12-01",
+      "gih_added_at": "2026-12-02T12:05:52Z",
+      "gih_added_date": "2026-12-02",
+      "classification": "confirmed Genesis",
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "full_metadata_record": "dist/news-archive.json",
+      "live_verified": true
+    },
+    {
+      "id": "nvidia-autoqec-deployment-2026-12-01",
+      "title": "NVIDIA reports AutoQEC agent deployment alongside quantum-decoding advances",
+      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+      "official_source": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+      "source_published_at": "2026-12-01",
+      "gih_added_at": "2026-12-02T12:05:52Z",
+      "gih_added_date": "2026-12-02",
+      "classification": "confirmed Genesis",
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "full_metadata_record": "dist/news-archive.json",
+      "live_verified": true
+    },
+    {
+      "id": "nextgov-cuplasma-gtc-report-2026-12-01",
+      "title": "Nextgov adds GTC keynote reporting to NVIDIA's Genesis fusion announcement",
+      "url": "https://www.nextgov.com/emerging-tech/2026/12/nvidia-expands-genesis-mission-work-accelerate-fusion-research/417488/",
+      "official_source": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "source_published_at": "2026-12-01T16:02:00-05:00",
+      "gih_added_at": "2026-12-02T12:05:52Z",
+      "gih_added_date": "2026-12-02",
+      "classification": "confirmed Genesis",
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "full_metadata_record": "dist/news-archive.json",
+      "live_verified": true
+    },
+    {
+      "id": "meritalk-genesis-sc26-panel-2026-11-23",
+      "title": "Genesis panel details cross-laboratory collaboration and shared-computing priorities",
+      "url": "https://www.meritalk.com/articles/energy-genesis-assembles-avengers-to-accelerate-american-science/",
+      "official_source": "https://news.fnal.gov/2026/11/energy-genesis-assembles-avengers-to-accelerate-american-science/",
+      "source_published_at": "2026-11-23",
+      "gih_added_at": "2026-12-02T12:05:52Z",
+      "gih_added_date": "2026-12-02",
+      "classification": "confirmed Genesis",
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "full_metadata_record": "dist/news-archive.json",
+      "live_verified": true
+    },
+    {
+      "id": "cwru-argonne-research-agreement-2026-11-16",
+      "title": "CWRU–Argonne agreement expands collaboration linked to Genesis fuel recycling",
+      "url": "https://case.edu/news/case-western-reserve-argonne-national-laboratory-sign-agreement-partner-critical-scientific-research",
+      "official_source": "https://www.anl.gov/article/argonne-national-laboratory-case-western-reserve-sign-agreement-to-partner-on-critical-scientific",
+      "source_published_at": "2026-11-16",
+      "gih_added_at": "2026-12-02T12:05:52Z",
+      "gih_added_date": "2026-12-02",
+      "classification": "confirmed Genesis",
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "full_metadata_record": "dist/news-archive.json",
+      "live_verified": true
+    }
+  ],
+  "new_pending_items": [
+    {
+      "id": "pnnl-rda-data-director-blueprint-2026-11-25",
+      "title": "PNNL catalogs agentic-AI blueprint for research-data preparation",
+      "url": "https://www.pnnl.gov/publications/rda-data-director-agentic-ai-blueprint-wg-recommendation-data-director-agentic-ai-tool",
+      "official_source": "https://www.pnnl.gov/publications/rda-data-director-agentic-ai-blueprint-wg-recommendation-data-director-agentic-ai-tool",
+      "source_published_at": "2026-11-25",
+      "gih_added_at": "2026-12-02T12:06:03Z",
+      "gih_added_date": "2026-12-02",
+      "classification": "Genesis link not confirmed",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending_user_approval",
+      "full_metadata_record": "review/science-discoveries.json",
+      "publication_approved": false,
+      "feed_published": false
+    }
+  ],
+  "metadata_note": "Full archive and queue records contain publication dates, project, participants, official source, what changed, significance, affiliation evidence and URLs, suggested label, editorial status, deduplication rationale and access limits.",
+  "comparison": {
+    "prior_review": "review/genesis-watch-2026-12-01.json",
+    "archive_before": 68,
+    "archive_after": 73,
+    "queue_before": 84,
+    "queue_after": 85,
+    "project_registry_count": 297,
+    "all_existing_archive_records_unchanged": true,
+    "all_existing_queue_records_unchanged": true,
+    "overnight_refresh_date_comparison": [
+      {
+        "i": 0,
+        "oldCount": 68,
+        "newCount": 68,
+        "changedDates": []
+      },
+      {
+        "i": 1,
+        "oldCount": 84,
+        "newCount": 84,
+        "changedDates": []
+      }
+    ],
+    "deduplication": "Checked current archive and science queue. Kept NVIDIA and Nextgov fusion reports separately because the latter adds keynote reporting and a different perspective. MeriTalk and its Fermilab republication represented once. CWRU and Argonne's substantially shared institutional release represented once, preserving original publication provenance.",
+    "suppressed_derivative": {
+      "url": "https://quantumzeitgeist.com/genesis-mission-nvidia-1bn-science/",
+      "source_published_at": "2026-12-01",
+      "reason": "Body reproduces the principal information from the NVIDIA source, which it explicitly cites; no substantive additional reporting established."
+    }
+  },
+  "affiliation_verification": {
+    "fusion": {
+      "conclusion": "confirmed Genesis",
+      "evidence_urls": [
+        "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+        "https://www.psfc.mit.edu/resources/news/genesis-catalyst-fusion-modeling/",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "basis": "Direct project-specific developer statement and laboratory leadership confirmation, independently checked named project connection against MIT CATALYST documentation and DOE selection list. Neither lab participation alone nor company consortium membership used as proof."
+    },
+    "autoqec": {
+      "conclusion": "confirmed Genesis",
+      "evidence_urls": [
+        "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+        "https://unitary.foundation/posts/2026_qec_challenge/",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "basis": "Current developer account tied to Unitary's documented AutoQEC project, independently matched to the DOE list. Confirmation is scoped to AutoQEC, not every hardware or partner announcement on the source page."
+    },
+    "sc26_panel": {
+      "conclusion": "confirmed Genesis",
+      "evidence_urls": [
+        "https://news.fnal.gov/2026/11/energy-genesis-assembles-avengers-to-accelerate-american-science/",
+        "https://www.anl.gov/news",
+        "https://news.fnal.gov/",
+        "https://www.meritalk.com/articles/energy-genesis-assembles-avengers-to-accelerate-american-science/"
+      ],
+      "basis": "Official laboratory republication describes direct mission discussion; independent laboratory index identifies original publisher and date."
+    },
+    "cwru_agreement": {
+      "conclusion": "confirmed Genesis",
+      "evidence_urls": [
+        "https://case.edu/news/case-western-reserve-argonne-national-laboratory-sign-agreement-partner-critical-scientific-research",
+        "https://www.anl.gov/article/argonne-national-laboratory-case-western-reserve-sign-agreement-to-partner-on-critical-scientific",
+        "https://case.edu/news/case-western-reserve-university-partnering-argonne-national-laboratory-genesis-mission-grant-harness-power-ai-unlock-recycling-nuclear-fuel",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "basis": "Both institutional releases explicitly connect their collaboration to an existing Genesis Phase I project; underlying project document confirms the team and purpose. No claim that the entire agreement constitutes a new mission award."
+    },
+    "data_director": {
+      "conclusion": "Genesis link not confirmed",
+      "evidence_urls": [
+        "https://www.pnnl.gov/publications-reports",
+        "https://www.pnnl.gov/publications/rda-data-director-agentic-ai-blueprint-wg-recommendation-data-director-agentic-ai-tool",
+        "https://www.rd-alliance.org/wp-content/uploads/2026/06/SEPTEMBER2026_v1.0_ENDORSED_DataDirectorAgenticAIBlueprint.pdf",
+        "https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/outputs/?output=238230",
+        "https://www.rd-alliance.org/members/lindsey-anderson/"
+      ],
+      "basis": "Primary specification and organizational record establish PNNL authorship, but no project-level mission affiliation was established. PDF text search found no Genesis reference; targeted official searches and registry check supplied no documented connection.",
+      "source_date_note": "PNNL catalog date November 25; underlying report cover September 3; RDA endorsement announcement September 4. These dates remain distinct from first GIH addition December 2."
+    }
+  },
+  "research_scope": {
+    "laboratory_domains": [
+      "anl.gov",
+      "bnl.gov",
+      "fnal.gov",
+      "lbl.gov",
+      "llnl.gov",
+      "lanl.gov",
+      "ornl.gov",
+      "pnnl.gov",
+      "sandia.gov",
+      "inl.gov",
+      "ameslab.gov",
+      "netl.doe.gov",
+      "nlr.gov",
+      "nrel.gov",
+      "pppl.gov",
+      "slac.stanford.edu",
+      "srnl.gov",
+      "jlab.org"
+    ],
+    "source_urls": [
+      "https://www.energy.gov/undersecretaryforscience/genesis-mission/listings/genesis-mission-news",
+      "https://genesismissionconsortium.org/",
+      "https://www.anl.gov/news",
+      "https://www.pnnl.gov/publications-reports",
+      "https://news.fnal.gov/"
+    ],
+    "date_focus": "New announcements and substantive reporting since the prior review; older newly found articles retain original dates. Older project documents used as affiliation evidence are not represented as new awards.",
+    "coverage_limit": "Search indexing is not exhaustive. Configured source monitor shows 10/16 reachable; independent searches across all 17 laboratory domains supplemented it. PNNL served a temporary-maintenance page; indexed official records and accessible original research documents supplemented that gap.",
+    "reviewed_exclusions": [
+      {
+        "url": "https://www.energy.gov/ceser/articles/ceser-releases-energy-sector-cloud-cybersecurity-profile",
+        "source_published_at": "2026-12-01",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "reason": "Operational cloud cybersecurity guidance; no material scientific-AI result or documented Genesis project relationship established in the announcement."
+      },
+      {
+        "url": "https://www.energy.gov/oe/articles/does-office-electricity-unlocks-funding-accelerate-american-grid-innovation",
+        "source_published_at": "2026-12-01",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "reason": "General grid testing vouchers; announcement does not establish a material AI/SI research result or Genesis connection."
+      },
+      {
+        "url": "https://www.anl.gov/event/science-sandboxes-measure-the-scientific-capability-of-ai-agents",
+        "event_date": "2026-12-02",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "reason": "Guest seminar listing. Hosting external Harvard/MIT/Broad research does not itself establish laboratory research participation or Genesis affiliation; event date is not treated as publication date."
+      }
+    ],
+    "already_reviewed_not_realerted": [
+      "MADSci",
+      "MIT Gil Nano Summit report",
+      "SLAC November 30 X-ray pulse measurement",
+      "DOE November 24 anniversary fact sheet",
+      "Genesis Agent Skills release"
+    ],
+    "access_limits": [
+      "PNNL publication pages temporarily unavailable; primary RDA PDF and organizational record accessible.",
+      "MeriTalk direct retrieval failed; full official Fermilab republication reviewed, date corroborated by Argonne.",
+      "Nextgov direct retrieval failed; complete publisher-indexed article text and timestamp reviewed, relevant underlying claims checked against primary sources."
+    ]
+  },
+  "approvals_preserved": {
+    "aigm_lite": "Previously approved Sandia article remains published with exact GENESIS LINK NOT CONFIRMED label; no approval requested again.",
+    "staisys": "Existing approval, publication and first-addition date retained.",
+    "previous_pending": "December 1 PNNL laboratory-autonomy perspective remains in its existing approval state and is not re-alerted."
+  },
+  "implementation_audit": {
+    "live_url": "https://genesisintelhub.com/",
+    "live_count": 73,
+    "live_default_sort": "Newest first",
+    "live_top_rows": [
+      {
+        "id": "nvidia-cuplasma-genesis-fusion-2026-12-01",
+        "gih_displayed_date": "Dec 2, 2026",
+        "source_displayed_date": "Dec 1, 2026",
+        "has_affiliation_badge": false
+      },
+      {
+        "id": "nvidia-autoqec-deployment-2026-12-01",
+        "gih_displayed_date": "Dec 2, 2026",
+        "source_displayed_date": "Dec 1, 2026",
+        "has_affiliation_badge": false
+      },
+      {
+        "id": "nextgov-cuplasma-gtc-report-2026-12-01",
+        "gih_displayed_date": "Dec 2, 2026",
+        "source_displayed_date": "Dec 1, 2026",
+        "has_affiliation_badge": false
+      },
+      {
+        "id": "meritalk-genesis-sc26-panel-2026-11-23",
+        "gih_displayed_date": "Dec 2, 2026",
+        "source_displayed_date": "Nov 23, 2026",
+        "has_affiliation_badge": false
+      },
+      {
+        "id": "cwru-argonne-research-agreement-2026-11-16",
+        "gih_displayed_date": "Dec 2, 2026",
+        "source_displayed_date": "Nov 16, 2026",
+        "has_affiliation_badge": false
+      }
+    ],
+    "previous_day_articles": "Both December 1 additions remain beneath all five December 2 additions, retaining December 1 GIH dates and November 30 source dates.",
+    "stitch_maggie": {
+      "gih_added_at": "2026-11-10T13:37:21Z",
+      "gih_added_date": "2026-11-10",
+      "source_published_at": "2026-11-04",
+      "live_display": "Added to Genesis Intel Nov 10, 2026 · Published Nov 4, 2026",
+      "verified": true
+    },
+    "one_unified_feed": true,
+    "no_separate_doe_ai_si_category": true,
+    "exact_unconfirmed_label": "GENESIS LINK NOT CONFIRMED",
+    "existing_labels_verified_live": true,
+    "frontend_blob": "12279f12213f477dc9eaf6adcf32bd1eb4c7c01f",
+    "worker_blob": "3caaff3a72fddf14c8f4f5a1ffee49d46dbfbd7c",
+    "code_changes_this_run": [],
+    "database_observation": {
+      "health_article_count": 68,
+      "live_feed_count": 73,
+      "health_label": "D1 synchronized",
+      "interpretation": "Health count trails current feed. The label does not prove today's additions were imported. No direct D1 write or row-level date verification performed.",
+      "today_import_verified": false
+    },
+    "known_gaps": {
+      "archive_records_without_gih_added_at": 33,
+      "science_candidates_without_gih_added_at": 77,
+      "note": "Legacy first-addition provenance requires repository-history recovery; timestamps were not fabricated."
+    },
+    "writes": [
+      {
+        "path": "dist/news-archive.json",
+        "commit_sha": "6c8568d5ab01f4f3debc8ddb5521a3fbb0cd58e4",
+        "content_sha": "c94c368b978ce79a95b95cb3b87616e9009ca687",
+        "exact_readback": true,
+        "live_verified": true
+      },
+      {
+        "path": "review/science-discoveries.json",
+        "commit_sha": "7a1cfc1d4456585ae1bb8eda5bb96a4dc82dabd1",
+        "content_sha": "cdb23a7aa0dbcf6ab12b48abbbb9535e00f5b6a0",
+        "exact_readback": true
+      }
+    ]
+  },
+  "notification": "Notify about five newly published articles and one newly queued significant specification. Recurring monitoring remains ongoing."
+}
