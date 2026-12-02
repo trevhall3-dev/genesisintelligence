@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T12:05:52Z",
+  "updated_at": "2026-12-02T16:09:14.982913+00:00",
   "count": 73,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -141,42 +141,41 @@
       "feed_published_at": "2026-12-02T12:05:52Z",
       "source_method": "editorially-verified-primary-source",
       "kind": "discovery",
-      "id": "nvidia-cuplasma-genesis-fusion-2026-12-01",
-      "title": "NVIDIA introduces cuPlasma for Genesis-linked fusion simulations",
-      "source": "NVIDIA",
+      "id": "nextgov-cuplasma-gtc-report-2026-12-01",
+      "title": "Nextgov adds GTC keynote reporting to NVIDIA's Genesis fusion announcement",
+      "source": "Nextgov/FCW",
       "group": "Partners",
       "category": "Infrastructure",
       "categories": [
         "Infrastructure",
         "AI models"
       ],
-      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "url": "https://www.nextgov.com/emerging-tech/2026/12/nvidia-expands-genesis-mission-work-accelerate-fusion-research/417488/",
       "official_source": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-      "source_published_at": "2026-12-01",
-      "project": "cuPlasma; Genesis fusion computing, including CATALYST and SPARC",
+      "source_published_at": "2026-12-01T16:02:00-05:00",
+      "project": "cuPlasma and Genesis fusion-computing collaboration",
       "participants": [
-        "NVIDIA",
-        "Lawrence Livermore National Laboratory",
-        "Princeton Plasma Physics Laboratory",
-        "Savannah River National Laboratory",
+        "NVIDIA / Ian Buck",
+        "LLNL",
+        "PPPL",
+        "SRNL",
         "Pacific Fusion",
         "Inertia Enterprises"
       ],
-      "summary": "NVIDIA introduces a plasma-simulation library developed with laboratory and industry collaborators, alongside updates on its support for Genesis fusion projects.",
-      "what_changed": "A new library announcement and technical account of fusion-computing collaborations.",
-      "significance": "Faster calculations could shorten experimental design cycles.",
-      "affiliation_evidence": "The developer explicitly identifies this work as a Genesis contribution and includes SRNL leadership confirmation. Its named CATALYST connection is independently documented by MIT and DOE's project list.",
+      "summary": "Grace Dille's report combines the fusion announcement with remarks from Ian Buck's GTC Washington keynote and context on the company's quantum-computing work.",
+      "what_changed": "Separate event reporting adds keynote remarks and federal-technology context.",
+      "significance": "Provides a different account of how the announced tools fit the scientific-computing effort.",
+      "affiliation_evidence": "The underlying fusion collaboration is explicitly identified in NVIDIA's official announcement, with laboratory leadership statements and independently documented Genesis project connections.",
       "evidence_urls": [
+        "https://www.nextgov.com/emerging-tech/2026/12/nvidia-expands-genesis-mission-work-accelerate-fusion-research/417488/",
         "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
         "https://www.psfc.mit.edu/resources/news/genesis-catalyst-fusion-modeling/",
         "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
       ],
-      "project_ids": [
-        "genesis-b7be03171f36005e5651",
-        "genesis-f2852e22acb614c59223"
-      ],
-      "editorial_note": "Performance figures are vendor-reported; no independent benchmark or general-availability date was verified. No new DOE award is inferred.",
-      "deduplication_note": "New to the archive and queue. Keep separate Nextgov reporting; omit the substantially derivative Quantum Zeitgeist summary."
+      "project_ids": [],
+      "deduplication_note": "Retained alongside NVIDIA's report because the body includes additional keynote reporting and a distinct editorial perspective; not an identical reprint.",
+      "verification_limit": "Direct page retrieval failed; the publisher-indexed complete article text, byline and timestamp were available and reviewed. Technical claims were checked against the primary developer announcement.",
+      "editorial_note": "No inference that every quantum initiative mentioned is a funded Genesis project."
     },
     {
       "date": "2026-12-02",
@@ -239,41 +238,42 @@
       "feed_published_at": "2026-12-02T12:05:52Z",
       "source_method": "editorially-verified-primary-source",
       "kind": "discovery",
-      "id": "nextgov-cuplasma-gtc-report-2026-12-01",
-      "title": "Nextgov adds GTC keynote reporting to NVIDIA's Genesis fusion announcement",
-      "source": "Nextgov/FCW",
+      "id": "nvidia-cuplasma-genesis-fusion-2026-12-01",
+      "title": "NVIDIA introduces cuPlasma for Genesis-linked fusion simulations",
+      "source": "NVIDIA",
       "group": "Partners",
       "category": "Infrastructure",
       "categories": [
         "Infrastructure",
         "AI models"
       ],
-      "url": "https://www.nextgov.com/emerging-tech/2026/12/nvidia-expands-genesis-mission-work-accelerate-fusion-research/417488/",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
       "official_source": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-      "source_published_at": "2026-12-01T16:02:00-05:00",
-      "project": "cuPlasma and Genesis fusion-computing collaboration",
+      "source_published_at": "2026-12-01",
+      "project": "cuPlasma; Genesis fusion computing, including CATALYST and SPARC",
       "participants": [
-        "NVIDIA / Ian Buck",
-        "LLNL",
-        "PPPL",
-        "SRNL",
+        "NVIDIA",
+        "Lawrence Livermore National Laboratory",
+        "Princeton Plasma Physics Laboratory",
+        "Savannah River National Laboratory",
         "Pacific Fusion",
         "Inertia Enterprises"
       ],
-      "summary": "Grace Dille's report combines the fusion announcement with remarks from Ian Buck's GTC Washington keynote and context on the company's quantum-computing work.",
-      "what_changed": "Separate event reporting adds keynote remarks and federal-technology context.",
-      "significance": "Provides a different account of how the announced tools fit the scientific-computing effort.",
-      "affiliation_evidence": "The underlying fusion collaboration is explicitly identified in NVIDIA's official announcement, with laboratory leadership statements and independently documented Genesis project connections.",
+      "summary": "NVIDIA introduces a plasma-simulation library developed with laboratory and industry collaborators, alongside updates on its support for Genesis fusion projects.",
+      "what_changed": "A new library announcement and technical account of fusion-computing collaborations.",
+      "significance": "Faster calculations could shorten experimental design cycles.",
+      "affiliation_evidence": "The developer explicitly identifies this work as a Genesis contribution and includes SRNL leadership confirmation. Its named CATALYST connection is independently documented by MIT and DOE's project list.",
       "evidence_urls": [
-        "https://www.nextgov.com/emerging-tech/2026/12/nvidia-expands-genesis-mission-work-accelerate-fusion-research/417488/",
         "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
         "https://www.psfc.mit.edu/resources/news/genesis-catalyst-fusion-modeling/",
         "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
       ],
-      "project_ids": [],
-      "deduplication_note": "Retained alongside NVIDIA's report because the body includes additional keynote reporting and a distinct editorial perspective; not an identical reprint.",
-      "verification_limit": "Direct page retrieval failed; the publisher-indexed complete article text, byline and timestamp were available and reviewed. Technical claims were checked against the primary developer announcement.",
-      "editorial_note": "No inference that every quantum initiative mentioned is a funded Genesis project."
+      "project_ids": [
+        "genesis-b7be03171f36005e5651",
+        "genesis-f2852e22acb614c59223"
+      ],
+      "editorial_note": "Performance figures are vendor-reported; no independent benchmark or general-availability date was verified. No new DOE award is inferred.",
+      "deduplication_note": "New to the archive and queue. Keep separate Nextgov reporting; omit the substantially derivative Quantum Zeitgeist summary."
     },
     {
       "date": "2026-12-02",
