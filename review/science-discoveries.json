@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T12:06:03Z",
+  "updated_at": "2026-12-03T12:03:04Z",
   "policy": "Preprints are unreviewed discovery leads, not verified Genesis projects. Confirm source, date, affiliation and relevance before approval; never publish automatically.",
   "queries": [
     "finding root causes",
@@ -12,6 +12,60 @@
     "recentering microelectronics america"
   ],
   "candidates": [
+    {
+      "id": "pnnl-lightning-wildfire-cnn-2026-12-01",
+      "title": "PNNL separates lightning and ignition in explainable wildfire prediction",
+      "source": "Pacific Northwest National Laboratory",
+      "group": "Labs",
+      "category": "AI models",
+      "categories": [
+        "AI models"
+      ],
+      "url": "https://www.pnnl.gov/publications/si-model-separating-lightning-ignition-improves-wildfire-prediction",
+      "official_source": "https://www.pnnl.gov/publications/si-model-separating-lightning-ignition-improves-wildfire-prediction",
+      "source_published_at": "2026-12-01",
+      "underlying_paper_published_at": "2026-09-23",
+      "project": "HyperFACETS — two-step CNN prediction of lightning-ignited wildfire",
+      "participants": [
+        "Pacific Northwest National Laboratory",
+        "University of California Davis",
+        "Sally S.-C. Wang",
+        "L. Ruby Leung",
+        "Yun Qian",
+        "Richard Grotjahn",
+        "DOE Biological and Environmental Research",
+        "NERSC"
+      ],
+      "summary": "PNNL highlights a two-stage neural-network method that separates lightning occurrence from ignition conditions and uses explainability analysis to identify their different controls.",
+      "what_changed": "A December 1 laboratory highlight explains a September 23 paper and its evaluation results; this is new coverage, not a new December paper.",
+      "significance": "The approach improves on the study's one-stage comparator and diagnoses failure conditions, informing future wildfire-risk research.",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "affiliation_evidence": "The paper and laboratory highlight acknowledge DOE BER HyperFACETS and NERSC. DOE's project record identifies HyperFACETS under RGMA/MSD. The 297-project registry and PNNL Genesis project descriptions establish no connection to this study. Leung's participation in GENESIS-AR and RIVER-AI does not establish linkage for the wildfire work.",
+      "evidence_urls": [
+        "https://www.pnnl.gov/publications/si-model-separating-lightning-ignition-improves-wildfire-prediction",
+        "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JD046634",
+        "https://eesm.science.energy.gov/projects/framework-improving-analysis-and-modeling-earth-system-and-intersectoral-dynamics-regional",
+        "https://www.pnnl.gov/projects/genesis-mission/projects",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending_user_approval",
+      "review_status": "pending_user_approval",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "editorial_note": "Retrospective Northern California evaluation, not an operational warning system. The paper reports accuracy 0.82, sensitivity 0.61 and AUC 0.70, with missed events in atypical environments; random partitions and a separate 2020 case study limit generalization claims.",
+      "deduplication_note": "No matching article or DOI in the 73-item archive or 85-item queue. An older unrelated evacuation-guidance preprint is not a duplicate.",
+      "gih_added_at": "2026-12-03T12:03:04Z",
+      "gih_added_date": "2026-12-03",
+      "date": "2026-12-03",
+      "date_basis": "Actual first repository addition to editorial review queue; America/New_York. Preserve on feed promotion; source publication date retained separately.",
+      "discovered_at": "2026-12-03T12:03:04Z",
+      "last_seen": "2026-12-03T12:03:04Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery"
+    },
     {
       "id": "pnnl-rda-data-director-blueprint-2026-11-25",
       "title": "PNNL catalogs agentic-AI blueprint for research-data preparation",
