@@ -1,0 +1,427 @@
+{
+  "checked_at": "2026-12-03T12:05:37Z",
+  "check_date": "2026-12-03",
+  "display_timezone": "America/New_York",
+  "result": "Three verified Genesis articles published and verified live; one significant DOE-supported laboratory AI research highlight queued for user approval.",
+  "published_items": [
+    {
+      "id": "doe-gmp-rd-applications-open-2026-12-02",
+      "title": "DOE opens up to $20 million for Genesis platform R&D partnerships",
+      "source": "U.S. Department of Energy — Office of Science",
+      "group": "DOE",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Data"
+      ],
+      "url": "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+      "official_source": "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+      "source_published_at": "2026-12-02",
+      "project": "Genesis Mission Platform R&D Partnerships Program",
+      "participants": [
+        "DOE Office of Science / Advanced Scientific Computing Research",
+        "Genesis Mission Consortium",
+        "TechWerx / RTI International"
+      ],
+      "summary": "Applications are open for up to $20 million in platform R&D, with individual awards anticipated up to $2 million. Proposals are due January 15, 2027, at 5 p.m. EST.",
+      "what_changed": "The earlier coming-soon preview has become an open solicitation, with a deadline, award ceiling and collaboration requirements.",
+      "significance": "Creates a concrete funding route for scientific models, data infrastructure and computational tools that integrate with the Genesis platform and American Science Cloud.",
+      "affiliation_evidence": "DOE's announcement explicitly identifies this Genesis program. The consortium's detailed opportunity confirms its platform-integration purpose, administrator and application timetable.",
+      "evidence_urls": [
+        "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+        "https://genesismissionconsortium.org/funding-opportunities/platform-rd-partnerships",
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-collaboration"
+      ],
+      "project_ids": [],
+      "funding_status": "applications_open_no_awards_announced",
+      "anticipated_total_funding_usd": 20000000,
+      "anticipated_individual_award_ceiling_usd": 2000000,
+      "application_deadline": "2027-01-15T17:00:00-05:00",
+      "editorial_note": "A lead and collaborating institution are required. Consortium membership is required before an award, not before application. National labs/FFRDCs are ineligible for this funding; DOE describes a separate process for laboratory collaborators.",
+      "deduplication_note": "Substantive follow-up to gmc-platform-rd-partnerships-preview, retained separately with its November 28 addition unchanged. Consortium listings are supporting sources, not duplicate feed entries.",
+      "date": "2026-12-03",
+      "gih_added_at": "2026-12-03T12:02:54Z",
+      "gih_added_date": "2026-12-03",
+      "date_basis": "Actual first repository addition; America/New_York. Source publication date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-03T12:02:54Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery"
+    },
+    {
+      "id": "sbu-genesis-research-roles-2026-12-02",
+      "title": "Stony Brook details Genesis research roles in weather, grids and accelerators",
+      "source": "Stony Brook University",
+      "group": "Partners",
+      "category": "AI models",
+      "categories": [
+        "AI models"
+      ],
+      "url": "https://news.stonybrook.edu/university/one-year-into-genesis-mission-stony-brook-expands-its-role-in-ai-powered-scientific-discovery/",
+      "official_source": "https://news.stonybrook.edu/university/one-year-into-genesis-mission-stony-brook-expands-its-role-in-ai-powered-scientific-discovery/",
+      "source_published_at": "2026-12-02",
+      "project": "Stony Brook Genesis portfolio: water prediction, GridFM and accelerator digital twins",
+      "participants": [
+        "Stony Brook University",
+        "Brookhaven National Laboratory",
+        "University of Maryland",
+        "Yixin 'Berry' Wen",
+        "Yue Zhao",
+        "Hendrik Hamann",
+        "Kevin Brown",
+        "Jinwoong Yoo",
+        "Thomas Jefferson National Accelerator Facility",
+        "Cornell University",
+        "Rensselaer Polytechnic Institute",
+        "RadiaSoft"
+      ],
+      "summary": "Stony Brook reports participation in eight Genesis projects and details researchers' roles in water prediction, grid modeling and self-learning accelerator digital twins.",
+      "what_changed": "The university's portfolio update adds collaborator responsibilities and research approaches following its November 30 recognition event.",
+      "significance": "Clarifies how university and laboratory teams divide the scientific work; the described capabilities remain research objectives.",
+      "affiliation_evidence": "The university identifies the specific Genesis projects. DOE's July selection list names Yoo's water-prediction project and Brown's accelerator twins; Brookhaven independently identifies the GridFM Phase II project and Stony Brook collaboration.",
+      "evidence_urls": [
+        "https://news.stonybrook.edu/university/one-year-into-genesis-mission-stony-brook-expands-its-role-in-ai-powered-scientific-discovery/",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list",
+        "https://www.bnl.gov/newsroom/news.php?a=223136"
+      ],
+      "project_ids": [
+        "genesis-57a49b15fdcc2e7cb514",
+        "genesis-60ee1f85db8d760092d1",
+        "genesis-b7df38817da4ca196ab0"
+      ],
+      "editorial_note": "Portfolio reporting, not evidence of new December awards or achieved simulation targets.",
+      "deduplication_note": "Distinct institutional reporting beyond the archived September GridFM announcement. The publisher's alternate query-string URL is the same article and is suppressed.",
+      "date": "2026-12-03",
+      "gih_added_at": "2026-12-03T12:02:54Z",
+      "gih_added_date": "2026-12-03",
+      "date_basis": "Actual first repository addition; America/New_York. Source publication date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-03T12:02:54Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery"
+    },
+    {
+      "id": "nvidia-gil-buck-genesis-dialogue-2026-12-02",
+      "title": "Gil and Buck discuss open models and Genesis platform expansion at GTC",
+      "source": "NVIDIA",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models"
+      ],
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "official_source": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "source_published_at": "2026-12-02",
+      "project": "Genesis Mission platform, open scientific models and interagency expansion",
+      "participants": [
+        "DOE / Darío Gil",
+        "NVIDIA / Ian Buck"
+      ],
+      "summary": "A December 2 GTC discussion adds Gil's estimate that hosted open models could supply roughly 75% of laboratory token demand, alongside plans for 15 federal agencies to bring funding and research communities onto the shared platform next year.",
+      "what_changed": "New remarks address model economics and the next stage of agency participation.",
+      "significance": "Explains planned operating choices for scaling scientific AI access.",
+      "affiliation_evidence": "The primary participant's report quotes the Genesis director discussing the mission itself. DOE's mission and anniversary records independently establish the platform and consortium context.",
+      "evidence_urls": [
+        "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-collaboration",
+        "https://www.energy.gov/articles/fact-sheet-energy-department-delivering-president-trumps-genesis-mission"
+      ],
+      "project_ids": [],
+      "editorial_note": "Estimates and future plans attributed to the speakers, not measured savings or completed agency integrations.",
+      "deduplication_note": "Separate December 2 conversation, with new policy details beyond December 1 cuPlasma/AutoQEC coverage and earlier Gil interviews.",
+      "date": "2026-12-03",
+      "gih_added_at": "2026-12-03T12:02:54Z",
+      "gih_added_date": "2026-12-03",
+      "date_basis": "Actual first repository addition; America/New_York. Source publication date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-03T12:02:54Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery"
+    }
+  ],
+  "new_pending_items": [
+    {
+      "id": "pnnl-lightning-wildfire-cnn-2026-12-01",
+      "title": "PNNL separates lightning and ignition in explainable wildfire prediction",
+      "source": "Pacific Northwest National Laboratory",
+      "group": "Labs",
+      "category": "AI models",
+      "categories": [
+        "AI models"
+      ],
+      "url": "https://www.pnnl.gov/publications/si-model-separating-lightning-ignition-improves-wildfire-prediction",
+      "official_source": "https://www.pnnl.gov/publications/si-model-separating-lightning-ignition-improves-wildfire-prediction",
+      "source_published_at": "2026-12-01",
+      "underlying_paper_published_at": "2026-09-23",
+      "project": "HyperFACETS — two-step CNN prediction of lightning-ignited wildfire",
+      "participants": [
+        "Pacific Northwest National Laboratory",
+        "University of California Davis",
+        "Sally S.-C. Wang",
+        "L. Ruby Leung",
+        "Yun Qian",
+        "Richard Grotjahn",
+        "DOE Biological and Environmental Research",
+        "NERSC"
+      ],
+      "summary": "PNNL highlights a two-stage neural-network method that separates lightning occurrence from ignition conditions and uses explainability analysis to identify their different controls.",
+      "what_changed": "A December 1 laboratory highlight explains a September 23 paper and its evaluation results; this is new coverage, not a new December paper.",
+      "significance": "The approach improves on the study's one-stage comparator and diagnoses failure conditions, informing future wildfire-risk research.",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "affiliation_evidence": "The paper and laboratory highlight acknowledge DOE BER HyperFACETS and NERSC. DOE's project record identifies HyperFACETS under RGMA/MSD. The 297-project registry and PNNL Genesis project descriptions establish no connection to this study. Leung's participation in GENESIS-AR and RIVER-AI does not establish linkage for the wildfire work.",
+      "evidence_urls": [
+        "https://www.pnnl.gov/publications/si-model-separating-lightning-ignition-improves-wildfire-prediction",
+        "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JD046634",
+        "https://eesm.science.energy.gov/projects/framework-improving-analysis-and-modeling-earth-system-and-intersectoral-dynamics-regional",
+        "https://www.pnnl.gov/projects/genesis-mission/projects",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending_user_approval",
+      "review_status": "pending_user_approval",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "editorial_note": "Retrospective Northern California evaluation, not an operational warning system. The paper reports accuracy 0.82, sensitivity 0.61 and AUC 0.70, with missed events in atypical environments; random partitions and a separate 2020 case study limit generalization claims.",
+      "deduplication_note": "No matching article or DOI in the 73-item archive or 85-item queue. An older unrelated evacuation-guidance preprint is not a duplicate.",
+      "gih_added_at": "2026-12-03T12:03:04Z",
+      "gih_added_date": "2026-12-03",
+      "date": "2026-12-03",
+      "date_basis": "Actual first repository addition to editorial review queue; America/New_York. Preserve on feed promotion; source publication date retained separately.",
+      "discovered_at": "2026-12-03T12:03:04Z",
+      "last_seen": "2026-12-03T12:03:04Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery"
+    }
+  ],
+  "comparison": {
+    "prior_audit": "review/genesis-watch-2026-12-02.json",
+    "archive_before": 73,
+    "archive_after": 76,
+    "queue_before": 85,
+    "queue_after": 86,
+    "all_73_existing_archive_records_unchanged": true,
+    "all_85_existing_queue_records_unchanged": true,
+    "overnight_collector_refresh_date_changes": [],
+    "duplicate_rule": "Distinct reporting and substantive follow-ups retained; substantially identical source listings and alternate URLs not added separately.",
+    "specific_decisions": [
+      {
+        "source": "https://genesismissionconsortium.org/funding-opportunities/platform-rd-partnerships",
+        "decision": "Supporting solicitation evidence for the DOE release; not a second article. The earlier November 28 preview remains as distinct historical coverage."
+      },
+      {
+        "source": "https://news.stonybrook.edu/?p=267993",
+        "decision": "Alternate URL for the same Stony Brook article; no second record."
+      },
+      {
+        "source": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+        "decision": "December 2 interview retained separately from cuPlasma/AutoQEC releases, Nextgov's December 1 report and earlier Gil interviews because remarks and editorial content differ."
+      }
+    ]
+  },
+  "affiliation_verification": {
+    "project_registry_count": 297,
+    "project_registry_blob": "3b4c3de23d8e485b1522bd8cc5cfe7c42a9140b2",
+    "methods": [
+      "Opened primary publisher reports and DOE/consortium program documentation.",
+      "Matched named Stony Brook projects to DOE July selections and Brookhaven's GridFM project release.",
+      "Read the wildfire paper's author affiliations and funding acknowledgment, DOE HyperFACETS program record, and PNNL Genesis project descriptions.",
+      "Checked project-specific connections rather than inferring affiliation from laboratory participation or shared researchers."
+    ],
+    "wildfire_conclusion": "HyperFACETS/DOE BER support is documented. Leung's separate Genesis collaborations do not establish a relationship to this wildfire study; classification remains Genesis link not confirmed."
+  },
+  "research_scope": {
+    "doe_sources": [
+      "https://www.energy.gov/undersecretaryforscience/genesis-mission/listings/genesis-mission-news",
+      "https://genesismissionconsortium.org/news",
+      "https://genesismissionconsortium.org/funding-opportunities",
+      "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-collaboration"
+    ],
+    "lab_search_domains": [
+      "anl.gov",
+      "bnl.gov",
+      "lbl.gov",
+      "fnal.gov",
+      "slac.stanford.edu",
+      "llnl.gov",
+      "lanl.gov",
+      "sandia.gov",
+      "ornl.gov",
+      "pnnl.gov",
+      "inl.gov",
+      "srnl.gov",
+      "pppl.gov",
+      "nlr.gov",
+      "nrel.gov",
+      "netl.doe.gov",
+      "ameslab.gov",
+      "jlab.org"
+    ],
+    "freshness": "Official-site searches focused on December 1–3, supplemented by the collector, new public mission coverage, and older primary affiliation documents.",
+    "source_monitor": {
+      "reachable": 10,
+      "total": 16,
+      "failed": [
+        {
+          "name": "Argonne Leadership Computing Facility",
+          "error": "403 Client Error: Forbidden for url: https://www.alcf.anl.gov/news"
+        },
+        {
+          "name": "Argonne National Laboratory",
+          "error": "403 Client Error: Forbidden for url: https://www.anl.gov/news"
+        },
+        {
+          "name": "Lawrence Berkeley National Laboratory",
+          "error": "403 Client Error: Forbidden for url: https://newscenter.lbl.gov/all-news/"
+        },
+        {
+          "name": "Los Alamos National Laboratory",
+          "error": "404 Client Error: Not Found for url: https://www.lanl.gov/media/news/"
+        },
+        {
+          "name": "Caltech News",
+          "error": "403 Client Error: Forbidden for url: https://www.caltech.edu/about/news"
+        },
+        {
+          "name": "Stanford Report",
+          "error": "403 Client Error: Forbidden for url: https://news.stanford.edu/"
+        }
+      ]
+    },
+    "limits": "Search coverage supplements failed collector endpoints but is not a guarantee of exhaustive indexing. No new research claims inferred from seminar dates, job listings or an article's crawl date.",
+    "screened_nonqualifying": [
+      {
+        "url": "https://sgs.stanford.edu/events/genesis-mission-ai-project-materials-development-autonomous-labs-and-beyond",
+        "classification": "confirmed Genesis",
+        "editorial_status": "not_added_routine_event_preview",
+        "source_published_at": "unknown",
+        "event_date": "2026-12-03",
+        "evidence": "The official Stanford listing explicitly concerns SLAC Genesis research. It is an upcoming panel description without reported results or a substantive project update; event date is not treated as publication date."
+      },
+      {
+        "url": "https://www.anl.gov/article/argonne-postdoctoral-researcher-appointed-to-leadership-role-in-national-postdoctoral-association",
+        "classification": "irrelevant",
+        "editorial_status": "excluded",
+        "source_published_at": "2026-12-02",
+        "evidence": "Official indexed announcement concerns a postdoctoral-association appointment, with no qualifying scientific-AI development."
+      },
+      {
+        "url": "https://netl.doe.gov/node/15734",
+        "classification": "irrelevant",
+        "editorial_status": "excluded",
+        "source_published_at": "2026-12-02",
+        "evidence": "General summer-internship application announcement, not a project-specific Genesis or material scientific-AI result."
+      },
+      {
+        "url": "https://emp.lbl.gov/financing-structures-energy-savings-performance-contracting",
+        "classification": "irrelevant",
+        "editorial_status": "excluded",
+        "source_published_at": "2026-12-02",
+        "evidence": "Energy-savings finance webinar; no qualifying scientific-AI or Genesis development."
+      }
+    ]
+  },
+  "approvals_preserved": [
+    {
+      "id": "sandia-aigm-lite-2026-11-05",
+      "status": "Previously approved and published; no new approval requested.",
+      "visible_label": "GENESIS LINK NOT CONFIRMED"
+    },
+    {
+      "id": "sandia-staisys-grid-ai-testing-2026-10-19",
+      "status": "Previously approved and published; unchanged.",
+      "visible_label": "GENESIS LINK NOT CONFIRMED"
+    }
+  ],
+  "implementation_audit": {
+    "live_url": "https://genesisintelhub.com/",
+    "live_count": 76,
+    "live_default_sort": "Newest first",
+    "live_top_rows": [
+      {
+        "id": "doe-gmp-rd-applications-open-2026-12-02",
+        "gih_displayed_date": "Dec 3, 2026",
+        "source_displayed_date": "Dec 2, 2026",
+        "has_affiliation_badge": false
+      },
+      {
+        "id": "sbu-genesis-research-roles-2026-12-02",
+        "gih_displayed_date": "Dec 3, 2026",
+        "source_displayed_date": "Dec 2, 2026",
+        "has_affiliation_badge": false
+      },
+      {
+        "id": "nvidia-gil-buck-genesis-dialogue-2026-12-02",
+        "gih_displayed_date": "Dec 3, 2026",
+        "source_displayed_date": "Dec 2, 2026",
+        "has_affiliation_badge": false
+      }
+    ],
+    "previous_day_articles": "All five December 2 additions follow the three new December 3 additions and retain their source dates.",
+    "stitch_maggie": {
+      "gih_added_at": "2026-11-10T13:37:21Z",
+      "gih_added_date": "2026-11-10",
+      "source_published_at": "2026-11-04",
+      "live_display": "Added to Genesis Intel Nov 10, 2026 · Published Nov 4, 2026",
+      "verified": true
+    },
+    "one_unified_feed": true,
+    "no_separate_doe_ai_si_category": true,
+    "exact_unconfirmed_label": "GENESIS LINK NOT CONFIRMED",
+    "existing_labels_verified_live": true,
+    "frontend_blob": "12279f12213f477dc9eaf6adcf32bd1eb4c7c01f",
+    "worker_blob": "3caaff3a72fddf14c8f4f5a1ffee49d46dbfbd7c",
+    "code_changes_this_run": [],
+    "refresh_observation": "Initial page reload showed the previous 73-item archive; using the site's Refresh control loaded and displayed all 76 records with correct ordering and dates.",
+    "database_observation": {
+      "health_article_count": 73,
+      "live_feed_count": 76,
+      "health_label": "D1 synchronized",
+      "interpretation": "Health count trails current feed. The label does not prove today's additions were imported. No direct D1 write or row-level date verification performed.",
+      "today_import_verified": false
+    },
+    "known_gaps": {
+      "archive_records_without_gih_added_at": 33,
+      "science_candidates_without_gih_added_at": 77,
+      "note": "Legacy first-addition provenance requires repository-history recovery; timestamps were not fabricated."
+    },
+    "writes": [
+      {
+        "path": "dist/news-archive.json",
+        "commit_sha": "1edbb56ed7485dbb989aca211f42f8f35f5bd260",
+        "content_sha": "4e6e067ad452a7ab1c0447cf9089a08f014cab72",
+        "exact_readback": true,
+        "live_verified": true
+      },
+      {
+        "path": "review/science-discoveries.json",
+        "commit_sha": "3e348f2ca15d8c98e4fe591deebf84ae7718f79c",
+        "content_sha": "d10d875dc7569debfc93349024efc21f65048eac",
+        "exact_readback": true
+      }
+    ]
+  },
+  "notification": {
+    "meaningful_new_findings": true,
+    "published_count": 3,
+    "pending_approval_count": 1
+  }
+}
