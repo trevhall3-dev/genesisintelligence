@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:54:58.970860+00:00",
+  "updated_at": "2026-12-04T23:20:50.190589+00:00",
   "count": 79,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -44,10 +44,9 @@
     {
       "name": "Fermilab",
       "group": "Labs",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "endpoint": "https://news.fnal.gov/",
-      "method": "html"
+      "error": "HTTPSConnectionPool(host='news.fnal.gov', port=443): Read timed out. (read timeout=24)"
     },
     {
       "name": "Lawrence Berkeley National Laboratory",
@@ -83,7 +82,7 @@
       "name": "Pacific Northwest National Laboratory",
       "group": "Labs",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "endpoint": "https://www.pnnl.gov/news",
       "method": "html"
     },
