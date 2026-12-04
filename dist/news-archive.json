@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T01:27:30.114803+00:00",
-  "count": 76,
+  "updated_at": "2026-12-04T12:07:09Z",
+  "count": 79,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -126,6 +126,153 @@
     }
   ],
   "items": [
+    {
+      "id": "alcf-service-enabled-science-workflows-2026-12-02",
+      "title": "ALCF details service-enabled workflows connecting computing, data and scientific agents",
+      "source": "Argonne Leadership Computing Facility",
+      "group": "Labs",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Data"
+      ],
+      "url": "https://www.alcf.anl.gov/news/alcf-workshop-connects-computing-data-and-agents-scientific-workflows",
+      "official_source": "https://www.alcf.anl.gov/news/alcf-workshop-connects-computing-data-and-agents-scientific-workflows",
+      "source_published_at": "2026-12-02",
+      "event_date": "2026-09-30",
+      "project": "ALCF Inference Service / Service-Enabled Science",
+      "participants": [
+        "Argonne National Laboratory / ALCF",
+        "Benoit Côté",
+        "Christine Simpson",
+        "Misha Salim",
+        "Ethan Wong",
+        "Huihuo Zheng"
+      ],
+      "summary": "ALCF's workshop report explains how researchers can combine its Inference Service, Facility API and Globus tools to transfer data, launch jobs and build scientific-agent workflows.",
+      "what_changed": "The December report provides practical demonstrations and training resources from the September 30 workshop, including examples of agent errors requiring scientific validation.",
+      "significance": "Shows how an existing Genesis-supporting inference resource can be used in reproducible research workflows.",
+      "affiliation_evidence": "ALCF's official Genesis page explicitly identifies its Inference Service as a mission resource. The May 26 service announcement independently describes its Genesis role. This connection applies to the service featured in the workshop; it does not establish a separate Genesis award for every demonstrated tool.",
+      "evidence_urls": [
+        "https://www.alcf.anl.gov/genesis-mission",
+        "https://www.alcf.anl.gov/news/alcf-launches-first-large-scale-ai-inference-service-open-science",
+        "https://www.alcf.anl.gov/news/alcf-workshop-connects-computing-data-and-agents-scientific-workflows"
+      ],
+      "editorial_note": "Report publication date differs from the workshop date; demonstrations are not claims of validated autonomous science.",
+      "deduplication_note": "Distinct workflow demonstrations and training coverage beyond the archived November 4 Inference Service hardware-capacity update.",
+      "project_ids": [],
+      "date": "2026-12-04",
+      "gih_added_at": "2026-12-04T12:07:09Z",
+      "gih_added_date": "2026-12-04",
+      "date_basis": "Actual first repository addition; America/New_York. Source publication date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-04T12:07:09Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery"
+    },
+    {
+      "id": "executivegov-genesis-platform-funding-context-2026-12-03",
+      "title": "ExecutiveGov places the Genesis platform funding call in its infrastructure and research context",
+      "source": "ExecutiveGov",
+      "author": "Miles Jamison",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Data"
+      ],
+      "url": "https://www.executivegov.com/articles/doe-opens-genesis-mission-ai-projects-funding-program",
+      "official_source": "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+      "source_published_at": "2026-12-03",
+      "project": "Genesis Mission Platform R&D Partnerships Program",
+      "participants": [
+        "DOE Office of Science / ASCR",
+        "Genesis Mission Consortium",
+        "TechWerx / RTI International",
+        "Oak Ridge National Laboratory"
+      ],
+      "summary": "ExecutiveGov connects the open platform R&D solicitation to American Science Cloud infrastructure, consortium working groups and earlier Genesis project selections.",
+      "what_changed": "A separate December 3 report adds institutional and historical context to DOE's December 2 funding announcement.",
+      "significance": "Explains where the opportunity fits within the broader mission and its existing funding streams.",
+      "affiliation_evidence": "DOE and the consortium explicitly identify the solicitation as the Genesis Mission Platform R&D Partnerships Program. DOE's anniversary fact sheet corroborates the wider mission infrastructure and project portfolio.",
+      "evidence_urls": [
+        "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+        "https://genesismissionconsortium.org/funding-opportunities/platform-rd-partnerships",
+        "https://www.energy.gov/articles/fact-sheet-energy-department-delivering-president-trumps-genesis-mission"
+      ],
+      "editorial_note": "The solicitation anticipates funding; this article announces no new award. The publisher group reflects the original media outlet, not official partnership status.",
+      "deduplication_note": "Retained alongside DOE's announcement because the body adds substantive infrastructure, governance and prior-funding context rather than reproducing substantially identical content.",
+      "project_ids": [],
+      "funding_status": "applications_open_no_awards_announced",
+      "date": "2026-12-04",
+      "gih_added_at": "2026-12-04T12:07:09Z",
+      "gih_added_date": "2026-12-04",
+      "date_basis": "Actual first repository addition; America/New_York. Source publication date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-04T12:07:09Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery"
+    },
+    {
+      "id": "casrai-genesis-platform-application-planning-2026-12-04",
+      "title": "CASRAI examines institutional selection and contracting requirements for Genesis platform funding",
+      "source": "CASRAI",
+      "author": "CASRAI Editorial Board",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "Data"
+      ],
+      "url": "https://casrai.org/news/doe-genesis-platform-rd-partnerships-20-million-2026",
+      "official_source": "https://genesismissionconsortium.org/funding-opportunities/platform-rd-partnerships",
+      "source_published_at": "2026-12-04",
+      "project": "Genesis Mission Platform R&D Partnerships Program",
+      "participants": [
+        "DOE Office of Science / ASCR",
+        "TechWerx / RTI International",
+        "Genesis Mission Consortium",
+        "Boston University Office of Research"
+      ],
+      "summary": "CASRAI explains the call's one-lead-application limit, milestone-based contracting, cost share and data-stewardship requirements, using Boston University's December 11 internal selection deadline as a concrete example.",
+      "what_changed": "New research-administration coverage adds proposal preparation and institutional nomination details beyond the funding announcement.",
+      "significance": "Clarifies practical requirements for teams preparing proposals before the January 15, 2027 external deadline.",
+      "affiliation_evidence": "The official consortium solicitation explicitly establishes the Genesis program, application limit and contracting terms. Boston University's own notice confirms its local selection process.",
+      "evidence_urls": [
+        "https://genesismissionconsortium.org/funding-opportunities/platform-rd-partnerships",
+        "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+        "https://www.bu.edu/research/2026/12/03/genesis-mission-platform-rd-partnerships-program-2027/"
+      ],
+      "editorial_note": "Boston University's deadline is local, not a nationwide deadline. Anticipated funding, optional later years and future selections are not completed awards.",
+      "deduplication_note": "Distinct administrative analysis, including milestone payments and a documented local nomination process, merits a separate article beside DOE and ExecutiveGov coverage.",
+      "project_ids": [],
+      "funding_status": "applications_open_no_awards_announced",
+      "date": "2026-12-04",
+      "gih_added_at": "2026-12-04T12:07:09Z",
+      "gih_added_date": "2026-12-04",
+      "date_basis": "Actual first repository addition; America/New_York. Source publication date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-04T12:07:09Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery"
+    },
     {
       "id": "sbu-genesis-research-roles-2026-12-02",
       "title": "Stony Brook details Genesis research roles in weather, grids and accelerators",
