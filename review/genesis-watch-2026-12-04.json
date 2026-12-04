@@ -1,0 +1,703 @@
+{
+  "checked_at": "2026-12-04T12:10:17Z",
+  "check_date": "2026-12-04",
+  "display_timezone": "America/New_York",
+  "result": "Three confirmed Genesis articles written to the authorized archive and verified live; one significant BattMan interview queued for user approval. Eight newly collected preprints screened out of scope.",
+  "published_items": [
+    {
+      "id": "alcf-service-enabled-science-workflows-2026-12-02",
+      "title": "ALCF details service-enabled workflows connecting computing, data and scientific agents",
+      "source": "Argonne Leadership Computing Facility",
+      "group": "Labs",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Data"
+      ],
+      "url": "https://www.alcf.anl.gov/news/alcf-workshop-connects-computing-data-and-agents-scientific-workflows",
+      "official_source": "https://www.alcf.anl.gov/news/alcf-workshop-connects-computing-data-and-agents-scientific-workflows",
+      "source_published_at": "2026-12-02",
+      "event_date": "2026-09-30",
+      "project": "ALCF Inference Service / Service-Enabled Science",
+      "participants": [
+        "Argonne National Laboratory / ALCF",
+        "Benoit Côté",
+        "Christine Simpson",
+        "Misha Salim",
+        "Ethan Wong",
+        "Huihuo Zheng"
+      ],
+      "summary": "ALCF's workshop report explains how researchers can combine its Inference Service, Facility API and Globus tools to transfer data, launch jobs and build scientific-agent workflows.",
+      "what_changed": "The December report provides practical demonstrations and training resources from the September 30 workshop, including examples of agent errors requiring scientific validation.",
+      "significance": "Shows how an existing Genesis-supporting inference resource can be used in reproducible research workflows.",
+      "affiliation_evidence": "ALCF's official Genesis page explicitly identifies its Inference Service as a mission resource. The May 26 service announcement independently describes its Genesis role. This connection applies to the service featured in the workshop; it does not establish a separate Genesis award for every demonstrated tool.",
+      "evidence_urls": [
+        "https://www.alcf.anl.gov/genesis-mission",
+        "https://www.alcf.anl.gov/news/alcf-launches-first-large-scale-ai-inference-service-open-science",
+        "https://www.alcf.anl.gov/news/alcf-workshop-connects-computing-data-and-agents-scientific-workflows"
+      ],
+      "editorial_note": "Report publication date differs from the workshop date; demonstrations are not claims of validated autonomous science.",
+      "deduplication_note": "Distinct workflow demonstrations and training coverage beyond the archived November 4 Inference Service hardware-capacity update.",
+      "project_ids": [],
+      "date": "2026-12-04",
+      "gih_added_at": "2026-12-04T12:07:09Z",
+      "gih_added_date": "2026-12-04",
+      "date_basis": "Actual first repository addition; America/New_York. Source publication date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-04T12:07:09Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery"
+    },
+    {
+      "id": "executivegov-genesis-platform-funding-context-2026-12-03",
+      "title": "ExecutiveGov places the Genesis platform funding call in its infrastructure and research context",
+      "source": "ExecutiveGov",
+      "author": "Miles Jamison",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Data"
+      ],
+      "url": "https://www.executivegov.com/articles/doe-opens-genesis-mission-ai-projects-funding-program",
+      "official_source": "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+      "source_published_at": "2026-12-03",
+      "project": "Genesis Mission Platform R&D Partnerships Program",
+      "participants": [
+        "DOE Office of Science / ASCR",
+        "Genesis Mission Consortium",
+        "TechWerx / RTI International",
+        "Oak Ridge National Laboratory"
+      ],
+      "summary": "ExecutiveGov connects the open platform R&D solicitation to American Science Cloud infrastructure, consortium working groups and earlier Genesis project selections.",
+      "what_changed": "A separate December 3 report adds institutional and historical context to DOE's December 2 funding announcement.",
+      "significance": "Explains where the opportunity fits within the broader mission and its existing funding streams.",
+      "affiliation_evidence": "DOE and the consortium explicitly identify the solicitation as the Genesis Mission Platform R&D Partnerships Program. DOE's anniversary fact sheet corroborates the wider mission infrastructure and project portfolio.",
+      "evidence_urls": [
+        "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+        "https://genesismissionconsortium.org/funding-opportunities/platform-rd-partnerships",
+        "https://www.energy.gov/articles/fact-sheet-energy-department-delivering-president-trumps-genesis-mission"
+      ],
+      "editorial_note": "The solicitation anticipates funding; this article announces no new award. The publisher group reflects the original media outlet, not official partnership status.",
+      "deduplication_note": "Retained alongside DOE's announcement because the body adds substantive infrastructure, governance and prior-funding context rather than reproducing substantially identical content.",
+      "project_ids": [],
+      "funding_status": "applications_open_no_awards_announced",
+      "date": "2026-12-04",
+      "gih_added_at": "2026-12-04T12:07:09Z",
+      "gih_added_date": "2026-12-04",
+      "date_basis": "Actual first repository addition; America/New_York. Source publication date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-04T12:07:09Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery"
+    },
+    {
+      "id": "casrai-genesis-platform-application-planning-2026-12-04",
+      "title": "CASRAI examines institutional selection and contracting requirements for Genesis platform funding",
+      "source": "CASRAI",
+      "author": "CASRAI Editorial Board",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "Data"
+      ],
+      "url": "https://casrai.org/news/doe-genesis-platform-rd-partnerships-20-million-2026",
+      "official_source": "https://genesismissionconsortium.org/funding-opportunities/platform-rd-partnerships",
+      "source_published_at": "2026-12-04",
+      "project": "Genesis Mission Platform R&D Partnerships Program",
+      "participants": [
+        "DOE Office of Science / ASCR",
+        "TechWerx / RTI International",
+        "Genesis Mission Consortium",
+        "Boston University Office of Research"
+      ],
+      "summary": "CASRAI explains the call's one-lead-application limit, milestone-based contracting, cost share and data-stewardship requirements, using Boston University's December 11 internal selection deadline as a concrete example.",
+      "what_changed": "New research-administration coverage adds proposal preparation and institutional nomination details beyond the funding announcement.",
+      "significance": "Clarifies practical requirements for teams preparing proposals before the January 15, 2027 external deadline.",
+      "affiliation_evidence": "The official consortium solicitation explicitly establishes the Genesis program, application limit and contracting terms. Boston University's own notice confirms its local selection process.",
+      "evidence_urls": [
+        "https://genesismissionconsortium.org/funding-opportunities/platform-rd-partnerships",
+        "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+        "https://www.bu.edu/research/2026/12/03/genesis-mission-platform-rd-partnerships-program-2027/"
+      ],
+      "editorial_note": "Boston University's deadline is local, not a nationwide deadline. Anticipated funding, optional later years and future selections are not completed awards.",
+      "deduplication_note": "Distinct administrative analysis, including milestone payments and a documented local nomination process, merits a separate article beside DOE and ExecutiveGov coverage.",
+      "project_ids": [],
+      "funding_status": "applications_open_no_awards_announced",
+      "date": "2026-12-04",
+      "gih_added_at": "2026-12-04T12:07:09Z",
+      "gih_added_date": "2026-12-04",
+      "date_basis": "Actual first repository addition; America/New_York. Source publication date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-04T12:07:09Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery"
+    }
+  ],
+  "new_pending_items": [
+    {
+      "id": "fnn-ornl-battman-manufacturing-interview-2026-12-03",
+      "title": "ORNL explains BattMan's plans for AI-assisted battery manufacturing",
+      "source": "Federal News Network",
+      "author": "Terry Gerton",
+      "group": "Partners",
+      "category": "AI models",
+      "categories": [
+        "AI models"
+      ],
+      "url": "https://federalnewsnetwork.com/technology-main/2026/12/the-energy-department-is-betting-that-artificial-intelligence-can-help-build-better-batteries/",
+      "official_source": "https://www.energy.gov/cmei/ammto/articles/doe-launches-battery-manufacturing-accelerator-strengthen-us-competitiveness",
+      "source_published_at": "2026-12-03",
+      "project": "Battery Manufacturing Accelerator (BattMan)",
+      "participants": [
+        "Oak Ridge National Laboratory / Chins Chinnasamy",
+        "Pacific Northwest National Laboratory (consortium lead)",
+        "Argonne National Laboratory",
+        "National Laboratory of the Rockies",
+        "DOE CMEI / Advanced Materials and Manufacturing Technologies Office"
+      ],
+      "summary": "An interview with ORNL co-director Chins Chinnasamy details electrode processing, inline defect detection and digital twins, with validated automatic process adjustments described as a future research goal.",
+      "what_changed": "The interview adds ORNL-specific manufacturing methods and validation limits beyond the October 28 consortium launch.",
+      "significance": "Explains how scientific AI could reduce scrap and manufacturing scale-up risk while retaining process validation.",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "affiliation_evidence": "DOE and PNNL identify BattMan as an AMMTO-supported consortium. Binghamton says it aligns with DOE's Genesis vision, but that broad alignment statement does not establish program assignment, a Genesis award or integration with a verified Genesis project. The 297-project registry and reviewed official project records provide no documented linkage. Laboratory participation alone is insufficient.",
+      "evidence_urls": [
+        "https://www.energy.gov/cmei/ammto/articles/doe-launches-battery-manufacturing-accelerator-strengthen-us-competitiveness",
+        "https://www.pnnl.gov/projects/battman",
+        "https://www.pnnl.gov/news-media/new-doe-consortium-advances-si-driven-battery-manufacturing-strengthen-us",
+        "https://www.binghamton.edu/news/story/6564/binghamton-joins-new-doe-backed-consortium",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending_user_approval",
+      "review_status": "pending_user_approval",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "editorial_note": "Closed-loop autonomous operation is an R&D objective, not a demonstrated manufacturing result. Existing approval/publication of an earlier consortium article does not approve this distinct interview.",
+      "deduplication_note": "Preserved as original interview coverage with technical roles and validation cautions; not substantially identical to the archived October 28 PNNL launch article.",
+      "gih_added_at": "2026-12-04T12:07:47Z",
+      "gih_added_date": "2026-12-04",
+      "date": "2026-12-04",
+      "date_basis": "Actual first repository addition to editorial review queue; America/New_York. Preserve on feed promotion; source publication date retained separately.",
+      "discovered_at": "2026-12-04T12:07:47Z",
+      "last_seen": "2026-12-04T12:07:47Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery"
+    }
+  ],
+  "comparison": {
+    "prior_audit": "review/genesis-watch-2026-12-03.json",
+    "prior_audit_commit": "584625efc96e0ee8660555fc08e92d89e36f275f",
+    "archive_before": 76,
+    "archive_after": 79,
+    "queue_before": 94,
+    "queue_after": 95,
+    "overnight_comparison": {
+      "prior_archive_records": 76,
+      "prior_queue_records": 86,
+      "archive_dates_changed": [],
+      "queue_dates_changed": []
+    },
+    "existing_archive_records_unchanged": true,
+    "existing_queue_dates_preserved": true,
+    "reviewed_existing_candidate_count": 8,
+    "duplicate_policy": "Article content, not project identity, determines duplication. Distinct workflow demonstrations, funding context, administrative analysis and original interview details were retained.",
+    "same_topic_articles_retained": [
+      {
+        "new_id": "alcf-service-enabled-science-workflows-2026-12-02",
+        "existing_url": "https://www.alcf.anl.gov/news/new-systems-boost-capabilities-alcf-inference-service",
+        "reason": "Practical workflow demonstrations differ from the earlier hardware-capacity update."
+      },
+      {
+        "new_ids": [
+          "executivegov-genesis-platform-funding-context-2026-12-03",
+          "casrai-genesis-platform-application-planning-2026-12-04"
+        ],
+        "existing_id": "doe-gmp-rd-applications-open-2026-12-02",
+        "reason": "Infrastructure and prior-funding context, and detailed institutional/contracting analysis, add substantively different coverage."
+      },
+      {
+        "new_id": "fnn-ornl-battman-manufacturing-interview-2026-12-03",
+        "existing_id": "cb8488f2f24e7f251808",
+        "reason": "Original ORNL interview adds manufacturing methods and validation limitations beyond the October launch announcement."
+      }
+    ],
+    "supplementary_primary_documents": [
+      {
+        "url": "https://www.bu.edu/research/2026/12/03/genesis-mission-platform-rd-partnerships-program-2027/",
+        "use": "Verified the local nomination deadline and package described in CASRAI's selected article. Used as primary evidence, not treated as a new nationwide program deadline."
+      }
+    ]
+  },
+  "affiliation_verification": {
+    "registry": "dist/projects.json",
+    "registry_project_count": 297,
+    "registry_blob": "3b4c3de23d8e485b1522bd8cc5cfe7c42a9140b2",
+    "alcf": "Confirmed through official documentation naming the exact Inference Service featured in the report as a Genesis resource.",
+    "funding": "Confirmed through the DOE announcement and the consortium's official solicitation.",
+    "battman": "DOE and PNNL establish AMMTO support and project participants. Binghamton's broad Genesis-vision alignment statement is recorded but is insufficient to establish formal project affiliation. No project-specific award, mission assignment or integration record was found.",
+    "no_affiliation_inference_from_lab_or_company_membership": true,
+    "no_affiliation_inference_from_site_navigation": true
+  },
+  "research_scope": {
+    "doe_sources": [
+      "https://www.energy.gov/undersecretaryforscience/genesis-mission/listings/genesis-mission-news",
+      "https://genesismissionconsortium.org/news",
+      "https://genesismissionconsortium.org/funding-opportunities",
+      "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-collaboration"
+    ],
+    "lab_search_domains": [
+      "anl.gov",
+      "bnl.gov",
+      "lbl.gov",
+      "fnal.gov",
+      "slac.stanford.edu",
+      "llnl.gov",
+      "lanl.gov",
+      "sandia.gov",
+      "ornl.gov",
+      "pnnl.gov",
+      "inl.gov",
+      "srnl.gov",
+      "pppl.gov",
+      "nlr.gov",
+      "nrel.gov",
+      "netl.doe.gov",
+      "ameslab.gov",
+      "jlab.org"
+    ],
+    "freshness": "Fresh official-source searches for December 2–4, 2026, supplemented by new collector records and older primary mission/project affiliation documents.",
+    "source_monitor": {
+      "reachable": 9,
+      "total": 16,
+      "failed": [
+        {
+          "name": "Argonne Leadership Computing Facility",
+          "error": "403 Client Error: Forbidden for url: https://www.alcf.anl.gov/news"
+        },
+        {
+          "name": "Argonne National Laboratory",
+          "error": "403 Client Error: Forbidden for url: https://www.anl.gov/news"
+        },
+        {
+          "name": "Fermilab",
+          "error": "HTTPSConnectionPool(host='news.fnal.gov', port=443): Read timed out. (read timeout=24)"
+        },
+        {
+          "name": "Lawrence Berkeley National Laboratory",
+          "error": "403 Client Error: Forbidden for url: https://newscenter.lbl.gov/all-news/"
+        },
+        {
+          "name": "Pacific Northwest National Laboratory",
+          "error": "403 Client Error: Forbidden for url: https://www.pnnl.gov/news"
+        },
+        {
+          "name": "Caltech News",
+          "error": "403 Client Error: Forbidden for url: https://www.caltech.edu/about/news"
+        },
+        {
+          "name": "Stanford Report",
+          "error": "403 Client Error: Forbidden for url: https://news.stanford.edu/"
+        }
+      ]
+    },
+    "limits": "Official-site web searches supplemented failed collector endpoints; search indexing is not exhaustive. TasteBench arXiv full text was inaccessible, but the project owner's official page established its Food System Innovations/Bezos Earth Fund context. No research-performance claims from that inaccessible paper were published.",
+    "screened_nonqualifying": [
+      {
+        "url": "https://www.energy.gov/science/articles/25-years-scidac-making-impossible-possible",
+        "source_published_at": "2026-12-01",
+        "reason": "General scientific-computing retrospective; no material new scientific-AI result or documented Genesis project connection.",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "affiliation_evidence": "General scientific-computing retrospective; no material new scientific-AI result or documented Genesis project connection.",
+        "evidence_urls": [
+          "https://www.energy.gov/science/articles/25-years-scidac-making-impossible-possible"
+        ]
+      },
+      {
+        "url": "https://content.govdelivery.com/accounts/USDOEOS/bulletins/43507d6",
+        "source_published_at": "2026-12-03",
+        "reason": "Newsletter roundup. Its Brookhaven jet-analysis teaser points to an already archived report; the roundup adds no substantive reporting on that research.",
+        "editorial_status": "not_added_existing_report_roundup",
+        "classification": "irrelevant",
+        "affiliation_evidence": "Newsletter roundup. Its Brookhaven jet-analysis teaser points to an already archived report; the roundup adds no substantive reporting on that research.",
+        "evidence_urls": [
+          "https://content.govdelivery.com/accounts/USDOEOS/bulletins/43507d6"
+        ]
+      },
+      {
+        "url": "https://www.energy.gov/cmei/articles/does-office-critical-minerals-and-energy-innovation-and-industry-partners-launch-208",
+        "source_published_at": "2026-12-03",
+        "reason": "PowerAmerica wide-bandgap semiconductor manufacturing awards; no material AI research or documented Genesis connection in the announcement.",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "affiliation_evidence": "PowerAmerica wide-bandgap semiconductor manufacturing awards; no material AI research or documented Genesis connection in the announcement.",
+        "evidence_urls": [
+          "https://www.energy.gov/cmei/articles/does-office-critical-minerals-and-energy-innovation-and-industry-partners-launch-208"
+        ]
+      },
+      {
+        "url": "https://www.energy.gov/cmei/articles/energy-department-announces-digital-infrastructure-innovation-forum",
+        "source_published_at": "2026-12-02",
+        "reason": "General commercial data-center energy, water and interconnection coordination. It does not report a qualifying scientific-AI research development or establish a Genesis project linkage.",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "affiliation_evidence": "General commercial data-center energy, water and interconnection coordination. It does not report a qualifying scientific-AI research development or establish a Genesis project linkage.",
+        "evidence_urls": [
+          "https://www.energy.gov/cmei/articles/energy-department-announces-digital-infrastructure-innovation-forum"
+        ]
+      },
+      {
+        "url": "https://www.ornl.gov/news/element-mixing-opens-new-path-for-materials-discovery/",
+        "source_published_at": "2026-12-03",
+        "reason": "Experimental and theoretical materials-doping research without a reported AI method or documented Genesis connection.",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "affiliation_evidence": "Experimental and theoretical materials-doping research without a reported AI method or documented Genesis connection.",
+        "evidence_urls": [
+          "https://www.ornl.gov/news/element-mixing-opens-new-path-for-materials-discovery/"
+        ]
+      },
+      {
+        "url": "https://www.llnl.gov/article/55321/department-energy-selects-llnl-funding-advance-superhot-geothermal-energy",
+        "source_published_at": "2026-12-03",
+        "reason": "ARPA-E SUPERHOT geothermal fracturing and corrosion research; no scientific-AI development in the article. The website's global SI banner does not establish article affiliation.",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "affiliation_evidence": "ARPA-E SUPERHOT geothermal fracturing and corrosion research; no scientific-AI development in the article. The website's global SI banner does not establish article affiliation.",
+        "evidence_urls": [
+          "https://www.llnl.gov/article/55321/department-energy-selects-llnl-funding-advance-superhot-geothermal-energy"
+        ]
+      },
+      {
+        "url": "https://newscenter.lbl.gov/2026/12/03/biosynthetic-fuel-gives-a-boost-to-the-u-s-navy/",
+        "source_published_at": "2026-12-03",
+        "reason": "Biosynthetic fuel production and flight testing; no reported AI method or documented Genesis project linkage.",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "affiliation_evidence": "Biosynthetic fuel production and flight testing; no reported AI method or documented Genesis project linkage.",
+        "evidence_urls": [
+          "https://newscenter.lbl.gov/2026/12/03/biosynthetic-fuel-gives-a-boost-to-the-u-s-navy/"
+        ]
+      },
+      {
+        "url": "https://www.pnnl.gov/news-media/hidden-ocean-influence-atmospheric-waves-linked-deadly-winter-cold-snaps",
+        "source_published_at": "2026-12-03",
+        "reason": "Climate-dynamics research on ocean oscillations and winter atmospheric waves; no reported AI method or documented Genesis project linkage.",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "affiliation_evidence": "Climate-dynamics research on ocean oscillations and winter atmospheric waves; no reported AI method or documented Genesis project linkage.",
+        "evidence_urls": [
+          "https://www.pnnl.gov/news-media/hidden-ocean-influence-atmospheric-waves-linked-deadly-winter-cold-snaps"
+        ]
+      },
+      {
+        "url": "https://www.llnl.gov/article/55316/llnl-hosts-innovation-network-fusion-energy-workshop",
+        "source_published_at": "2026-12-02",
+        "reason": "INFUSE workshop and fusion-ignition update; no material AI research or documented Genesis project linkage. Related-article links and global site navigation are not evidence.",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "affiliation_evidence": "INFUSE workshop and fusion-ignition update; no material AI research or documented Genesis project linkage. Related-article links and global site navigation are not evidence.",
+        "evidence_urls": [
+          "https://www.llnl.gov/article/55316/llnl-hosts-innovation-network-fusion-energy-workshop"
+        ]
+      }
+    ],
+    "reviewed_preprints": [
+      {
+        "id": "e9b0dc5a371c94916c49",
+        "title": "TasteBench: Multimodal Benchmark for Sensory Prediction, from Molecules to Sustainable Foods",
+        "url": "https://arxiv.org/abs/2610.02599v2",
+        "source_published_at": "2026-10-01T23:52:39Z",
+        "gih_added_at": "2026-12-03T12:50:11.792285+00:00",
+        "gih_added_date": "2026-12-03",
+        "project": "TasteBench",
+        "participants": [
+          "Food System Innovations / Food Intelligence Lab",
+          "Anna T. Thomas",
+          "Sohum Patnaik",
+          "Caroline Cotto",
+          "Benjamin Sanchez-Lengeling"
+        ],
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "affiliation_evidence": "The project owner's official page identifies Food System Innovations, NECTAR sensory data and Bezos Earth Fund support. No qualifying DOE/laboratory project or Genesis connection was documented. The full arXiv page was inaccessible, so no paper-specific performance claims were validated.",
+        "evidence_urls": [
+          "https://www.fsi.org/food-intel-lab",
+          "https://arxiv.org/abs/2610.02599v2"
+        ],
+        "reviewed_at": "2026-12-04T12:07:47Z"
+      },
+      {
+        "id": "f0a61a6b273c65e810a7",
+        "title": "A Systematic Security Analysis of Traffic Signal Controllers",
+        "url": "https://arxiv.org/abs/2611.38403v1",
+        "source_published_at": "2026-11-28T01:02:26Z",
+        "gih_added_at": "2026-12-03T12:50:08.566857+00:00",
+        "gih_added_date": "2026-12-03",
+        "project": "Traffic-signal controller security",
+        "participants": [
+          "University of Houston",
+          "Embry-Riddle Aeronautical University",
+          "U.S. Department of Transportation"
+        ],
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "affiliation_evidence": "The primary paper identifies university authors and USDOT support for traffic-controller cybersecurity. No DOE/laboratory or Genesis project linkage was found; its SCOPE acronym is not evidence of connection to a same-named Genesis project.",
+        "evidence_urls": [
+          "https://arxiv.org/html/2611.38403v1"
+        ],
+        "reviewed_at": "2026-12-04T12:07:47Z"
+      },
+      {
+        "id": "364b6d4f290c7b4df2be",
+        "title": "Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond",
+        "url": "https://arxiv.org/abs/2611.38709v1",
+        "source_published_at": "2026-11-28T10:08:08Z",
+        "gih_added_at": "2026-12-03T12:50:08.566836+00:00",
+        "gih_added_date": "2026-12-03",
+        "project": "Security of System One model applications",
+        "participants": [
+          "Griffith University",
+          "Maincode",
+          "RMIT University",
+          "University of Melbourne",
+          "University of Adelaide"
+        ],
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "affiliation_evidence": "Primary-paper affiliations identify Australian university and company research on general model-application security, with no documented DOE/laboratory or Genesis project connection.",
+        "evidence_urls": [
+          "https://arxiv.org/html/2611.38709v1"
+        ],
+        "reviewed_at": "2026-12-04T12:07:47Z"
+      },
+      {
+        "id": "6862ec2f06ddd5cad97d",
+        "title": "VeriSegue: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators",
+        "url": "https://arxiv.org/abs/2611.38811v1",
+        "source_published_at": "2026-11-28T13:16:46Z",
+        "gih_added_at": "2026-12-03T12:50:08.566800+00:00",
+        "gih_added_date": "2026-12-03",
+        "project": "VeriSegue",
+        "participants": [
+          "University of Chinese Academy of Sciences",
+          "Institute of Computing Technology, Chinese Academy of Sciences",
+          "Inner Mongolia University of Technology"
+        ],
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "affiliation_evidence": "The primary paper concerns hardware verification by these institutions. No qualifying DOE/laboratory or Genesis project connection was documented.",
+        "evidence_urls": [
+          "https://arxiv.org/html/2611.38811v1"
+        ],
+        "reviewed_at": "2026-12-04T12:07:47Z"
+      },
+      {
+        "id": "fa0bd169a1d0c84f85db",
+        "title": "VERVE: Verified Visual Search",
+        "url": "https://arxiv.org/abs/2612.00589v1",
+        "source_published_at": "2026-12-01T00:09:30Z",
+        "gih_added_at": "2026-12-03T12:50:08.566777+00:00",
+        "gih_added_date": "2026-12-03",
+        "project": "VERVE",
+        "participants": [
+          "Technical University of Munich",
+          "Munich Center for Machine Learning",
+          "Helmholtz Munich",
+          "Télécom Paris"
+        ],
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "affiliation_evidence": "Primary-paper affiliations place this AI research outside the DOE/laboratory scope, with no documented Genesis project connection.",
+        "evidence_urls": [
+          "https://arxiv.org/html/2612.00589v1"
+        ],
+        "reviewed_at": "2026-12-04T12:07:47Z"
+      },
+      {
+        "id": "f9417cae4b593edd40c2",
+        "title": "Codit-Bench - Can Large Language Models Find Bugs in Code Auditing?",
+        "url": "https://arxiv.org/abs/2612.01110v1",
+        "source_published_at": "2026-12-01T06:50:01Z",
+        "gih_added_at": "2026-12-03T12:50:08.566743+00:00",
+        "gih_added_date": "2026-12-03",
+        "project": "CoditBench",
+        "participants": [
+          "Shanghai Jiao Tong University",
+          "Massachusetts Institute of Technology"
+        ],
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "affiliation_evidence": "Primary-paper affiliations and content describe general coding-agent benchmarking without a documented DOE/laboratory or Genesis project connection.",
+        "evidence_urls": [
+          "https://arxiv.org/html/2612.01110v1"
+        ],
+        "reviewed_at": "2026-12-04T12:07:47Z"
+      },
+      {
+        "id": "82a9d921cd226fd2ab6f",
+        "title": "Optimization of error diffusion for digital micromirror devices",
+        "url": "https://arxiv.org/abs/2612.03763v1",
+        "source_published_at": "2026-12-02T12:48:45Z",
+        "gih_added_at": "2026-12-03T12:50:08.566689+00:00",
+        "gih_added_date": "2026-12-03",
+        "project": "DMDopt",
+        "participants": [
+          "Vilnius University",
+          "Joint Quantum Institute / University of Maryland",
+          "National Institute of Standards and Technology"
+        ],
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "affiliation_evidence": "The primary paper acknowledges NIST, NSF and AFOSR support for optical-control optimization. NIST participation does not establish DOE or Genesis affiliation; no qualifying connection was found.",
+        "evidence_urls": [
+          "https://arxiv.org/html/2612.03763v1"
+        ],
+        "reviewed_at": "2026-12-04T12:07:47Z"
+      },
+      {
+        "id": "6569e188bc0b64c59179",
+        "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+        "url": "https://arxiv.org/abs/2612.04323v1",
+        "source_published_at": "2026-12-02T18:48:01Z",
+        "gih_added_at": "2026-12-03T12:50:08.566249+00:00",
+        "gih_added_date": "2026-12-03",
+        "project": "Trait Selection Decomposition",
+        "participants": [
+          "Apollo Research",
+          "OpenAI",
+          "Anthropic",
+          "Redwood Research"
+        ],
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "affiliation_evidence": "The primary paper presents general reinforcement-learning dynamics research. Company participation in other Genesis activities does not establish a project-specific connection for this paper; no DOE/laboratory linkage was documented.",
+        "evidence_urls": [
+          "https://arxiv.org/html/2612.04323v1"
+        ],
+        "reviewed_at": "2026-12-04T12:07:47Z"
+      }
+    ]
+  },
+  "approvals_preserved": {
+    "sandia_aigm_lite": {
+      "id": "sandia-aigm-lite-2026-11-05",
+      "status": "Previously approved; unchanged; approval not requested again.",
+      "label": "GENESIS LINK NOT CONFIRMED",
+      "verified_live": true
+    },
+    "sandia_staisys": {
+      "id": "sandia-staisys-grid-ai-testing-2026-10-19",
+      "status": "Existing approval and first-addition date retained.",
+      "label": "GENESIS LINK NOT CONFIRMED",
+      "verified_live": true
+    }
+  },
+  "implementation_audit": {
+    "live_url": "https://genesisintelhub.com/",
+    "live_count": 79,
+    "live_default_sort": "Newest first",
+    "live_top_rows": [
+      {
+        "id": "alcf-service-enabled-science-workflows-2026-12-02",
+        "gih_added_at": "2026-12-04T12:07:09Z",
+        "gih_displayed_date": "Dec 4, 2026",
+        "source_displayed_date": "Dec 2, 2026",
+        "has_affiliation_badge": false
+      },
+      {
+        "id": "executivegov-genesis-platform-funding-context-2026-12-03",
+        "gih_added_at": "2026-12-04T12:07:09Z",
+        "gih_displayed_date": "Dec 4, 2026",
+        "source_displayed_date": "Dec 3, 2026",
+        "has_affiliation_badge": false
+      },
+      {
+        "id": "casrai-genesis-platform-application-planning-2026-12-04",
+        "gih_added_at": "2026-12-04T12:07:09Z",
+        "gih_displayed_date": "Dec 4, 2026",
+        "source_displayed_date": "Dec 4, 2026",
+        "has_affiliation_badge": false
+      }
+    ],
+    "previous_day_articles": "December 3 additions follow all three December 4 additions and retain December 3 added dates.",
+    "stitch_maggie": {
+      "gih_added_at": "2026-11-10T13:37:21Z",
+      "gih_added_date": "2026-11-10",
+      "source_published_at": "2026-11-04",
+      "live_display": "Added to Genesis Intel Nov 10, 2026 · Published Nov 4, 2026",
+      "verified": true
+    },
+    "one_unified_feed": true,
+    "no_separate_doe_ai_si_category": true,
+    "exact_unconfirmed_label": "GENESIS LINK NOT CONFIRMED",
+    "existing_labels_verified_live": true,
+    "frontend_blob": "12279f12213f477dc9eaf6adcf32bd1eb4c7c01f",
+    "worker_blob": "3caaff3a72fddf14c8f4f5a1ffee49d46dbfbd7c",
+    "code_changes_this_run": [],
+    "addition_date_implementation": "Frontend derives displayed addition dates in America/New_York and sorts by persistent gih_added_at. The worker reads the editorial timestamp ledger, preserves earlier dates on upsert and merges archive metadata before database rows. Overnight collector comparison preserved all prior article/candidate date fields.",
+    "refresh_observation": "Initial existing tab and first Refresh showed 76 records. A reload after deployment displayed all 79 records; the three additions appeared first with December 4 added dates and distinct source publication dates.",
+    "database_observation": {
+      "health_article_count": 76,
+      "live_feed_count": 79,
+      "health_label": "D1 synchronized",
+      "interpretation": "The health count trails today's feed. This label does not prove today's rows were imported. No direct D1 write or row-level date verification was performed.",
+      "today_import_verified": false
+    },
+    "known_gaps": {
+      "archive_records_without_gih_added_at": 33,
+      "science_candidates_without_gih_added_at": 77,
+      "note": "Legacy first-addition provenance still requires repository-history recovery. Historical timestamps were not fabricated."
+    },
+    "writes": [
+      {
+        "path": "dist/news-archive.json",
+        "commit_sha": "ee34e5600245a145c30889752742cb64092bbbe7",
+        "content_sha": "799fefa331ed73d34fe820774e56bb28b5c6fb79",
+        "exact_readback": true,
+        "live_verified": true
+      },
+      {
+        "path": "review/science-discoveries.json",
+        "commit_sha": "d35d2f203732ef2cdda4464b4006223f00f94d34",
+        "content_sha": "e05a0e6300b00c4fd876dd3e7b7c0696ce957301",
+        "exact_readback": true
+      }
+    ]
+  },
+  "automation": {
+    "title": "Genesis Intelligence Watch",
+    "id": "6ae87a43e7088191b286ad1076c846dd",
+    "is_enabled": true,
+    "schedule": "Daily at 07:00 America/New_York",
+    "existing_prompt_matches_user_rules": true,
+    "changed_this_run": false
+  },
+  "notification": {
+    "meaningful_new_findings": true,
+    "published": 3,
+    "queued_for_approval": 1,
+    "notify": true
+  }
+}
