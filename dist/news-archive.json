@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:12:46.484580+00:00",
+  "updated_at": "2026-12-04T01:13:39.853275+00:00",
   "count": 76,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -45,7 +45,7 @@
       "name": "Fermilab",
       "group": "Labs",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "endpoint": "https://news.fnal.gov/",
       "method": "html"
     },
@@ -75,7 +75,7 @@
       "name": "Oak Ridge National Laboratory",
       "group": "Labs",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "endpoint": "https://www.ornl.gov/news",
       "method": "html"
     },
