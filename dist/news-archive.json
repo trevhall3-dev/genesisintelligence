@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T01:13:39.853275+00:00",
+  "updated_at": "2026-12-04T01:27:30.114803+00:00",
   "count": 76,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -44,10 +44,9 @@
     {
       "name": "Fermilab",
       "group": "Labs",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "endpoint": "https://news.fnal.gov/",
-      "method": "html"
+      "error": "HTTPSConnectionPool(host='news.fnal.gov', port=443): Read timed out. (read timeout=24)"
     },
     {
       "name": "Lawrence Berkeley National Laboratory",
@@ -67,9 +66,10 @@
     {
       "name": "Los Alamos National Laboratory",
       "group": "Labs",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "404 Client Error: Not Found for url: https://www.lanl.gov/media/news/"
+      "endpoint": "https://www.lanl.gov/media/news/",
+      "method": "html"
     },
     {
       "name": "Oak Ridge National Laboratory",
@@ -82,10 +82,9 @@
     {
       "name": "Pacific Northwest National Laboratory",
       "group": "Labs",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "endpoint": "https://www.pnnl.gov/news",
-      "method": "html"
+      "error": "403 Client Error: Forbidden for url: https://www.pnnl.gov/news"
     },
     {
       "name": "Sandia National Laboratories",
