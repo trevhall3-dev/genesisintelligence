@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T12:07:09Z",
+  "updated_at": "2026-12-04T13:54:58.970860+00:00",
   "count": 79,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -44,9 +44,10 @@
     {
       "name": "Fermilab",
       "group": "Labs",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTPSConnectionPool(host='news.fnal.gov', port=443): Read timed out. (read timeout=24)"
+      "endpoint": "https://news.fnal.gov/",
+      "method": "html"
     },
     {
       "name": "Lawrence Berkeley National Laboratory",
@@ -66,10 +67,9 @@
     {
       "name": "Los Alamos National Laboratory",
       "group": "Labs",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "endpoint": "https://www.lanl.gov/media/news/",
-      "method": "html"
+      "error": "404 Client Error: Not Found for url: https://www.lanl.gov/media/news/"
     },
     {
       "name": "Oak Ridge National Laboratory",
@@ -82,9 +82,10 @@
     {
       "name": "Pacific Northwest National Laboratory",
       "group": "Labs",
-      "ok": false,
-      "count": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.pnnl.gov/news"
+      "ok": true,
+      "count": 1,
+      "endpoint": "https://www.pnnl.gov/news",
+      "method": "html"
     },
     {
       "name": "Sandia National Laboratories",
@@ -126,56 +127,6 @@
     }
   ],
   "items": [
-    {
-      "id": "alcf-service-enabled-science-workflows-2026-12-02",
-      "title": "ALCF details service-enabled workflows connecting computing, data and scientific agents",
-      "source": "Argonne Leadership Computing Facility",
-      "group": "Labs",
-      "category": "Infrastructure",
-      "categories": [
-        "Infrastructure",
-        "AI models",
-        "Data"
-      ],
-      "url": "https://www.alcf.anl.gov/news/alcf-workshop-connects-computing-data-and-agents-scientific-workflows",
-      "official_source": "https://www.alcf.anl.gov/news/alcf-workshop-connects-computing-data-and-agents-scientific-workflows",
-      "source_published_at": "2026-12-02",
-      "event_date": "2026-09-30",
-      "project": "ALCF Inference Service / Service-Enabled Science",
-      "participants": [
-        "Argonne National Laboratory / ALCF",
-        "Benoit Côté",
-        "Christine Simpson",
-        "Misha Salim",
-        "Ethan Wong",
-        "Huihuo Zheng"
-      ],
-      "summary": "ALCF's workshop report explains how researchers can combine its Inference Service, Facility API and Globus tools to transfer data, launch jobs and build scientific-agent workflows.",
-      "what_changed": "The December report provides practical demonstrations and training resources from the September 30 workshop, including examples of agent errors requiring scientific validation.",
-      "significance": "Shows how an existing Genesis-supporting inference resource can be used in reproducible research workflows.",
-      "affiliation_evidence": "ALCF's official Genesis page explicitly identifies its Inference Service as a mission resource. The May 26 service announcement independently describes its Genesis role. This connection applies to the service featured in the workshop; it does not establish a separate Genesis award for every demonstrated tool.",
-      "evidence_urls": [
-        "https://www.alcf.anl.gov/genesis-mission",
-        "https://www.alcf.anl.gov/news/alcf-launches-first-large-scale-ai-inference-service-open-science",
-        "https://www.alcf.anl.gov/news/alcf-workshop-connects-computing-data-and-agents-scientific-workflows"
-      ],
-      "editorial_note": "Report publication date differs from the workshop date; demonstrations are not claims of validated autonomous science.",
-      "deduplication_note": "Distinct workflow demonstrations and training coverage beyond the archived November 4 Inference Service hardware-capacity update.",
-      "project_ids": [],
-      "date": "2026-12-04",
-      "gih_added_at": "2026-12-04T12:07:09Z",
-      "gih_added_date": "2026-12-04",
-      "date_basis": "Actual first repository addition; America/New_York. Source publication date retained separately.",
-      "classification": "confirmed Genesis",
-      "verified_genesis_affiliation": true,
-      "suggested_visible_label": "",
-      "editorial_status": "published",
-      "publication_approved": true,
-      "feed_published": true,
-      "feed_published_at": "2026-12-04T12:07:09Z",
-      "source_method": "editorially-verified-primary-source",
-      "kind": "discovery"
-    },
     {
       "id": "executivegov-genesis-platform-funding-context-2026-12-03",
       "title": "ExecutiveGov places the Genesis platform funding call in its infrastructure and research context",
@@ -259,6 +210,56 @@
       "deduplication_note": "Distinct administrative analysis, including milestone payments and a documented local nomination process, merits a separate article beside DOE and ExecutiveGov coverage.",
       "project_ids": [],
       "funding_status": "applications_open_no_awards_announced",
+      "date": "2026-12-04",
+      "gih_added_at": "2026-12-04T12:07:09Z",
+      "gih_added_date": "2026-12-04",
+      "date_basis": "Actual first repository addition; America/New_York. Source publication date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-04T12:07:09Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery"
+    },
+    {
+      "id": "alcf-service-enabled-science-workflows-2026-12-02",
+      "title": "ALCF details service-enabled workflows connecting computing, data and scientific agents",
+      "source": "Argonne Leadership Computing Facility",
+      "group": "Labs",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Data"
+      ],
+      "url": "https://www.alcf.anl.gov/news/alcf-workshop-connects-computing-data-and-agents-scientific-workflows",
+      "official_source": "https://www.alcf.anl.gov/news/alcf-workshop-connects-computing-data-and-agents-scientific-workflows",
+      "source_published_at": "2026-12-02",
+      "event_date": "2026-09-30",
+      "project": "ALCF Inference Service / Service-Enabled Science",
+      "participants": [
+        "Argonne National Laboratory / ALCF",
+        "Benoit Côté",
+        "Christine Simpson",
+        "Misha Salim",
+        "Ethan Wong",
+        "Huihuo Zheng"
+      ],
+      "summary": "ALCF's workshop report explains how researchers can combine its Inference Service, Facility API and Globus tools to transfer data, launch jobs and build scientific-agent workflows.",
+      "what_changed": "The December report provides practical demonstrations and training resources from the September 30 workshop, including examples of agent errors requiring scientific validation.",
+      "significance": "Shows how an existing Genesis-supporting inference resource can be used in reproducible research workflows.",
+      "affiliation_evidence": "ALCF's official Genesis page explicitly identifies its Inference Service as a mission resource. The May 26 service announcement independently describes its Genesis role. This connection applies to the service featured in the workshop; it does not establish a separate Genesis award for every demonstrated tool.",
+      "evidence_urls": [
+        "https://www.alcf.anl.gov/genesis-mission",
+        "https://www.alcf.anl.gov/news/alcf-launches-first-large-scale-ai-inference-service-open-science",
+        "https://www.alcf.anl.gov/news/alcf-workshop-connects-computing-data-and-agents-scientific-workflows"
+      ],
+      "editorial_note": "Report publication date differs from the workshop date; demonstrations are not claims of validated autonomous science.",
+      "deduplication_note": "Distinct workflow demonstrations and training coverage beyond the archived November 4 Inference Service hardware-capacity update.",
+      "project_ids": [],
       "date": "2026-12-04",
       "gih_added_at": "2026-12-04T12:07:09Z",
       "gih_added_date": "2026-12-04",
@@ -2313,7 +2314,7 @@
     },
     {
       "id": "171d476f823b76b9a8a9",
-      "title": "October 15, 2026 PNNL and Berkeley Lab Lead Genesis Mission Skills Release",
+      "title": "PNNL and Berkeley Lab Lead Genesis Mission Skills Release",
       "summary": "nt Skills’ release to support innovation across the Genesis Mission Karyn Hede, PNNL Open Contributors to the Genesis Agent Skills package represent many national laboratories across the nation. (Image by Derek Munson | Pacific Northwest National Lab",
       "source": "Pacific Northwest National Laboratory",
       "url": "https://www.pnnl.gov/news-media/pnnl-and-berkeley-lab-lead-genesis-mission-skills-release",
@@ -2322,7 +2323,8 @@
       "category": "National challenges",
       "kind": "discovery",
       "source_method": "publisher-direct",
-      "project_ids": []
+      "project_ids": [],
+      "source_published_at": "2026-10-15"
     },
     {
       "id": "51d52bc9b5f3271d66b7",
