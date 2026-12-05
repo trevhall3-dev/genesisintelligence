@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:24:10.801034+00:00",
+  "updated_at": "2026-12-05T12:11:44Z",
   "policy": "Preprints are unreviewed discovery leads, not verified Genesis projects. Confirm source, date, affiliation and relevance before approval; never publish automatically.",
   "queries": [
     "finding root causes",
@@ -12,6 +12,263 @@
     "recentering microelectronics america"
   ],
   "candidates": [
+    {
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "project": "Xanadu–Rolls-Royce–AMD quantum CFD block-encoding simulation on Lux",
+      "participants": [
+        "Xanadu / PennyLane",
+        "Rolls-Royce",
+        "AMD",
+        "ORNL / OLCF (Lux host)"
+      ],
+      "underlying_result_announced_at": "2026-11-24",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "affiliation_evidence": "Execution on Lux and AMD's comparison with Quantum Genesis priorities are documented. ORNL separately allocates roughly half of Lux's capacity to Genesis and half to AMD. Neither the reviewed official mission records nor the 297-project registry identifies this experiment's Genesis assignment or allocation; shared infrastructure and priority alignment do not by themselves confirm affiliation.",
+      "evidence_urls": [
+        "https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/",
+        "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html",
+        "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux",
+        "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/quantum-genesis",
+        "https://www.energy.gov/science/articles/doe-announces-science-applications-quantum-computing",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "verified_relationships": [
+        "The experiment ran on ORNL's Lux system.",
+        "Lux supports Genesis but also provides a separate AMD allocation.",
+        "AMD explicitly maps the benchmark to Quantum Genesis application priorities."
+      ],
+      "unverified_relationships": [
+        "Genesis-specific allocation or project assignment for this experiment.",
+        "A DOE Genesis award to the CFD collaboration."
+      ],
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending_user_approval",
+      "review_status": "pending_user_approval",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "editorial_note": "Classical simulation of a quantum algorithm component, not execution on a fault-tolerant quantum computer, demonstrated quantum advantage, or a full aircraft-engine simulation. November 24 primary reports are not a new December experiment.",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "id": "xanadu-rolls-royce-amd-lux-collaboration-2026-11-24",
+      "title": "Xanadu, Rolls-Royce and AMD report aerospace quantum-workflow progress on Lux",
+      "source": "Xanadu",
+      "authors": [
+        "Ben Lau",
+        "Lara Watson"
+      ],
+      "url": "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+      "official_source": "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+      "source_published_at": "2026-11-24",
+      "summary": "The partners report a 40-qubit block-encoding simulation for a 2,048-by-2,048 fluid-dynamics mesh, completed classically on 64 Lux GPUs in under 18 hours.",
+      "what_changed": "The November announcement describes progress beyond the March benchmark and adds the collaborators' industrial-readiness perspectives.",
+      "significance": "Shows how industry can test quantum algorithms and identify resource bottlenecks before fault-tolerant hardware becomes available.",
+      "deduplication_note": "Original collaboration announcement and participant commentary; distinct from the companion algorithm/compiler and hardware-networking analyses.",
+      "gih_added_at": "2026-12-05T12:11:44Z",
+      "gih_added_date": "2026-12-05",
+      "date": "2026-12-05",
+      "date_basis": "Actual first repository addition to editorial review queue; America/New_York. Preserve on feed promotion; source publication date retained separately.",
+      "discovered_at": "2026-12-05T12:11:44Z",
+      "last_seen": "2026-12-05T12:11:44Z"
+    },
+    {
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "project": "Xanadu–Rolls-Royce–AMD quantum CFD block-encoding simulation on Lux",
+      "participants": [
+        "Xanadu / PennyLane",
+        "Rolls-Royce",
+        "AMD",
+        "ORNL / OLCF (Lux host)"
+      ],
+      "underlying_result_announced_at": "2026-11-24",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "affiliation_evidence": "Execution on Lux and AMD's comparison with Quantum Genesis priorities are documented. ORNL separately allocates roughly half of Lux's capacity to Genesis and half to AMD. Neither the reviewed official mission records nor the 297-project registry identifies this experiment's Genesis assignment or allocation; shared infrastructure and priority alignment do not by themselves confirm affiliation.",
+      "evidence_urls": [
+        "https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/",
+        "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html",
+        "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux",
+        "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/quantum-genesis",
+        "https://www.energy.gov/science/articles/doe-announces-science-applications-quantum-computing",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "verified_relationships": [
+        "The experiment ran on ORNL's Lux system.",
+        "Lux supports Genesis but also provides a separate AMD allocation.",
+        "AMD explicitly maps the benchmark to Quantum Genesis application priorities."
+      ],
+      "unverified_relationships": [
+        "Genesis-specific allocation or project assignment for this experiment.",
+        "A DOE Genesis award to the CFD collaboration."
+      ],
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending_user_approval",
+      "review_status": "pending_user_approval",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "editorial_note": "Classical simulation of a quantum algorithm component, not execution on a fault-tolerant quantum computer, demonstrated quantum advantage, or a full aircraft-engine simulation. November 24 primary reports are not a new December experiment.",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "id": "pennylane-cfd-compiler-lux-2026-11-24",
+      "title": "PennyLane details algorithm and compiler changes behind the Lux CFD simulation",
+      "source": "PennyLane / Xanadu",
+      "authors": [
+        "David Ren",
+        "Kalman Szenes",
+        "Ali Asadi",
+        "Joseph Lee",
+        "Jay Soni",
+        "Leigh Lapworth",
+        "Jose M Monsalve Diaz"
+      ],
+      "url": "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux",
+      "official_source": "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux",
+      "source_published_at": "2026-11-24",
+      "summary": "The technical walkthrough explains block-encoding optimizations, structured compilation and distributed simulation used to scale the CFD benchmark on Lux.",
+      "what_changed": "It documents phase-gradient data loading, compiler handling of loops and subroutines, and multi-node GPU support beyond the earlier March workflow.",
+      "significance": "Provides implementation detail for researchers estimating quantum-resource costs and validating larger programs classically.",
+      "deduplication_note": "Substantial original algorithm and compiler detail beyond the corporate announcement and AMD's hardware-focused report.",
+      "gih_added_at": "2026-12-05T12:11:44Z",
+      "gih_added_date": "2026-12-05",
+      "date": "2026-12-05",
+      "date_basis": "Actual first repository addition to editorial review queue; America/New_York. Preserve on feed promotion; source publication date retained separately.",
+      "discovered_at": "2026-12-05T12:11:44Z",
+      "last_seen": "2026-12-05T12:11:44Z"
+    },
+    {
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "project": "Xanadu–Rolls-Royce–AMD quantum CFD block-encoding simulation on Lux",
+      "participants": [
+        "Xanadu / PennyLane",
+        "Rolls-Royce",
+        "AMD",
+        "ORNL / OLCF (Lux host)"
+      ],
+      "underlying_result_announced_at": "2026-11-24",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "affiliation_evidence": "Execution on Lux and AMD's comparison with Quantum Genesis priorities are documented. ORNL separately allocates roughly half of Lux's capacity to Genesis and half to AMD. Neither the reviewed official mission records nor the 297-project registry identifies this experiment's Genesis assignment or allocation; shared infrastructure and priority alignment do not by themselves confirm affiliation.",
+      "evidence_urls": [
+        "https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/",
+        "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html",
+        "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux",
+        "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/quantum-genesis",
+        "https://www.energy.gov/science/articles/doe-announces-science-applications-quantum-computing",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "verified_relationships": [
+        "The experiment ran on ORNL's Lux system.",
+        "Lux supports Genesis but also provides a separate AMD allocation.",
+        "AMD explicitly maps the benchmark to Quantum Genesis application priorities."
+      ],
+      "unverified_relationships": [
+        "Genesis-specific allocation or project assignment for this experiment.",
+        "A DOE Genesis award to the CFD collaboration."
+      ],
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending_user_approval",
+      "review_status": "pending_user_approval",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "editorial_note": "Classical simulation of a quantum algorithm component, not execution on a fault-tolerant quantum computer, demonstrated quantum advantage, or a full aircraft-engine simulation. November 24 primary reports are not a new December experiment.",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "id": "amd-lux-quantum-cfd-benchmark-2026-11-24",
+      "title": "AMD analyzes Lux scaling and Quantum Genesis relevance of a CFD benchmark",
+      "source": "AMD",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html",
+      "official_source": "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html",
+      "source_published_at": "2026-11-24",
+      "summary": "AMD reports how the 40-qubit simulation fit within one Lux rack and analyzes GPU memory, network traffic and scaling, while comparing the work with DOE's quantum application priorities.",
+      "what_changed": "The hardware-focused account supplies execution and communication measurements and a priority-by-priority interpretation of the benchmark.",
+      "significance": "Helps assess what current SI/HPC infrastructure can contribute to quantum-algorithm preparation; the priority mapping does not establish a mission award.",
+      "deduplication_note": "Distinct system measurements and mission-priority analysis, preserved separately from Xanadu's partnership report and PennyLane's software walkthrough.",
+      "gih_added_at": "2026-12-05T12:11:44Z",
+      "gih_added_date": "2026-12-05",
+      "date": "2026-12-05",
+      "date_basis": "Actual first repository addition to editorial review queue; America/New_York. Preserve on feed promotion; source publication date retained separately.",
+      "discovered_at": "2026-12-05T12:11:44Z",
+      "last_seen": "2026-12-05T12:11:44Z"
+    },
+    {
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "project": "Xanadu–Rolls-Royce–AMD quantum CFD block-encoding simulation on Lux",
+      "participants": [
+        "Xanadu / PennyLane",
+        "Rolls-Royce",
+        "AMD",
+        "ORNL / OLCF (Lux host)"
+      ],
+      "underlying_result_announced_at": "2026-11-24",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "affiliation_evidence": "Execution on Lux and AMD's comparison with Quantum Genesis priorities are documented. ORNL separately allocates roughly half of Lux's capacity to Genesis and half to AMD. Neither the reviewed official mission records nor the 297-project registry identifies this experiment's Genesis assignment or allocation; shared infrastructure and priority alignment do not by themselves confirm affiliation.",
+      "evidence_urls": [
+        "https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/",
+        "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html",
+        "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux",
+        "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/quantum-genesis",
+        "https://www.energy.gov/science/articles/doe-announces-science-applications-quantum-computing",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "verified_relationships": [
+        "The experiment ran on ORNL's Lux system.",
+        "Lux supports Genesis but also provides a separate AMD allocation.",
+        "AMD explicitly maps the benchmark to Quantum Genesis application priorities."
+      ],
+      "unverified_relationships": [
+        "Genesis-specific allocation or project assignment for this experiment.",
+        "A DOE Genesis award to the CFD collaboration."
+      ],
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending_user_approval",
+      "review_status": "pending_user_approval",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "editorial_note": "Classical simulation of a quantum algorithm component, not execution on a fault-tolerant quantum computer, demonstrated quantum advantage, or a full aircraft-engine simulation. November 24 primary reports are not a new December experiment.",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "id": "qcr-lux-cfd-comparison-2026-12-04",
+      "title": "Quantum Computing Report compares the March and November Lux CFD workflows",
+      "source": "Quantum Computing Report / Global Quantum Intelligence",
+      "url": "https://quantumcomputingreport.com/xanadu-rolls-royce-and-amd-simulate-40-qubit-aerospace-fluid-dynamics-block-encoding-on-ornls-lux-supercomputer/",
+      "official_source": "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux",
+      "source_published_at": "2026-12-04",
+      "summary": "A December 4 sector report synthesizes the earlier collaboration reports and compares mesh size, simulated qubits, memory and execution resources across the March and November demonstrations.",
+      "what_changed": "New comparative reporting on an existing November result; it does not describe a new December experiment.",
+      "significance": "Offers an accessible cross-source comparison of the software and hardware changes. The differing workloads do not establish an apples-to-apples runtime speedup.",
+      "deduplication_note": "Retained as a distinct cross-source technical synthesis with an explicit comparison table, rather than suppressing it solely because it covers the same experiment.",
+      "gih_added_at": "2026-12-05T12:11:44Z",
+      "gih_added_date": "2026-12-05",
+      "date": "2026-12-05",
+      "date_basis": "Actual first repository addition to editorial review queue; America/New_York. Preserve on feed promotion; source publication date retained separately.",
+      "discovered_at": "2026-12-05T12:11:44Z",
+      "last_seen": "2026-12-05T12:11:44Z"
+    },
     {
       "id": "fnn-ornl-battman-manufacturing-interview-2026-12-03",
       "title": "ORNL explains BattMan's plans for AI-assisted battery manufacturing",
@@ -104,7 +361,7 @@
       "id": "f0a61a6b273c65e810a7",
       "url": "https://arxiv.org/abs/2611.38403v1",
       "title": "A Systematic Security Analysis of Traffic Signal Controllers",
-      "abstract_unverified": "Traffic signal controllers translate detector observations, engineering parameters, and supervisory commands into signal indications governing vehicle and pedestrian movements. We conduct a systematic security analysis of three traffic signal controllers: Open Controller, developed with the City of Helsinki and field-tested in its J\u00e4tk\u00e4saari living lab; SCOPE, a USDOT-funded dual-controller system field-tested at an Orlando intersection on ATC cabinet hardware; and openTLC. We identify 17 security-relevant software findings. We characterize the findings by CWE-mapped root causes, triggering conditions, and observed effects, and separately classify attacker access and validation scope. In the evaluated configurations, four findings are reach",
+      "abstract_unverified": "Traffic signal controllers translate detector observations, engineering parameters, and supervisory commands into signal indications governing vehicle and pedestrian movements. We conduct a systematic security analysis of three traffic signal controllers: Open Controller, developed with the City of Helsinki and field-tested in its Jätkäsaari living lab; SCOPE, a USDOT-funded dual-controller system field-tested at an Orlando intersection on ATC cabinet hardware; and openTLC. We identify 17 security-relevant software findings. We characterize the findings by CWE-mapped root causes, triggering conditions, and observed effects, and separately classify attacker access and validation scope. In the evaluated configurations, four findings are reach",
       "source": "arXiv",
       "published_at_source": "2026-11-28T01:02:26Z",
       "source_published_at": "2026-11-28T01:02:26Z",
@@ -230,7 +487,7 @@
         "Technical University of Munich",
         "Munich Center for Machine Learning",
         "Helmholtz Munich",
-        "T\u00e9l\u00e9com Paris"
+        "Télécom Paris"
       ],
       "reviewed_at": "2026-12-04T12:07:47Z",
       "affiliation_evidence": "Primary-paper affiliations place this AI research outside the DOE/laboratory scope, with no documented Genesis project connection.",
@@ -354,7 +611,7 @@
       "official_source": "https://www.pnnl.gov/publications/si-model-separating-lightning-ignition-improves-wildfire-prediction",
       "source_published_at": "2026-12-01",
       "underlying_paper_published_at": "2026-09-23",
-      "project": "HyperFACETS \u2014 two-step CNN prediction of lightning-ignited wildfire",
+      "project": "HyperFACETS — two-step CNN prediction of lightning-ignited wildfire",
       "participants": [
         "Pacific Northwest National Laboratory",
         "University of California Davis",
@@ -425,7 +682,7 @@
       "significance": "Offers implementers a reusable architecture for making scientific datasets easier to document and share.",
       "classification": "Genesis link not confirmed",
       "verified_genesis_affiliation": false,
-      "affiliation_evidence": "The report's author appendix and RDA organizational profile confirm Anderson's PNNL participation. The specification describes an RDA\u2013Microsoft initiative; full-document search, targeted mission searches and the 297-project registry did not establish a Genesis project connection.",
+      "affiliation_evidence": "The report's author appendix and RDA organizational profile confirm Anderson's PNNL participation. The specification describes an RDA–Microsoft initiative; full-document search, targeted mission searches and the 297-project registry did not establish a Genesis project connection.",
       "evidence_urls": [
         "https://www.pnnl.gov/publications-reports",
         "https://www.pnnl.gov/publications/rda-data-director-agentic-ai-blueprint-wg-recommendation-data-director-agentic-ai-tool",
@@ -473,11 +730,11 @@
       "last_seen": "2026-12-01T12:09:43Z",
       "source_method": "editorially-verified-primary-source",
       "kind": "discovery",
-      "project": "Laboratory autonomy \u2014 reward functions and executable workflows",
+      "project": "Laboratory autonomy — reward functions and executable workflows",
       "participants": [
-        "Sergei V. Kalinin \u2014 University of Tennessee / Pacific Northwest National Laboratory",
+        "Sergei V. Kalinin — University of Tennessee / Pacific Northwest National Laboratory",
         "University of Tennessee coauthors",
-        "Timur Bazhirov \u2014 Mat3ra.com"
+        "Timur Bazhirov — Mat3ra.com"
       ],
       "summary": "A peer-reviewed perspective proposes cost-aware information gathering, hypotheses translated into executable experimental actions, and explicit reward design for autonomous laboratories. It offers design principles rather than a demonstrated performance improvement.",
       "what_changed": "The November 20 journal publication develops a practical framework for connecting AI planning with physical experiments; newly reviewed for GIH on December 1.",
@@ -659,7 +916,7 @@
       "source_method": "editorially-verified-primary-source",
       "group": "Labs",
       "category": "Infrastructure",
-      "project": "STAISYS \u2014 Scaled Testing for AI Systems / AI-FORTS",
+      "project": "STAISYS — Scaled Testing for AI Systems / AI-FORTS",
       "project_ids": [],
       "participants": [
         "DOE Office of Cybersecurity, Energy Security, and Emergency Response",
@@ -766,7 +1023,7 @@
       "id": "ff091e75db301b0a9d4d",
       "url": "https://arxiv.org/abs/2611.27179v1",
       "title": "Inject, Encode, Navigate: Feature-Wise Time Injection for Rectified Flow with Bidirectional Feature Encoding",
-      "abstract_unverified": "Vision-model-based robotic navigation has gained increasing popularity, yet existing approaches still struggle to deliver effective and efficient navigation performance, \\textit{e.g.}, diffusion-based policies that require costly iterative denoising. In this work, we propose three improvements to bridge these gaps. First, we adopt a rectified flow framework to reduce the required inference steps to one while achieving comparable or even superior performance. Second, we leverage a bidirectional Mamba-based visual encoder that employs selective state-space modeling to more effectively capture bidirectional temporal dependencies across observation frames, even with longer input sequences. Most importantly, we find that na\u00efvely combining these ",
+      "abstract_unverified": "Vision-model-based robotic navigation has gained increasing popularity, yet existing approaches still struggle to deliver effective and efficient navigation performance, \\textit{e.g.}, diffusion-based policies that require costly iterative denoising. In this work, we propose three improvements to bridge these gaps. First, we adopt a rectified flow framework to reduce the required inference steps to one while achieving comparable or even superior performance. Second, we leverage a bidirectional Mamba-based visual encoder that employs selective state-space modeling to more effectively capture bidirectional temporal dependencies across observation frames, even with longer input sequences. Most importantly, we find that naïvely combining these ",
       "source": "arXiv",
       "published_at_source": "2026-11-20T06:10:09Z",
       "discovery_query": "finding root causes",
@@ -901,7 +1158,7 @@
       "id": "ff846a0b256155fb3378",
       "url": "https://arxiv.org/abs/2611.18700v1",
       "title": "Optical Appearances and Multiple Lensed Rings of Self-Interacting Boson Stars with a Double-Well Potential",
-      "abstract_unverified": "As horizon-scale imaging opens a new era of strong-field gravity tests, self-interacting boson stars have emerged as compelling dark matter candidates and natural black hole mimickers. We systematically investigate the optical appearances and multiple lensed rings of such horizonless objects illuminated by a geometrically thin accretion disk. To overcome the severe numerical stiffness caused by the slowly decaying scalar tail, we introduce a robust hybrid metric reconstruction framework---seamlessly bridging an interior 6-parameter Pad\u00e9 approximant to the exact exterior Schwarzschild spacetime via a globally $C^2$-continuous cubic spline. This ensures high-precision ray-tracing across the entire domain. For the adopted double-well potential",
+      "abstract_unverified": "As horizon-scale imaging opens a new era of strong-field gravity tests, self-interacting boson stars have emerged as compelling dark matter candidates and natural black hole mimickers. We systematically investigate the optical appearances and multiple lensed rings of such horizonless objects illuminated by a geometrically thin accretion disk. To overcome the severe numerical stiffness caused by the slowly decaying scalar tail, we introduce a robust hybrid metric reconstruction framework---seamlessly bridging an interior 6-parameter Padé approximant to the exact exterior Schwarzschild spacetime via a globally $C^2$-continuous cubic spline. This ensures high-precision ray-tracing across the entire domain. For the adopted double-well potential",
       "source": "arXiv",
       "published_at_source": "2026-11-05T13:48:51Z",
       "discovery_query": "finding root causes",
@@ -1171,7 +1428,7 @@
       "id": "4f47f18dbf9fb50e3f1b",
       "url": "https://arxiv.org/abs/2610.30624v1",
       "title": "Robust M-Estimation for Spliced Power-Law Models Under Cusp-Type Non-Regularity",
-      "abstract_unverified": "Statistical modeling of heavy-tailed data with bounded or finite body behaviour often relies on composite or spliced distributions characterized by structural thresholds. Because the probability density function features a sharp directional shift (a cusp) at the join point, the classical log-likelihood function exhibits a discontinuity in its first derivative, causing standard Cram\u00e9r-Rao regularity conditions and maximum likelihood frameworks to break down. To overcome this non-regularity, we develop a robust, log-transformed asymmetric Huber M-estimation framework for the structural threshold, coupled with conditional shape maximum likelihood estimators. We derive a closed-form parameter-balancing condition that analytically guarantees Fis",
+      "abstract_unverified": "Statistical modeling of heavy-tailed data with bounded or finite body behaviour often relies on composite or spliced distributions characterized by structural thresholds. Because the probability density function features a sharp directional shift (a cusp) at the join point, the classical log-likelihood function exhibits a discontinuity in its first derivative, causing standard Cramér-Rao regularity conditions and maximum likelihood frameworks to break down. To overcome this non-regularity, we develop a robust, log-transformed asymmetric Huber M-estimation framework for the structural threshold, coupled with conditional shape maximum likelihood estimators. We derive a closed-form parameter-balancing condition that analytically guarantees Fis",
       "source": "arXiv",
       "published_at_source": "2026-10-22T02:38:39Z",
       "discovery_query": "finding root causes",
@@ -1261,7 +1518,7 @@
       "id": "788bc37391ebbb0ff364",
       "url": "https://arxiv.org/abs/2610.20436v2",
       "title": "LAO+: Focused, Multi-Replica Accelerated Orthogonal Sampling for Robust Binding Free Energy Predictions",
-      "abstract_unverified": "We introduce Lambda-ABF-OPES+ ($\\text{LAO+}$), a multi-replica framework for absolute binding free energy (ABFE) calculations that accelerates both the alchemical transformation and the slow ``orthogonal'' motions coupled to it. At the core of $\\text{LAO+}$ is a partitioned $\u03bb$-dynamics scheme that concentrates sampling on the abrupt rehydration of the binding pocket, the main bottleneck of ligand decoupling, while Hamiltonian replica exchange relays configurations along the entire alchemical path. This drives a fourfold gain in convergence speed for the rate-limiting leg over our previous $\\text{LAO}$ method, which was itself up to ninefold faster than Lambda-ABF, an overall gain of up to $\\sim$36-fold. Applied to 28 protein--ligand comple",
+      "abstract_unverified": "We introduce Lambda-ABF-OPES+ ($\\text{LAO+}$), a multi-replica framework for absolute binding free energy (ABFE) calculations that accelerates both the alchemical transformation and the slow ``orthogonal'' motions coupled to it. At the core of $\\text{LAO+}$ is a partitioned $λ$-dynamics scheme that concentrates sampling on the abrupt rehydration of the binding pocket, the main bottleneck of ligand decoupling, while Hamiltonian replica exchange relays configurations along the entire alchemical path. This drives a fourfold gain in convergence speed for the rate-limiting leg over our previous $\\text{LAO}$ method, which was itself up to ninefold faster than Lambda-ABF, an overall gain of up to $\\sim$36-fold. Applied to 28 protein--ligand comple",
       "source": "arXiv",
       "published_at_source": "2026-10-14T16:25:51Z",
       "discovery_query": "accelerating drug discovery",
