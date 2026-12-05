@@ -1,0 +1,589 @@
+{
+  "check_date": "2026-12-05",
+  "display_timezone": "America/New_York",
+  "published_items": [
+    {
+      "id": "rdworld-genesis-external-funding-lab-route-2026-12-04",
+      "title": "R&D World examines the separate funding route for labs in the Genesis platform call",
+      "source": "R&D World",
+      "author": "Julia Rock-Torcivia",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Data"
+      ],
+      "url": "https://www.rdworldonline.com/doe-genesis-mission-platform-funding-call/",
+      "official_source": "https://genesismissionconsortium.org/funding-opportunities/platform-rd-partnerships",
+      "source_published_at": "2026-12-04",
+      "project": "Genesis Mission Platform R&D Partnerships Program",
+      "participants": [
+        "DOE Office of Science / Advanced Scientific Computing Research",
+        "Genesis Mission Consortium",
+        "TechWerx / RTI International",
+        "Prospective external applicants and DOE laboratory collaborators"
+      ],
+      "summary": "R&D World examines why the platform call funds outside organizations while DOE plans a separate route for laboratory collaborators. It reports that details of that laboratory process remained unspecified at publication.",
+      "what_changed": "Original reporting adds the unresolved laboratory-funding mechanism and compares it with other Genesis funding arrangements; DOE had not answered the outlet's request for comment when published.",
+      "significance": "Clarifies a practical distinction for laboratory–industry and laboratory–university teams preparing applications.",
+      "affiliation_evidence": "DOE explicitly names this Genesis program. The official consortium solicitation excludes national laboratories and FFRDCs from direct funding and states that DOE intends to fund laboratory personnel separately.",
+      "evidence_urls": [
+        "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+        "https://genesismissionconsortium.org/funding-opportunities/platform-rd-partnerships",
+        "https://www.rdworldonline.com/doe-genesis-mission-platform-funding-call/"
+      ],
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "project_ids": [],
+      "editorial_note": "Open solicitation, not a new award. The absence of a detailed laboratory process is reported as of the article's publication.",
+      "deduplication_note": "Distinct original reporting and laboratory-funding analysis beyond the archived DOE announcement, ExecutiveGov context and CASRAI application guidance.",
+      "funding_status": "applications_open_no_awards_announced",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "gih_added_at": "2026-12-05T12:11:42Z",
+      "gih_added_date": "2026-12-05",
+      "date": "2026-12-05",
+      "date_basis": "Actual first repository addition; America/New_York. Source publication date retained separately.",
+      "feed_published_at": "2026-12-05T12:11:42Z"
+    }
+  ],
+  "new_pending_items": [
+    {
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "project": "Xanadu–Rolls-Royce–AMD quantum CFD block-encoding simulation on Lux",
+      "participants": [
+        "Xanadu / PennyLane",
+        "Rolls-Royce",
+        "AMD",
+        "ORNL / OLCF (Lux host)"
+      ],
+      "underlying_result_announced_at": "2026-11-24",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "affiliation_evidence": "Execution on Lux and AMD's comparison with Quantum Genesis priorities are documented. ORNL separately allocates roughly half of Lux's capacity to Genesis and half to AMD. Neither the reviewed official mission records nor the 297-project registry identifies this experiment's Genesis assignment or allocation; shared infrastructure and priority alignment do not by themselves confirm affiliation.",
+      "evidence_urls": [
+        "https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/",
+        "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html",
+        "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux",
+        "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/quantum-genesis",
+        "https://www.energy.gov/science/articles/doe-announces-science-applications-quantum-computing",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "verified_relationships": [
+        "The experiment ran on ORNL's Lux system.",
+        "Lux supports Genesis but also provides a separate AMD allocation.",
+        "AMD explicitly maps the benchmark to Quantum Genesis application priorities."
+      ],
+      "unverified_relationships": [
+        "Genesis-specific allocation or project assignment for this experiment.",
+        "A DOE Genesis award to the CFD collaboration."
+      ],
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending_user_approval",
+      "review_status": "pending_user_approval",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "editorial_note": "Classical simulation of a quantum algorithm component, not execution on a fault-tolerant quantum computer, demonstrated quantum advantage, or a full aircraft-engine simulation. November 24 primary reports are not a new December experiment.",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "id": "xanadu-rolls-royce-amd-lux-collaboration-2026-11-24",
+      "title": "Xanadu, Rolls-Royce and AMD report aerospace quantum-workflow progress on Lux",
+      "source": "Xanadu",
+      "authors": [
+        "Ben Lau",
+        "Lara Watson"
+      ],
+      "url": "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+      "official_source": "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+      "source_published_at": "2026-11-24",
+      "summary": "The partners report a 40-qubit block-encoding simulation for a 2,048-by-2,048 fluid-dynamics mesh, completed classically on 64 Lux GPUs in under 18 hours.",
+      "what_changed": "The November announcement describes progress beyond the March benchmark and adds the collaborators' industrial-readiness perspectives.",
+      "significance": "Shows how industry can test quantum algorithms and identify resource bottlenecks before fault-tolerant hardware becomes available.",
+      "deduplication_note": "Original collaboration announcement and participant commentary; distinct from the companion algorithm/compiler and hardware-networking analyses.",
+      "gih_added_at": "2026-12-05T12:11:44Z",
+      "gih_added_date": "2026-12-05",
+      "date": "2026-12-05",
+      "date_basis": "Actual first repository addition to editorial review queue; America/New_York. Preserve on feed promotion; source publication date retained separately.",
+      "discovered_at": "2026-12-05T12:11:44Z",
+      "last_seen": "2026-12-05T12:11:44Z"
+    },
+    {
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "project": "Xanadu–Rolls-Royce–AMD quantum CFD block-encoding simulation on Lux",
+      "participants": [
+        "Xanadu / PennyLane",
+        "Rolls-Royce",
+        "AMD",
+        "ORNL / OLCF (Lux host)"
+      ],
+      "underlying_result_announced_at": "2026-11-24",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "affiliation_evidence": "Execution on Lux and AMD's comparison with Quantum Genesis priorities are documented. ORNL separately allocates roughly half of Lux's capacity to Genesis and half to AMD. Neither the reviewed official mission records nor the 297-project registry identifies this experiment's Genesis assignment or allocation; shared infrastructure and priority alignment do not by themselves confirm affiliation.",
+      "evidence_urls": [
+        "https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/",
+        "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html",
+        "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux",
+        "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/quantum-genesis",
+        "https://www.energy.gov/science/articles/doe-announces-science-applications-quantum-computing",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "verified_relationships": [
+        "The experiment ran on ORNL's Lux system.",
+        "Lux supports Genesis but also provides a separate AMD allocation.",
+        "AMD explicitly maps the benchmark to Quantum Genesis application priorities."
+      ],
+      "unverified_relationships": [
+        "Genesis-specific allocation or project assignment for this experiment.",
+        "A DOE Genesis award to the CFD collaboration."
+      ],
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending_user_approval",
+      "review_status": "pending_user_approval",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "editorial_note": "Classical simulation of a quantum algorithm component, not execution on a fault-tolerant quantum computer, demonstrated quantum advantage, or a full aircraft-engine simulation. November 24 primary reports are not a new December experiment.",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "id": "pennylane-cfd-compiler-lux-2026-11-24",
+      "title": "PennyLane details algorithm and compiler changes behind the Lux CFD simulation",
+      "source": "PennyLane / Xanadu",
+      "authors": [
+        "David Ren",
+        "Kalman Szenes",
+        "Ali Asadi",
+        "Joseph Lee",
+        "Jay Soni",
+        "Leigh Lapworth",
+        "Jose M Monsalve Diaz"
+      ],
+      "url": "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux",
+      "official_source": "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux",
+      "source_published_at": "2026-11-24",
+      "summary": "The technical walkthrough explains block-encoding optimizations, structured compilation and distributed simulation used to scale the CFD benchmark on Lux.",
+      "what_changed": "It documents phase-gradient data loading, compiler handling of loops and subroutines, and multi-node GPU support beyond the earlier March workflow.",
+      "significance": "Provides implementation detail for researchers estimating quantum-resource costs and validating larger programs classically.",
+      "deduplication_note": "Substantial original algorithm and compiler detail beyond the corporate announcement and AMD's hardware-focused report.",
+      "gih_added_at": "2026-12-05T12:11:44Z",
+      "gih_added_date": "2026-12-05",
+      "date": "2026-12-05",
+      "date_basis": "Actual first repository addition to editorial review queue; America/New_York. Preserve on feed promotion; source publication date retained separately.",
+      "discovered_at": "2026-12-05T12:11:44Z",
+      "last_seen": "2026-12-05T12:11:44Z"
+    },
+    {
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "project": "Xanadu–Rolls-Royce–AMD quantum CFD block-encoding simulation on Lux",
+      "participants": [
+        "Xanadu / PennyLane",
+        "Rolls-Royce",
+        "AMD",
+        "ORNL / OLCF (Lux host)"
+      ],
+      "underlying_result_announced_at": "2026-11-24",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "affiliation_evidence": "Execution on Lux and AMD's comparison with Quantum Genesis priorities are documented. ORNL separately allocates roughly half of Lux's capacity to Genesis and half to AMD. Neither the reviewed official mission records nor the 297-project registry identifies this experiment's Genesis assignment or allocation; shared infrastructure and priority alignment do not by themselves confirm affiliation.",
+      "evidence_urls": [
+        "https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/",
+        "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html",
+        "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux",
+        "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/quantum-genesis",
+        "https://www.energy.gov/science/articles/doe-announces-science-applications-quantum-computing",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "verified_relationships": [
+        "The experiment ran on ORNL's Lux system.",
+        "Lux supports Genesis but also provides a separate AMD allocation.",
+        "AMD explicitly maps the benchmark to Quantum Genesis application priorities."
+      ],
+      "unverified_relationships": [
+        "Genesis-specific allocation or project assignment for this experiment.",
+        "A DOE Genesis award to the CFD collaboration."
+      ],
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending_user_approval",
+      "review_status": "pending_user_approval",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "editorial_note": "Classical simulation of a quantum algorithm component, not execution on a fault-tolerant quantum computer, demonstrated quantum advantage, or a full aircraft-engine simulation. November 24 primary reports are not a new December experiment.",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "id": "amd-lux-quantum-cfd-benchmark-2026-11-24",
+      "title": "AMD analyzes Lux scaling and Quantum Genesis relevance of a CFD benchmark",
+      "source": "AMD",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html",
+      "official_source": "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html",
+      "source_published_at": "2026-11-24",
+      "summary": "AMD reports how the 40-qubit simulation fit within one Lux rack and analyzes GPU memory, network traffic and scaling, while comparing the work with DOE's quantum application priorities.",
+      "what_changed": "The hardware-focused account supplies execution and communication measurements and a priority-by-priority interpretation of the benchmark.",
+      "significance": "Helps assess what current SI/HPC infrastructure can contribute to quantum-algorithm preparation; the priority mapping does not establish a mission award.",
+      "deduplication_note": "Distinct system measurements and mission-priority analysis, preserved separately from Xanadu's partnership report and PennyLane's software walkthrough.",
+      "gih_added_at": "2026-12-05T12:11:44Z",
+      "gih_added_date": "2026-12-05",
+      "date": "2026-12-05",
+      "date_basis": "Actual first repository addition to editorial review queue; America/New_York. Preserve on feed promotion; source publication date retained separately.",
+      "discovered_at": "2026-12-05T12:11:44Z",
+      "last_seen": "2026-12-05T12:11:44Z"
+    },
+    {
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "project": "Xanadu–Rolls-Royce–AMD quantum CFD block-encoding simulation on Lux",
+      "participants": [
+        "Xanadu / PennyLane",
+        "Rolls-Royce",
+        "AMD",
+        "ORNL / OLCF (Lux host)"
+      ],
+      "underlying_result_announced_at": "2026-11-24",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "affiliation_evidence": "Execution on Lux and AMD's comparison with Quantum Genesis priorities are documented. ORNL separately allocates roughly half of Lux's capacity to Genesis and half to AMD. Neither the reviewed official mission records nor the 297-project registry identifies this experiment's Genesis assignment or allocation; shared infrastructure and priority alignment do not by themselves confirm affiliation.",
+      "evidence_urls": [
+        "https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/",
+        "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html",
+        "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux",
+        "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/quantum-genesis",
+        "https://www.energy.gov/science/articles/doe-announces-science-applications-quantum-computing",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "verified_relationships": [
+        "The experiment ran on ORNL's Lux system.",
+        "Lux supports Genesis but also provides a separate AMD allocation.",
+        "AMD explicitly maps the benchmark to Quantum Genesis application priorities."
+      ],
+      "unverified_relationships": [
+        "Genesis-specific allocation or project assignment for this experiment.",
+        "A DOE Genesis award to the CFD collaboration."
+      ],
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending_user_approval",
+      "review_status": "pending_user_approval",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "editorial_note": "Classical simulation of a quantum algorithm component, not execution on a fault-tolerant quantum computer, demonstrated quantum advantage, or a full aircraft-engine simulation. November 24 primary reports are not a new December experiment.",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "id": "qcr-lux-cfd-comparison-2026-12-04",
+      "title": "Quantum Computing Report compares the March and November Lux CFD workflows",
+      "source": "Quantum Computing Report / Global Quantum Intelligence",
+      "url": "https://quantumcomputingreport.com/xanadu-rolls-royce-and-amd-simulate-40-qubit-aerospace-fluid-dynamics-block-encoding-on-ornls-lux-supercomputer/",
+      "official_source": "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux",
+      "source_published_at": "2026-12-04",
+      "summary": "A December 4 sector report synthesizes the earlier collaboration reports and compares mesh size, simulated qubits, memory and execution resources across the March and November demonstrations.",
+      "what_changed": "New comparative reporting on an existing November result; it does not describe a new December experiment.",
+      "significance": "Offers an accessible cross-source comparison of the software and hardware changes. The differing workloads do not establish an apples-to-apples runtime speedup.",
+      "deduplication_note": "Retained as a distinct cross-source technical synthesis with an explicit comparison table, rather than suppressing it solely because it covers the same experiment.",
+      "gih_added_at": "2026-12-05T12:11:44Z",
+      "gih_added_date": "2026-12-05",
+      "date": "2026-12-05",
+      "date_basis": "Actual first repository addition to editorial review queue; America/New_York. Preserve on feed promotion; source publication date retained separately.",
+      "discovered_at": "2026-12-05T12:11:44Z",
+      "last_seen": "2026-12-05T12:11:44Z"
+    }
+  ],
+  "comparison": {
+    "prior_audit": "review/genesis-watch-2026-12-04.json",
+    "prior_audit_commit": "439e1a39c5195afd6e1e185eb38f41c4d4eb21ef",
+    "archive_before": 79,
+    "archive_after": 80,
+    "queue_before": 95,
+    "queue_after": 99,
+    "overnight": {
+      "archive_existing": 79,
+      "queue_existing": 95,
+      "archive_added_dates_changed": [],
+      "queue_added_dates_changed": [],
+      "source_date_enrichment": {
+        "url": "https://www.pnnl.gov/news-media/pnnl-and-berkeley-lab-lead-genesis-mission-skills-release",
+        "before": null,
+        "after": "2026-10-15",
+        "feed_date_unchanged": "2026-10-15"
+      },
+      "new_overnight_candidates": 0
+    },
+    "all_preexisting_archive_records_unchanged_by_this_run": true,
+    "all_preexisting_queue_records_unchanged_by_this_run": true,
+    "new_overnight_preprints": 0,
+    "deduplication_policy": "Only substantially identical content is suppressed. Distinct participant perspectives, algorithm/compiler details, hardware scaling analysis and cross-source comparative reporting are retained as separate records, with the underlying November result clearly distinguished from December coverage."
+  },
+  "affiliation_verification": {
+    "registry_path": "dist/projects.json",
+    "registry_project_count": 297,
+    "registry_blob": "5cad32735b113e9227b906f3aa1520ca272723b8",
+    "registry_matches_for_xanadu_rolls_royce_pennylane": 0,
+    "funding": "Official DOE and consortium documents expressly establish the Genesis program and separate laboratory funding route.",
+    "lux": "Documented Lux use and priority alignment are retained as positive evidence, but ORNL explicitly divides computing time between Genesis and AMD. No official assignment or allocation for this experiment was found. It remains unconfirmed rather than inheriting the host system's mission affiliation.",
+    "positive_lux_evidence_urls": [
+      "https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/",
+      "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html",
+      "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux"
+    ],
+    "official_mission_cross_checks": [
+      "https://www.energy.gov/undersecretaryforscience/genesis-mission/quantum-genesis",
+      "https://www.energy.gov/science/articles/doe-announces-science-applications-quantum-computing",
+      "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+    ],
+    "no_affiliation_inference_from_lab_membership": true,
+    "no_affiliation_inference_from_shared_computing_alone": true
+  },
+  "research_scope": {
+    "doe_sources": [
+      "https://www.energy.gov/undersecretaryforscience/genesis-mission/listings/genesis-mission-news",
+      "https://genesismissionconsortium.org/news",
+      "https://genesismissionconsortium.org/funding-opportunities",
+      "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-collaboration"
+    ],
+    "lab_search_domains": [
+      "anl.gov",
+      "bnl.gov",
+      "lbl.gov",
+      "fnal.gov",
+      "slac.stanford.edu",
+      "llnl.gov",
+      "lanl.gov",
+      "sandia.gov",
+      "ornl.gov",
+      "pnnl.gov",
+      "inl.gov",
+      "srnl.gov",
+      "pppl.gov",
+      "nlr.gov",
+      "nrel.gov",
+      "netl.doe.gov",
+      "ameslab.gov",
+      "jlab.org"
+    ],
+    "freshness": "Fresh December 3–5 searches across DOE and all 17 laboratory domains, supplemented by official news/research indexes, the overnight collector and original project documents. Older primary reports surfaced by new December coverage were independently dated and checked.",
+    "source_monitor": {
+      "reachable": 10,
+      "total": 16,
+      "failed": [
+        {
+          "name": "Argonne Leadership Computing Facility",
+          "error": "403 Client Error: Forbidden for url: https://www.alcf.anl.gov/news"
+        },
+        {
+          "name": "Argonne National Laboratory",
+          "error": "403 Client Error: Forbidden for url: https://www.anl.gov/news"
+        },
+        {
+          "name": "Lawrence Berkeley National Laboratory",
+          "error": "403 Client Error: Forbidden for url: https://newscenter.lbl.gov/all-news/"
+        },
+        {
+          "name": "Los Alamos National Laboratory",
+          "error": "404 Client Error: Not Found for url: https://www.lanl.gov/media/news/"
+        },
+        {
+          "name": "Caltech News",
+          "error": "403 Client Error: Forbidden for url: https://www.caltech.edu/about/news"
+        },
+        {
+          "name": "Stanford Report",
+          "error": "403 Client Error: Forbidden for url: https://news.stanford.edu/"
+        }
+      ]
+    },
+    "screened_nonqualifying": [
+      {
+        "url": "https://quantumzeitgeist.com/genesis-mission-platform-doe-seeks/",
+        "source_published_at": "2026-12-05",
+        "classification": "confirmed Genesis",
+        "editorial_status": "suppressed_substantially_identical_content",
+        "reason": "The short body restates the archived DOE announcement's amount, topics, collaboration requirement, administrator and deadline, without additional reporting, technical detail or substantive perspective.",
+        "evidence_urls": [
+          "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform"
+        ]
+      },
+      {
+        "url": "https://quantumcomputingreport.com/u-s-department-of-energy-launches-20-million-genesis-mission-platform-rd-partnerships-call-open-to-quantum-ai-and-modeling-teams/",
+        "source_published_at": "2026-12-04",
+        "classification": "confirmed Genesis",
+        "editorial_status": "not_added_quality_verification",
+        "reason": "The article's distinguishing quantum-sector framing says the solicitation explicitly encompasses quantum-information workflows. The reviewed solicitation and AmSC documentation do not substantiate that explicit wording. This does not establish quantum projects are ineligible; the article's distinctive claim remains unverified.",
+        "evidence_urls": [
+          "https://genesismissionconsortium.org/funding-opportunities/platform-rd-partnerships",
+          "https://amsc-docs-d762d2.gitlab.io/"
+        ]
+      },
+      {
+        "url": "https://quantumzeitgeist.com/xanadu-largest-quantum-amd-lux-workflow/",
+        "source_published_at": "2026-11-24",
+        "classification": "Genesis link not confirmed",
+        "editorial_status": "suppressed_substantially_identical_content",
+        "reason": "The body follows the Xanadu announcement's metrics and participant quotations without substantive additional reporting. Its assertion that the experiment is part of Quantum Genesis is not independently established.",
+        "evidence_urls": [
+          "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+          "https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/"
+        ]
+      },
+      {
+        "url": "https://www.hpcwire.com/off-the-wire/doe-announces-up-to-20m-in-funding-to-advance-the-genesis-mission-platform/",
+        "source_published_at": "2026-12-04",
+        "classification": "confirmed Genesis",
+        "editorial_status": "not_added_source_body_inaccessible",
+        "reason": "Indexed as an Off the Wire press release about the already archived DOE solicitation. Body retrieval failed; no content-level duplicate conclusion or publication was made.",
+        "evidence_urls": [
+          "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform"
+        ]
+      },
+      {
+        "url": "https://www.bnl.gov/newsroom/news.php?a=123247",
+        "source_published_at": "2026-12-03",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "reason": "Primary report describes direct plasma injection and beam-dynamics simulations for heavy ions, not material AI research or an identified Genesis project.",
+        "evidence_urls": [
+          "https://www.bnl.gov/newsroom/news.php?a=123247"
+        ]
+      },
+      {
+        "url": "https://www.emsl.pnnl.gov/proposals/call-assured-si-autonomous-biology-campaign-fy-2027",
+        "classification": "Genesis link not confirmed",
+        "editorial_status": "already_archived_no_substantive_change",
+        "reason": "Existing archive id 94453b9e61550de43188; a December campaign period is not a new publication date. No substantive newly announced result established.",
+        "evidence_urls": [
+          "https://www.emsl.pnnl.gov/proposals/call-assured-si-autonomous-biology-campaign-fy-2027"
+        ]
+      },
+      {
+        "url": "https://computing.llnl.gov/about/newsroom/neurips2026",
+        "source_published_at": "2026-11-23",
+        "classification": "Genesis link not confirmed",
+        "editorial_status": "not_added_event_index",
+        "reason": "Conference-acceptance index rather than a substantive research-results report. Linked NeurIPS primary abstracts were inaccessible; project affiliation was not inferred from authors' participation in other Genesis work.",
+        "evidence_urls": [
+          "https://computing.llnl.gov/about/newsroom/neurips2026",
+          "https://neurips.cc/virtual/2026/poster/155879",
+          "https://neurips.cc/virtual/2026/poster/149301"
+        ]
+      },
+      {
+        "url": "https://www.pnnl.gov/publications/unsupervised-semantic-segmentation-models-region-interest-identification",
+        "source_published_at": "2026-12-01",
+        "underlying_paper_published_at": "2026-04-27",
+        "classification": "Genesis link not confirmed",
+        "editorial_status": "not_added_no_material_new_update",
+        "reason": "The December catalog entry repeats the abstract of an April paper benchmarking nine segmentation methods on 30 tissue-image tiles. It establishes no new result or major deployment. Publisher-indexed metadata identifies NIH HuBMAP funding and an EMSL project originating in 2020, not Genesis. A new catalog date was not treated as a new paper.",
+        "evidence_urls": [
+          "https://www.pnnl.gov/publications/unsupervised-semantic-segmentation-models-region-interest-identification",
+          "https://pubs.acs.org/doi/10.1021/jasms.5c00216",
+          "https://doi.org/10.46936/staf.proj.2020.51770/60000309"
+        ],
+        "verification_limit": "Publisher-indexed history/funding and the PNNL abstract were available; ACS full text was inaccessible."
+      }
+    ],
+    "limits": "Search indexes and publisher access are incomplete. Official-site searches supplement six failed collector endpoints. No event date, crawl date or catalog update was automatically treated as a publisher's original publication date."
+  },
+  "approvals_preserved": {
+    "sandia_aigm_lite": {
+      "status": "Previously approved; unchanged; not requested again",
+      "label": "GENESIS LINK NOT CONFIRMED",
+      "verified_live": true
+    },
+    "sandia_staisys": {
+      "status": "Previously approved; unchanged",
+      "label": "GENESIS LINK NOT CONFIRMED",
+      "verified_live": true
+    },
+    "battman": {
+      "status": "Previously queued; unchanged; no approval inferred"
+    }
+  },
+  "implementation_audit": {
+    "live_url": "https://genesisintelhub.com/",
+    "frontend_blob": "12279f12213f477dc9eaf6adcf32bd1eb4c7c01f",
+    "worker_blob": "3caaff3a72fddf14c8f4f5a1ffee49d46dbfbd7c",
+    "code_changes_this_run": [],
+    "addition_date_implementation": "Unchanged frontend displays added dates in America/New_York and sorts by persistent addition timestamp. Worker code preserves earlier editorial timestamps on upsert and gives archive metadata precedence over D1 rows. All existing added dates survived the overnight collector.",
+    "known_gaps": {
+      "archive_records_without_gih_added_at": 33,
+      "science_candidates_without_gih_added_at": 77,
+      "note": "Legacy first-addition provenance requires repository-history recovery; no dates were fabricated."
+    },
+    "writes": [
+      {
+        "path": "dist/news-archive.json",
+        "commit_sha": "e6b87980a926a821aa8896b4f6225cfd0189a7a6",
+        "content_sha": "aa61158a52fa28da0d0ef3af7e99e90242f590a7",
+        "exact_readback": true,
+        "live_verified": true
+      },
+      {
+        "path": "review/science-discoveries.json",
+        "commit_sha": "e639a553c61b162fd661884df1f852570b883abe",
+        "content_sha": "a7f601581e2394fc9aad903dbc08bf9c996fda4b",
+        "exact_readback": true
+      }
+    ],
+    "live_count": 80,
+    "live_default_sort": "Newest first",
+    "live_top_rows": [
+      {
+        "id": "rdworld-genesis-external-funding-lab-route-2026-12-04",
+        "gih_added_at": "2026-12-05T12:11:42Z",
+        "gih_displayed_date": "Dec 5, 2026",
+        "source_displayed_date": "Dec 4, 2026",
+        "has_affiliation_badge": false
+      }
+    ],
+    "previous_day_articles": "All three December 4 additions follow the new December 5 article, retaining December 4 added dates and their separate source dates.",
+    "stitch_maggie": {
+      "gih_added_at": "2026-11-10T13:37:21Z",
+      "gih_added_date": "2026-11-10",
+      "source_published_at": "2026-11-04",
+      "live_display": "Added to Genesis Intel Nov 10, 2026 · Published Nov 4, 2026",
+      "verified": true
+    },
+    "one_unified_feed": true,
+    "no_separate_doe_ai_si_category": true,
+    "exact_unconfirmed_label": "GENESIS LINK NOT CONFIRMED",
+    "existing_labels_verified_live": true,
+    "refresh_observation": "Initial checks showed the previous 79-item deployment. A later Refresh displayed 80 records with the new R&D World article first and its December 5 added date separately labeled from December 4 publication.",
+    "database_observation": {
+      "health_article_count": 79,
+      "live_feed_count": 80,
+      "health_label": "D1 synchronized",
+      "today_import_verified": false,
+      "interpretation": "The health count trails today's feed. Live publication is verified, but neither today's D1 import nor row-level date persistence was directly verified."
+    }
+  },
+  "notification": {
+    "meaningful_new_findings": true,
+    "published_archive_records": 1,
+    "queued_for_approval": 4,
+    "notify": true
+  },
+  "checked_at": "2026-12-05T12:14:49Z",
+  "result": "One confirmed Genesis funding-analysis article published and verified live. Four substantively distinct reports on a Lux quantum-CFD experiment queued with unconfirmed Genesis affiliation."
+}
