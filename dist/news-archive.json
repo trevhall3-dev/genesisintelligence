@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:20:50.190589+00:00",
+  "updated_at": "2026-12-05T08:01:29.031483+00:00",
   "count": 79,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -44,9 +44,10 @@
     {
       "name": "Fermilab",
       "group": "Labs",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTPSConnectionPool(host='news.fnal.gov', port=443): Read timed out. (read timeout=24)"
+      "endpoint": "https://news.fnal.gov/",
+      "method": "html"
     },
     {
       "name": "Lawrence Berkeley National Laboratory",
