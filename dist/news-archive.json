@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T08:01:29.031483+00:00",
-  "count": 79,
+  "updated_at": "2026-12-05T12:11:42Z",
+  "count": 80,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,55 @@
     }
   ],
   "items": [
+    {
+      "id": "rdworld-genesis-external-funding-lab-route-2026-12-04",
+      "title": "R&D World examines the separate funding route for labs in the Genesis platform call",
+      "source": "R&D World",
+      "author": "Julia Rock-Torcivia",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Data"
+      ],
+      "url": "https://www.rdworldonline.com/doe-genesis-mission-platform-funding-call/",
+      "official_source": "https://genesismissionconsortium.org/funding-opportunities/platform-rd-partnerships",
+      "source_published_at": "2026-12-04",
+      "project": "Genesis Mission Platform R&D Partnerships Program",
+      "participants": [
+        "DOE Office of Science / Advanced Scientific Computing Research",
+        "Genesis Mission Consortium",
+        "TechWerx / RTI International",
+        "Prospective external applicants and DOE laboratory collaborators"
+      ],
+      "summary": "R&D World examines why the platform call funds outside organizations while DOE plans a separate route for laboratory collaborators. It reports that details of that laboratory process remained unspecified at publication.",
+      "what_changed": "Original reporting adds the unresolved laboratory-funding mechanism and compares it with other Genesis funding arrangements; DOE had not answered the outlet's request for comment when published.",
+      "significance": "Clarifies a practical distinction for laboratory–industry and laboratory–university teams preparing applications.",
+      "affiliation_evidence": "DOE explicitly names this Genesis program. The official consortium solicitation excludes national laboratories and FFRDCs from direct funding and states that DOE intends to fund laboratory personnel separately.",
+      "evidence_urls": [
+        "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+        "https://genesismissionconsortium.org/funding-opportunities/platform-rd-partnerships",
+        "https://www.rdworldonline.com/doe-genesis-mission-platform-funding-call/"
+      ],
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "project_ids": [],
+      "editorial_note": "Open solicitation, not a new award. The absence of a detailed laboratory process is reported as of the article's publication.",
+      "deduplication_note": "Distinct original reporting and laboratory-funding analysis beyond the archived DOE announcement, ExecutiveGov context and CASRAI application guidance.",
+      "funding_status": "applications_open_no_awards_announced",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "gih_added_at": "2026-12-05T12:11:42Z",
+      "gih_added_date": "2026-12-05",
+      "date": "2026-12-05",
+      "date_basis": "Actual first repository addition; America/New_York. Source publication date retained separately.",
+      "feed_published_at": "2026-12-05T12:11:42Z"
+    },
     {
       "id": "executivegov-genesis-platform-funding-context-2026-12-03",
       "title": "ExecutiveGov places the Genesis platform funding call in its infrastructure and research context",
