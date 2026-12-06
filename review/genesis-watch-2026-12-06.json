@@ -1,0 +1,403 @@
+{
+  "check_date": "2026-12-06",
+  "checked_at": "2026-12-06T12:16:24Z",
+  "display_timezone": "America/New_York",
+  "result": "One newly qualifying DOE/laboratory AI-infrastructure initiative added to editorial review. One previously approved PNNL perspective published after resolving its source identity. Corrected Lux metadata and five existing unconfirmed-research display labels; verified the live 83-article feed.",
+  "published_items": [
+    {
+      "id": "pnnl-kalinin-autonomy-rewards-workflows-2026-11-20",
+      "title": "PNNL-coauthored perspective sets out design principles for autonomous laboratories",
+      "url": "https://www.nature.com/articles/s42256-026-01339-0",
+      "source_published_at": "2026-11-20",
+      "gih_added_at": "2026-12-01T12:09:43Z",
+      "gih_added_date": "2026-12-01",
+      "classification": "Genesis link not confirmed",
+      "editorial_status": "published_under_existing_user_approval",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "project": "Laboratory autonomy — reward functions and executable workflows",
+      "participants": [
+        "Sergei V. Kalinin — University of Tennessee / Pacific Northwest National Laboratory",
+        "Boris N. Slautin, Yu Liu, Elham Foadian, Gerd Duscher and Mahshid Ahmadi — University of Tennessee",
+        "Timur Bazhirov — Mat3ra.com"
+      ],
+      "official_source": "https://www.nature.com/articles/s42256-026-01339-0",
+      "what_changed": "The November 20 journal publication develops a practical framework for connecting AI planning with physical experiments; newly reviewed for GIH on December 1.",
+      "significance": "Addresses the gap between language-based planning and reliable instrument execution, relevant to scientific-AI laboratory design.",
+      "affiliation_evidence": "The publisher lists Kalinin's PNNL affiliation and NSF support; PNNL independently documents his joint appointment. No project-specific Genesis linkage was verified in the paper metadata, acknowledgements, mission searches or project registry. PNNL's broader Genesis autonomy work does not establish this paper's affiliation.",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s42256-026-01339-0",
+        "https://doi.org/10.26434/chemrxiv.10002018/v1",
+        "https://www.pnnl.gov/publications/accelerating-materials-discovery-ai",
+        "https://www.pnnl.gov/news-media/autonomy-accelerates-science-national-scale",
+        "https://www.pnnl.gov/people/sergei-kalinin"
+      ],
+      "live_verified": true,
+      "approval_basis": {
+        "match_basis": "Unique repository candidate matching approved item description and December 1 collector date; the prior approval list did not itself contain a URL.",
+        "review_audit": "review/genesis-watch-2026-12-01.json",
+        "source_verification_at": "2026-12-06T12:11:56Z"
+      },
+      "publication_date_note": "Source publication November 20, first repository addition December 1, feed promotion December 6; promotion did not bump GIH added-at."
+    }
+  ],
+  "new_pending_items": [
+    {
+      "id": "doe-digital-infrastructure-innovation-forum-2026-12-02",
+      "title": "DOE launches laboratory-supported forum for AI data-center infrastructure",
+      "url": "https://www.energy.gov/cmei/articles/energy-department-announces-digital-infrastructure-innovation-forum",
+      "source_published_at": "2026-12-02",
+      "gih_added_at": "2026-12-06T12:10:32Z",
+      "gih_added_date": "2026-12-06",
+      "classification": "Genesis link not confirmed",
+      "editorial_status": "pending_user_approval",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "project": "Digital Infrastructure Innovation Forum",
+      "participants": [
+        "DOE Office of Critical Minerals and Energy Innovation / Industrial Technologies Office",
+        "U.S. National Laboratories — technical support; individual working-group assignments not yet specified",
+        "Google",
+        "Microsoft",
+        "Amazon",
+        "Verrus",
+        "DigitalBridge",
+        "QTS Data Centers",
+        "Southern Company",
+        "Xcel Energy",
+        "Virginia Department of Energy",
+        "Utah Office of Energy Development",
+        "National Association of State Energy Officials",
+        "National Association of Regulatory Utility Commissioners"
+      ],
+      "official_source": "https://www.energy.gov/cmei/articles/energy-department-announces-digital-infrastructure-innovation-forum",
+      "what_changed": "The December 2 announcement establishes a new coordination initiative and plans industry-led technical working groups supported by national laboratories. DOE will connect participants with existing REFLEX and DC Cool programs; group deliverables and participation details are still forthcoming.",
+      "significance": "A national technical collaboration addressing power, cooling and construction constraints on AI infrastructure, with explicit links to laboratory modeling and technology-demonstration resources. This is an initiative launch, not a reported research breakthrough or new funding award.",
+      "affiliation_evidence": "The official announcement and program page place the Forum in DOE's Critical Minerals and Energy Innovation / Industrial Technologies organization. They document laboratory support and links to REFLEX, DC Cool and Building America. The reviewed mission and consortium searches and 297-project registry do not identify a project-specific Genesis designation. DOE/laboratory participation, overlapping industry participants and AI infrastructure relevance alone do not establish Genesis affiliation.",
+      "evidence_urls": [
+        "https://www.energy.gov/cmei/articles/energy-department-announces-digital-infrastructure-innovation-forum",
+        "https://www.energy.gov/cmei/ito/digital-infrastructure-innovation-forum",
+        "https://www.energy.gov/cmei/ito/industrial-technologies-office",
+        "https://reflex.lbl.gov/",
+        "https://datacenters.lbl.gov/",
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission",
+        "https://genesismissionconsortium.org/news"
+      ],
+      "publication_approved": false,
+      "feed_published": false
+    }
+  ],
+  "metadata_corrections": [
+    {
+      "id": "xanadu-amd-rolls-royce-lux-2026-11-24",
+      "source_url": "https://xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+      "reason": "A www/non-www URL variant was manually promoted as a fresh record despite a December 5 review entry. Its Genesis-related classification also failed to trigger the required display label.",
+      "before": {
+        "gih_added_at": "2026-12-06T09:31:31.649Z",
+        "gih_added_date": "2026-12-06",
+        "classification": "Genesis-related",
+        "suggested_visible_label": "NOT GENESIS"
+      },
+      "after": {
+        "gih_added_at": "2026-12-05T12:11:44Z",
+        "gih_added_date": "2026-12-05",
+        "date": "2026-12-05",
+        "source_published_at": "2026-11-24",
+        "classification": "Genesis link not confirmed",
+        "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+        "feed_published_at": "2026-12-06T09:31:31.649Z"
+      },
+      "approval_preserved": true,
+      "review_status_reconciled": "approved / published",
+      "source_evidence": "Original review commit e639a553c61b162fd661884df1f852570b883abe; matching article body and publisher URL. ORNL explicitly divides Lux capacity between Genesis and AMD; no new experiment-specific mission assignment verified.",
+      "evidence_urls": [
+        "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+        "https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/"
+      ],
+      "live_verified": true
+    },
+    {
+      "ids": [
+        "a1c89f3385110400f467",
+        "a4c2d0b9994174084cf7",
+        "b701c5994025227540a5",
+        "94453b9e61550de43188",
+        "cb8488f2f24e7f251808"
+      ],
+      "reason": "Five existing EMSL/BattMan records already stated no confirmed mission affiliation but used the obsolete Related AI & SI Research classification, which the frontend did not display as a badge.",
+      "after": {
+        "classification": "Genesis link not confirmed",
+        "suggested_visible_label": "GENESIS LINK NOT CONFIRMED"
+      },
+      "date_fields_unchanged": true,
+      "publication_status_unchanged": true,
+      "live_verified": true
+    }
+  ],
+  "comparison": {
+    "baseline_audit_commit": "a7a9a207f1fff6e1bdce43392a9edaac4132e363",
+    "previous_run": {
+      "archive_count": 80,
+      "review_count": 99
+    },
+    "at_start": {
+      "archive_count": 82,
+      "review_count": 99,
+      "archive_sha": "3c2acb39da683cdba1ee27c5f74a11b009ef7345",
+      "review_sha": "64ea97b0faefd73409838fd5336c9312ff673be6"
+    },
+    "overnight_additions": [
+      "https://genesisintelhub.com/briefings/2026-12-06.html",
+      "https://xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design"
+    ],
+    "overnight_existing_archive_records_unchanged": true,
+    "overnight_review_changes": "50 last_seen refreshes only; no new candidates and no date, approval or classification changes.",
+    "other_discovery_run": "December 6 Google News Discovery reported no new candidates or publications. Existing weekly briefing Issue 005 and the approved Lux article were treated as already published, not new discoveries.",
+    "at_finish": {
+      "archive_count": 83,
+      "review_count": 100
+    },
+    "all_previous_run_archive_records_retained": true,
+    "all_previous_run_archive_and_queue_date_fields_preserved": true,
+    "source_url_aliases_compared_manually": true,
+    "substantive_same_topic_articles_preserved": true,
+    "other_lux_reports": "PennyLane, AMD and Quantum Computing Report remain separate pending review candidates. The prior approval of the Xanadu item was not extended to these distinct articles."
+  },
+  "affiliation_verification": {
+    "project_registry_count": 297,
+    "project_registry_sha": "91ee76731a200961780f657dfd01cc1846d92206",
+    "forum": "Reviewed DOE release, CMEI/ITO program page, ITO organizational record, linked Berkeley Lab REFLEX and data-center research sites, targeted mission/consortium searches and registry. No documented Genesis assignment found. National laboratory and industry participation are not evidence of affiliation.",
+    "pnnl": "Publisher-indexed record independently verifies original title, November 20 date, Kalinin's PNNL affiliation, UT and Mat3ra authors, and NSF acknowledgements. PNNL's organizational profile confirms joint appointment. No project-specific Genesis linkage established.",
+    "pnnl_source_identity_resolution": "The prior approval list specified a PNNL autonomous-laboratory perspective and December 1 collector date, but no URL. The December 1 audit and current queue contain exactly one matching record. Matching the approval to that record is a documented inference from the unique description/date; publisher identity and metadata were reverified.",
+    "pnnl_full_text_limit": "Direct Nature full-text retrieval remained unavailable. No empirical performance or result claim was added; published summary remains a conservative description of the perspective's design principles."
+  },
+  "research_scope": {
+    "doe_sources": [
+      "https://www.energy.gov/undersecretaryforscience/genesis-mission/listings/genesis-mission-news",
+      "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission",
+      "https://genesismissionconsortium.org/news",
+      "https://www.energy.gov/office-under-secretary-science",
+      "https://www.energy.gov/cmei/ito/industrial-technologies-office"
+    ],
+    "lab_search_domains": [
+      "anl.gov",
+      "bnl.gov",
+      "lbl.gov",
+      "fnal.gov",
+      "slac.stanford.edu",
+      "llnl.gov",
+      "lanl.gov",
+      "sandia.gov",
+      "ornl.gov",
+      "pnnl.gov",
+      "inl.gov",
+      "srnl.gov",
+      "pppl.gov",
+      "nlr.gov",
+      "nrel.gov",
+      "netl.doe.gov",
+      "ameslab.gov",
+      "jlab.org"
+    ],
+    "freshness": "Fresh December 3–6 searches across DOE and all 17 laboratory domains, with narrower December 4–6 follow-ups and primary-source checks. Search/crawl/catalog dates were not treated as original publication dates.",
+    "source_monitor": {
+      "reachable": 10,
+      "total": 16,
+      "failed": [
+        {
+          "name": "Argonne Leadership Computing Facility",
+          "error": "403 Client Error: Forbidden for url: https://www.alcf.anl.gov/news"
+        },
+        {
+          "name": "Argonne National Laboratory",
+          "error": "403 Client Error: Forbidden for url: https://www.anl.gov/news"
+        },
+        {
+          "name": "Lawrence Berkeley National Laboratory",
+          "error": "403 Client Error: Forbidden for url: https://newscenter.lbl.gov/all-news/"
+        },
+        {
+          "name": "Los Alamos National Laboratory",
+          "error": "404 Client Error: Not Found for url: https://www.lanl.gov/media/news/"
+        },
+        {
+          "name": "Caltech News",
+          "error": "403 Client Error: Forbidden for url: https://www.caltech.edu/about/news"
+        },
+        {
+          "name": "Stanford Report",
+          "error": "403 Client Error: Forbidden for url: https://news.stanford.edu/"
+        }
+      ]
+    },
+    "screened_items": [
+      {
+        "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-ces-2027",
+        "source_published_at": null,
+        "source_updated_at": "2026-12-04",
+        "classification": "confirmed Genesis",
+        "editorial_status": "monitor_upcoming_event",
+        "reason": "Official schedule previews a January 8, 2027 Great Minds presentation and unspecified major announcement. No substantive project, research or funding announcement is disclosed yet; held as a watch lead rather than reporting the promised announcement as delivered. The linked CES page is a general Great Minds page, not a verified specific livestream. Original publication date is not stated."
+      },
+      {
+        "url": "https://www.anl.gov/argonne-scientific-publications/pub/204186",
+        "source_published_at": "2026-08-13",
+        "issue_date": "2026-09-03",
+        "classification": "Genesis link not confirmed",
+        "editorial_status": "not_added_no_material_new_update",
+        "reason": "ATcT perspective appeared in fresh search results, but ACS metadata dates the paper to August, not December. Describes authoritative thermochemical data, API/client and validation; no new December result or Genesis designation established.",
+        "evidence_urls": [
+          "https://pubs.acs.org/jpcafh/article/doi/10.1021/acs.jpca.6c03567/5254622/A-Perspective-on-Active-Thermochemical-Tables-as"
+        ]
+      },
+      {
+        "url": "https://www.anl.gov/argonne-scientific-publications/pub/202445",
+        "source_published_at": "2026-10-03",
+        "typeset_at": "2026-10-23",
+        "classification": "Genesis link not confirmed",
+        "editorial_status": "not_added_no_material_new_update",
+        "reason": "Argonne dynamic-modeling perspective is an October journal article, not a December announcement. Publisher dates checked; no new material update or project-specific Genesis link established.",
+        "evidence_urls": [
+          "https://academic.oup.com/jas/article/doi/10.1093/jas/skag310/8860693"
+        ]
+      },
+      {
+        "url": "https://www.llnl.gov/article/55321/department-energy-selects-llnl-funding-advance-superhot-geothermal-energy",
+        "source_published_at": "2026-12-03",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "reason": "ARPA-E SUPERHOT / ENGAGED geothermal fluid and fracture engineering report; no material AI research or verified Genesis project link in the article. Generic SI navigation text does not establish relevance."
+      },
+      {
+        "url": "https://www.llnl.gov/article/55331/llnl-inertia-enterprises-partner-develop-next-generation-laser-fusion-energy",
+        "source_published_at": "2026-12-03",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "reason": "Thunderwall laser demonstrator design targets and construction partnership, not a new AI/scientific-intelligence result or documented Genesis assignment."
+      },
+      {
+        "url": "https://www.pnnl.gov/publications/ocean-data-assimilation-improves-earth-system-variability-e3sm",
+        "source_published_at": "2026-12-03",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "reason": "Research highlight describes ensemble-variational ocean data assimilation, not an AI model or identified Genesis project. Generative-AI assistance in drafting the highlight does not make the underlying research an AI result.",
+        "verification_limit": "Official indexed highlight available; direct body retrieval failed."
+      },
+      {
+        "url": "https://news.fnal.gov/2026/11/energy-genesis-assembles-avengers-to-accelerate-american-science/",
+        "classification": "confirmed Genesis",
+        "editorial_status": "suppressed_substantially_identical_content",
+        "reason": "Fermilab identifies the article as originally published by MeriTalk. The body reproduces the already archived SC26 panel report; a brief republication note does not add substantive reporting.",
+        "canonical_archive_id": "meritalk-genesis-sc26-panel-2026-11-23",
+        "evidence_urls": [
+          "https://www.meritalk.com/articles/energy-genesis-assembles-avengers-to-accelerate-american-science/"
+        ],
+        "verification_limit": "Fermilab body and prior archived original report available; direct MeriTalk retrieval failed today."
+      },
+      {
+        "url": "https://www.energy.gov/science/articles/25-years-scidac-making-impossible-possible",
+        "source_published_at": "2026-12-01",
+        "classification": "irrelevant",
+        "editorial_status": "excluded_scope",
+        "reason": "General HPC-program anniversary retrospective; no material new AI research result or specific Genesis project announcement."
+      },
+      {
+        "url": "https://www.facilityexecutive.com/breaking/article/16580109/doe-data-center-forum-tackles-infrastructure-growth",
+        "source_published_at": "2026-12-04",
+        "classification": "Genesis link not confirmed",
+        "editorial_status": "suppressed_substantially_identical_content",
+        "reason": "Reviewed body restates the DOE Forum release's working-group plans, participants and infrastructure topics without substantive additional reporting or technical findings."
+      },
+      {
+        "url": "https://content.govdelivery.com/accounts/USEERE/bulletins/434c0c5",
+        "source_published_at": "2026-12-02",
+        "classification": "Genesis link not confirmed",
+        "editorial_status": "suppressed_substantially_identical_content",
+        "reason": "DOE's own shortened bulletin repeats and links the original Forum announcement."
+      }
+    ],
+    "limits": "Web indexes and publisher retrieval are incomplete; six scheduled collector sources remain failed. Searches supplement rather than prove exhaustive coverage."
+  },
+  "approvals_preserved": {
+    "aigm_lite": "Approved; unchanged; no approval requested.",
+    "staisys": "Approved; unchanged.",
+    "xanadu": "Prior December 6 approval preserved and review queue reconciled.",
+    "pnnl": "Prior December 6 item-2 approval applied after matching the sole December 1 PNNL autonomy-perspective record and reverifying its publisher metadata.",
+    "aip_fyi": "Prior item-4 approval already fulfilled by archived article; no duplicate added.",
+    "ibm_quantum_zeitgeist": "Prior item-3 hold preserved; no publication."
+  },
+  "implementation_audit": {
+    "frontend_sha": "12279f12213f477dc9eaf6adcf32bd1eb4c7c01f",
+    "worker_sha": "3caaff3a72fddf14c8f4f5a1ffee49d46dbfbd7c",
+    "news_collector_sha": "fecc8f51e28e67b8e96ce5634a1a32689847c5cd",
+    "science_collector_sha": "8db38442b41fc159733585e540f835066efb588e",
+    "code_changed": false,
+    "automated_news_collector": "Existing code preserves earlier archive metadata, requires approval before queued-item promotion, copies earliest known review-queue addition, stamps only new records and derives America/New_York dates.",
+    "science_collector": "Existing candidates retain fields on last_seen refresh; new candidates receive separate source and added timestamps. Overnight comparison confirms persisted dates were not bumped.",
+    "d1_import_implementation": "news_editorial ledger upsert keeps an earlier timestamp; API reads merge static archive metadata before database rows. Direct database rows/import for today's changes were not inspected.",
+    "actual_dashboard": {
+      "url": "https://genesisintelhub.com/",
+      "feed_count": 83,
+      "sort": "Newest first",
+      "unified_feed": true,
+      "no_separate_doe_ai_si_category": true,
+      "observed_order": "December 6 briefing, December 5 Lux and R&D World records, December 4 additions, December 3 additions, December 2 additions, December 1 PNNL/MADSci/MIT records.",
+      "lux": "Added to Genesis Intel Dec 5, 2026 · Published Nov 24, 2026 GENESIS LINK NOT CONFIRMED",
+      "pnnl": "Added to Genesis Intel Dec 1, 2026 · Published Nov 20, 2026 GENESIS LINK NOT CONFIRMED",
+      "stitch_maggie": "Added to Genesis Intel Nov 10, 2026 · Published Nov 4, 2026",
+      "aigm_lite": "Nov 5, 2026 GENESIS LINK NOT CONFIRMED; legacy first-added timestamp remains missing.",
+      "legacy_emsl_battman_labels": "All five visibly display GENESIS LINK NOT CONFIRMED.",
+      "database_health_display": {
+        "archived_articles": 82,
+        "status": "D1 synchronized"
+      },
+      "database_health_limit": "Health counter lagged live feed count. It is not treated as verification of today's database import."
+    },
+    "unresolved": [
+      {
+        "issue": "Missing historical first-addition timestamps",
+        "archive_records": 33,
+        "review_records": 77,
+        "impact": "Legacy records still use compatibility date fallback; not all feed entries can be certified as added-date compliant. Do not invent historical timestamps."
+      },
+      {
+        "issue": "Incomplete automatic URL-alias deduplication",
+        "impact": "Collector normurl removes fragments but does not equate www/non-www hosts; Worker deduplicates by exact URL. Manual aliases were checked and reconciled in this run, but comprehensive automatic canonicalization/content deduplication is not implemented or verified."
+      }
+    ]
+  },
+  "writes": {
+    "lux_archive": {
+      "commit_sha": "47a93827e7b599cb993f13e87747f8788366b3b5",
+      "content_sha": "0a5455d8c6e4380d4e4a1a406aa69f5dae81cf8d"
+    },
+    "lux_queue": {
+      "commit_sha": "c296d8c4f3eedf0267430ac49a21574935de662c",
+      "content_sha": "146ba93e5fee1a0cf3dbebeaa480c12f5e1197a5"
+    },
+    "forum_queue": {
+      "commit_sha": "bd9c687e1b7c39e55ef4b6592aeedb2a39184269",
+      "content_sha": "73ea514673e4029362e0f24af999eacf98b864c6"
+    },
+    "pnnl_archive": {
+      "commit_sha": "e7235e714d25325306eb14af18a71a4636020b06",
+      "content_sha": "fd975d7343238b11b01064a27b8a6d65c470e158"
+    },
+    "pnnl_queue": {
+      "commit_sha": "7a62e0a2c2a49e1e5297ca334d956da80068b62b",
+      "content_sha": "5173fd77af50a68aa7173b8b0b65fe7faf5d2aa0"
+    },
+    "legacy_labels": {
+      "commit_sha": "c6011582f08671e037e46416b6a8c62b235853f8",
+      "content_sha": "146d84d60b6f32d02c33eb3547693a176c0b60c0"
+    },
+    "archive_exact_readback_verified": true,
+    "queue_exact_readback_verified": true,
+    "live_publication_and_metadata_verified": true,
+    "database_import_verified": false
+  },
+  "notification": {
+    "meaningful_new_findings": true,
+    "new_candidates_for_approval": 1,
+    "previously_approved_items_published": 1,
+    "notify": true
+  }
+}
