@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T12:10:32Z",
+  "updated_at": "2026-12-06T12:11:56Z",
   "policy": "Preprints are unreviewed discovery leads, not verified Genesis projects. Confirm source, date, affiliation and relevance before approval; never publish automatically.",
   "queries": [
     "finding root causes",
@@ -800,7 +800,7 @@
       "project": "Laboratory autonomy — reward functions and executable workflows",
       "participants": [
         "Sergei V. Kalinin — University of Tennessee / Pacific Northwest National Laboratory",
-        "University of Tennessee coauthors",
+        "Boris N. Slautin, Yu Liu, Elham Foadian, Gerd Duscher and Mahshid Ahmadi — University of Tennessee",
         "Timur Bazhirov — Mat3ra.com"
       ],
       "summary": "A peer-reviewed perspective proposes cost-aware information gathering, hypotheses translated into executable experimental actions, and explicit reward design for autonomous laboratories. It offers design principles rather than a demonstrated performance improvement.",
@@ -813,16 +813,27 @@
         "https://www.nature.com/articles/s42256-026-01339-0",
         "https://doi.org/10.26434/chemrxiv.10002018/v1",
         "https://www.pnnl.gov/publications/accelerating-materials-discovery-ai",
-        "https://www.pnnl.gov/news-media/autonomy-accelerates-science-national-scale"
+        "https://www.pnnl.gov/news-media/autonomy-accelerates-science-national-scale",
+        "https://www.pnnl.gov/people/sergei-kalinin"
       ],
       "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
-      "review_status": "pending_user_approval",
-      "editorial_status": "pending_user_approval",
-      "publication_approved": false,
-      "feed_published": false,
+      "review_status": "approved",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
       "project_ids": [],
       "deduplication_note": "No matching paper or substantially identical article was found in the current archive or queue. Different from the existing PNNL alloy-discovery study and campaign announcements.",
-      "verification_limit": "Publisher-indexed abstract, author affiliations, acknowledgements and publication metadata were available; direct full-text retrieval failed. Individual NSF award pages were inaccessible. No full-text experimental claim is made."
+      "verification_limit": "Publisher-indexed abstract, author affiliations, acknowledgements and publication metadata were available; direct full-text retrieval failed. Individual NSF award pages were inaccessible. No full-text experimental claim is made.",
+      "approved_at": "2026-12-06T09:31:22Z",
+      "feed_published_at": "2026-12-06T12:11:56Z",
+      "approval_note": "User approved item 2, described as the PNNL autonomous laboratory research perspective with collector date December 1, in News collector review on December 6 at 09:31:22Z. Matched by unique description and collector date to this sole December 1 PNNL autonomy-perspective candidate and its contemporaneous audit. Publisher-indexed title, author affiliations, acknowledgements and November 20 publication date were reverified; source-identity hold resolved without requesting approval again.",
+      "original_title": "Enabling lab autonomy with reward functions and executable workflows",
+      "doi": "10.1038/s42256-026-01339-0",
+      "approval_identity_evidence": {
+        "match_basis": "Unique repository candidate matching approved item description and December 1 collector date; the prior approval list did not itself contain a URL.",
+        "review_audit": "review/genesis-watch-2026-12-01.json",
+        "source_verification_at": "2026-12-06T12:11:56Z"
+      }
     },
     {
       "id": "3f1c9e9454c9da9bd1aa",
