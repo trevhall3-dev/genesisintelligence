@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T12:11:56Z",
+  "updated_at": "2026-12-06T12:12:59Z",
   "count": 83,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -2311,10 +2311,13 @@
         "National challenges",
         "Partnerships"
       ],
-      "classification": "Related AI & SI Research",
+      "classification": "Genesis link not confirmed",
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
-      "id": "a1c89f3385110400f467"
+      "id": "a1c89f3385110400f467",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "verified_genesis_affiliation": false,
+      "editorial_metadata_note": "Legacy related-research classification normalized to the required display label. Existing summary already records the absence of documented Genesis affiliation; publication approval and date fields are unchanged."
     },
     {
       "title": "EMSL opens FY 2027 Quantum Computing for Metallophores campaign",
@@ -2329,10 +2332,13 @@
         "Data",
         "Partnerships"
       ],
-      "classification": "Related AI & SI Research",
+      "classification": "Genesis link not confirmed",
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
-      "id": "a4c2d0b9994174084cf7"
+      "id": "a4c2d0b9994174084cf7",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "verified_genesis_affiliation": false,
+      "editorial_metadata_note": "Legacy related-research classification normalized to the required display label. Existing summary already records the absence of documented Genesis affiliation; publication approval and date fields are unchanged."
     },
     {
       "title": "EMSL opens FY 2027 NextGen Molecular Workflows campaign",
@@ -2348,10 +2354,13 @@
         "National challenges",
         "Partnerships"
       ],
-      "classification": "Related AI & SI Research",
+      "classification": "Genesis link not confirmed",
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
-      "id": "b701c5994025227540a5"
+      "id": "b701c5994025227540a5",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "verified_genesis_affiliation": false,
+      "editorial_metadata_note": "Legacy related-research classification normalized to the required display label. Existing summary already records the absence of documented Genesis affiliation; publication approval and date fields are unchanged."
     },
     {
       "title": "EMSL opens FY 2027 Assured SI for Autonomous Biology campaign",
@@ -2366,10 +2375,13 @@
         "Data",
         "Partnerships"
       ],
-      "classification": "Related AI & SI Research",
+      "classification": "Genesis link not confirmed",
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
-      "id": "94453b9e61550de43188"
+      "id": "94453b9e61550de43188",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "verified_genesis_affiliation": false,
+      "editorial_metadata_note": "Legacy related-research classification normalized to the required display label. Existing summary already records the absence of documented Genesis affiliation; publication approval and date fields are unchanged."
     },
     {
       "title": "Argonne expands ALCF Inference Service with Tara and Minerva",
@@ -2463,10 +2475,13 @@
         "Infrastructure",
         "AI models"
       ],
-      "classification": "Related AI & SI Research",
+      "classification": "Genesis link not confirmed",
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
-      "id": "cb8488f2f24e7f251808"
+      "id": "cb8488f2f24e7f251808",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "verified_genesis_affiliation": false,
+      "editorial_metadata_note": "Legacy related-research classification normalized to the required display label. Existing summary already records the absence of documented Genesis affiliation; publication approval and date fields are unchanged."
     },
     {
       "id": "a3a522f786c7db71faa3",
