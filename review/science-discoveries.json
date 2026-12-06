@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T12:08:08Z",
+  "updated_at": "2026-12-06T12:10:32Z",
   "policy": "Preprints are unreviewed discovery leads, not verified Genesis projects. Confirm source, date, affiliation and relevance before approval; never publish automatically.",
   "queries": [
     "finding root causes",
@@ -12,6 +12,69 @@
     "recentering microelectronics america"
   ],
   "candidates": [
+    {
+      "id": "doe-digital-infrastructure-innovation-forum-2026-12-02",
+      "title": "DOE launches laboratory-supported forum for AI data-center infrastructure",
+      "source": "U.S. Department of Energy — Office of Critical Minerals and Energy Innovation",
+      "url": "https://www.energy.gov/cmei/articles/energy-department-announces-digital-infrastructure-innovation-forum",
+      "official_source": "https://www.energy.gov/cmei/articles/energy-department-announces-digital-infrastructure-innovation-forum",
+      "source_published_at": "2026-12-02",
+      "event_date": "2026-11-30",
+      "project": "Digital Infrastructure Innovation Forum",
+      "group": "DOE",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "participants": [
+        "DOE Office of Critical Minerals and Energy Innovation / Industrial Technologies Office",
+        "U.S. National Laboratories — technical support; individual working-group assignments not yet specified",
+        "Google",
+        "Microsoft",
+        "Amazon",
+        "Verrus",
+        "DigitalBridge",
+        "QTS Data Centers",
+        "Southern Company",
+        "Xcel Energy",
+        "Virginia Department of Energy",
+        "Utah Office of Energy Development",
+        "National Association of State Energy Officials",
+        "National Association of Regulatory Utility Commissioners"
+      ],
+      "participant_note": "Named external organizations attended the November 30 leadership roundtable; attendance is not a Genesis partnership or a project award. Lawrence Berkeley National Laboratory leads the linked REFLEX initiative and Center of Expertise for Data Center Energy.",
+      "summary": "DOE launched a forum to organize laboratory-supported technical work on AI data-center infrastructure, including energy flexibility, building performance and water use. The launch follows a November 30 industry–government roundtable.",
+      "what_changed": "The December 2 announcement establishes a new coordination initiative and plans industry-led technical working groups supported by national laboratories. DOE will connect participants with existing REFLEX and DC Cool programs; group deliverables and participation details are still forthcoming.",
+      "significance": "A national technical collaboration addressing power, cooling and construction constraints on AI infrastructure, with explicit links to laboratory modeling and technology-demonstration resources. This is an initiative launch, not a reported research breakthrough or new funding award.",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "affiliation_evidence": "The official announcement and program page place the Forum in DOE's Critical Minerals and Energy Innovation / Industrial Technologies organization. They document laboratory support and links to REFLEX, DC Cool and Building America. The reviewed mission and consortium searches and 297-project registry do not identify a project-specific Genesis designation. DOE/laboratory participation, overlapping industry participants and AI infrastructure relevance alone do not establish Genesis affiliation.",
+      "evidence_urls": [
+        "https://www.energy.gov/cmei/articles/energy-department-announces-digital-infrastructure-innovation-forum",
+        "https://www.energy.gov/cmei/ito/digital-infrastructure-innovation-forum",
+        "https://www.energy.gov/cmei/ito/industrial-technologies-office",
+        "https://reflex.lbl.gov/",
+        "https://datacenters.lbl.gov/",
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission",
+        "https://genesismissionconsortium.org/news"
+      ],
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending_user_approval",
+      "review_status": "pending_user_approval",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "editorial_note": "Report the announced working groups as planned and energy-cost benefits as goals. No grant amount, realized savings, named lab working-group roster or completed technical result has been announced.",
+      "deduplication_note": "No matching record in 82 archive entries or 99 review candidates. DOE's GovDelivery bulletin and reviewed short trade-media summaries substantially repeat this release and do not warrant separate entries.",
+      "source_method": "editorially-verified-official-DOE-and-laboratory-sources",
+      "kind": "discovery",
+      "gih_added_at": "2026-12-06T12:10:32Z",
+      "gih_added_date": "2026-12-06",
+      "date": "2026-12-06",
+      "date_basis": "Actual first repository addition to editorial review queue; America/New_York. Preserve through feed promotion; source publication date retained separately.",
+      "discovered_at": "2026-12-06T12:10:32Z",
+      "last_seen": "2026-12-06T12:10:32Z"
+    },
     {
       "group": "Partners",
       "category": "Infrastructure",
