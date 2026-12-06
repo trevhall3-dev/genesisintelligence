@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T09:43:56.481Z",
+  "updated_at": "2026-12-06T12:08:08Z",
   "count": 82,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -151,10 +151,10 @@
       "briefing_path": "/briefings/2026-12-06"
     },
     {
-      "date": "2026-12-06",
-      "gih_added_date": "2026-12-06",
-      "gih_added_at": "2026-12-06T09:31:31.649Z",
-      "date_basis": "First repository addition; America/New_York",
+      "date": "2026-12-05",
+      "gih_added_date": "2026-12-05",
+      "gih_added_at": "2026-12-05T12:11:44Z",
+      "date_basis": "Actual first repository addition to editorial review queue; America/New_York. Preserve on feed promotion; source publication date retained separately.",
       "editorial_status": "published",
       "publication_approved": true,
       "feed_published": true,
@@ -163,7 +163,7 @@
       "project_ids": [],
       "id": "xanadu-amd-rolls-royce-lux-2026-11-24",
       "title": "Xanadu, Rolls-Royce and AMD test aerospace quantum workflows on Lux",
-      "source": "Xanadu / AMD",
+      "source": "Xanadu",
       "group": "Partners",
       "category": "Infrastructure",
       "categories": [
@@ -171,15 +171,51 @@
       ],
       "url": "https://xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
       "source_published_at": "2026-11-24",
-      "classification": "Genesis-related",
+      "classification": "Genesis link not confirmed",
       "verified_genesis_affiliation": false,
-      "suggested_visible_label": "NOT GENESIS",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
       "summary": "The companies report testing a quantum computational fluid dynamics workflow using PennyLane and AMD hardware on ORNL’s Lux supercomputer. The demonstration uses Genesis infrastructure, but a separate Genesis project award or formal project affiliation has not been established.",
-      "affiliation_evidence": "Both companies explicitly identify Lux with Genesis; formal project affiliation is not established.",
+      "affiliation_evidence": "Execution on Lux and AMD's comparison with Quantum Genesis priorities are documented. ORNL separately allocates roughly half of Lux's capacity to Genesis and half to AMD. Neither the reviewed official mission records nor the 297-project registry identifies this experiment's Genesis assignment or allocation; shared infrastructure and priority alignment do not by themselves confirm affiliation.",
       "evidence_urls": [
-        "https://xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
-        "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html"
-      ]
+        "https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/",
+        "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html",
+        "https://pennylane.ai/blog/2026/11/throttling-up-aerospace-applications-with-rolls-royce-amd-and-pennylane-on-lux",
+        "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/quantum-genesis",
+        "https://www.energy.gov/science/articles/doe-announces-science-applications-quantum-computing",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "project": "Xanadu–Rolls-Royce–AMD quantum CFD block-encoding simulation on Lux",
+      "participants": [
+        "Xanadu / PennyLane",
+        "Rolls-Royce",
+        "AMD",
+        "ORNL / OLCF (Lux host)"
+      ],
+      "official_source": "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+      "what_changed": "The November announcement describes progress beyond the March benchmark and adds the collaborators' industrial-readiness perspectives.",
+      "significance": "Shows how industry can test quantum algorithms and identify resource bottlenecks before fault-tolerant hardware becomes available.",
+      "verified_relationships": [
+        "The experiment ran on ORNL's Lux system.",
+        "Lux supports Genesis but also provides a separate AMD allocation.",
+        "AMD explicitly maps the benchmark to Quantum Genesis application priorities."
+      ],
+      "unverified_relationships": [
+        "Genesis-specific allocation or project assignment for this experiment.",
+        "A DOE Genesis award to the CFD collaboration."
+      ],
+      "editorial_note": "Classical simulation of a quantum algorithm component, not execution on a fault-tolerant quantum computer, demonstrated quantum advantage, or a full aircraft-engine simulation. November 24 primary reports are not a new December experiment.",
+      "deduplication_note": "Original collaboration announcement and participant commentary; distinct from the companion algorithm/compiler and hardware-networking analyses.",
+      "feed_published_at": "2026-12-06T09:31:31.649Z",
+      "review_candidate_id": "xanadu-rolls-royce-amd-lux-collaboration-2026-11-24",
+      "approved_at": "2026-12-06T09:31:22Z",
+      "approval_note": "User approved item 1 in the December 6 News collector review. Approval preserved; this reconciliation corrects affiliation labeling and restores the original review-queue addition timestamp.",
+      "date_provenance": {
+        "first_repository_path": "review/science-discoveries.json",
+        "first_addition_commit": "e639a553c61b162fd661884df1f852570b883abe",
+        "feed_promotion_at": "2026-12-06T09:31:31.649Z",
+        "correction_reason": "The same publisher article was already added to review on December 5; the www/non-www URL variant and feed promotion must not reset GIH added-at."
+      }
     },
     {
       "id": "rdworld-genesis-external-funding-lab-route-2026-12-04",
