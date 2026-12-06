@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T09:31:31.649Z",
-  "count": 81,
+  "updated_at": "2026-12-06T09:43:56.481Z",
+  "count": 82,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,29 @@
     }
   ],
   "items": [
+    {
+      "id": "weekly-genesis-intelligence-issue-005-2026-12-06",
+      "title": "Weekly Genesis Intelligence Briefing — Issue 005 (November 29–December 5, 2026)",
+      "summary": "DOE opens a $20 million funding opportunity. Stony Brook teams show how Genesis research reaches from flood forecasting to accelerator controls.",
+      "source": "Genesis Intel",
+      "url": "https://genesisintelhub.com/briefings/2026-12-06.html",
+      "source_published_at": "2026-12-06",
+      "gih_added_at": "2026-12-06T09:43:56.481Z",
+      "gih_added_date": "2026-12-06",
+      "date": "2026-12-06",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "kind": "weekly-briefing",
+      "source_method": "editorial-synthesis-of-linked-original-sources",
+      "classification": "Independent editorial briefing",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "briefing_issue": "005",
+      "briefing_period": "November 29–December 5, 2026",
+      "briefing_teaser": "DOE opens a $20 million funding opportunity. Stony Brook teams show how Genesis research reaches from flood forecasting to accelerator controls.",
+      "briefing_path": "/briefings/2026-12-06"
+    },
     {
       "date": "2026-12-06",
       "gih_added_date": "2026-12-06",
