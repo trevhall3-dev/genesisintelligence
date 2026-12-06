@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T12:11:42Z",
-  "count": 80,
+  "updated_at": "2026-12-06T09:31:31.649Z",
+  "count": 81,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,37 @@
     }
   ],
   "items": [
+    {
+      "date": "2026-12-06",
+      "gih_added_date": "2026-12-06",
+      "gih_added_at": "2026-12-06T09:31:31.649Z",
+      "date_basis": "First repository addition; America/New_York",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "project_ids": [],
+      "id": "xanadu-amd-rolls-royce-lux-2026-11-24",
+      "title": "Xanadu, Rolls-Royce and AMD test aerospace quantum workflows on Lux",
+      "source": "Xanadu / AMD",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure"
+      ],
+      "url": "https://xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+      "source_published_at": "2026-11-24",
+      "classification": "Genesis-related",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "NOT GENESIS",
+      "summary": "The companies report testing a quantum computational fluid dynamics workflow using PennyLane and AMD hardware on ORNL’s Lux supercomputer. The demonstration uses Genesis infrastructure, but a separate Genesis project award or formal project affiliation has not been established.",
+      "affiliation_evidence": "Both companies explicitly identify Lux with Genesis; formal project affiliation is not established.",
+      "evidence_urls": [
+        "https://xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
+        "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html"
+      ]
+    },
     {
       "id": "rdworld-genesis-external-funding-lab-route-2026-12-04",
       "title": "R&D World examines the separate funding route for labs in the Genesis platform call",
