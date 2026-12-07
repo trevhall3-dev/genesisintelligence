@@ -1,0 +1,91 @@
+{
+  "checked_at": "2026-12-07T12:05:05Z",
+  "new_qualifying": [
+    {
+      "id": "lbl-genesis-cascade-quantum-bridges-2026-12-04",
+      "title": "Berkeley Lab details Genesis CASCADE’s AI-driven quantum photonics collaboration",
+      "summary": "Genesis CASCADE connects quantum-emitter experiments with photonic simulations through an AI-driven closed-loop workflow. Berkeley Lab describes the Phase 1 collaboration with UC Irvine and Single Quantum, and plans to seek Phase 2 support.",
+      "source": "Lawrence Berkeley National Laboratory",
+      "url": "https://research.lbl.gov/2026/12/04/building-quantum-bridges-how-the-scgsr-program-fuels-team-science-at-berkeley-lab/",
+      "official_source": "https://research.lbl.gov/2026/12/04/building-quantum-bridges-how-the-scgsr-program-fuels-team-science-at-berkeley-lab/",
+      "source_published_at": "2026-12-04",
+      "gih_added_at": "2026-12-07T12:05:05Z",
+      "gih_added_date": "2026-12-07",
+      "date": "2026-12-07",
+      "date_basis": "Actual first repository addition; displayed calendar date America/New_York. Original source publication date retained separately.",
+      "group": "Labs",
+      "category": "AI models",
+      "categories": [
+        "AI models"
+      ],
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "project": "Genesis CASCADE — Causal AI for Deterministic Quantum Emitters from Atoms to Photonic Systems",
+      "participants": [
+        "UC Irvine / Maxim Shcherbakov and Mashnoon Alam Sakib",
+        "Berkeley Lab Molecular Foundry / Archana Raja",
+        "Berkeley Lab Computing Sciences and ESnet collaborators",
+        "Single Quantum"
+      ],
+      "what_changed": "December 4 account describes the collaboration's experimental-data integration and Sakib's transition from a completed SCGSR fellowship to Phase 1 work; a Phase 2 application is planned.",
+      "significance": "Shows how graduate research and laboratory facilities contribute to a Genesis workflow joining atomic-scale emitter physics with larger photonic-device design.",
+      "affiliation_evidence": "Berkeley Lab explicitly names Genesis CASCADE, reports its six-month Genesis Phase 1 support and identifies the collaborators. DOE's July 22 selection roster separately lists Maxim Shcherbakov at UC Irvine and Causal AI for Deterministic Quantum Emitters from Atoms to Photonic Systems.",
+      "evidence_urls": [
+        "https://research.lbl.gov/2026/12/04/building-quantum-bridges-how-the-scgsr-program-fuels-team-science-at-berkeley-lab/",
+        "https://science.osti.gov/-/media/funding/pdf/Awards-Lists/2026/GM-RFA-Awards-List.pdf"
+      ],
+      "editorial_note": "Phase 2 is planned, not awarded. Proposed efficiency gains are research goals, not demonstrated performance. Do not classify the entire SCGSR program as Genesis.",
+      "deduplication_note": "No matching article or CASCADE record in current 83-item news archive or review candidates. This article adds project participants, workflow and fellowship-to-project transition details.",
+      "project_ids": []
+    }
+  ],
+  "repository_write": {
+    "verified": true,
+    "commit": "7d69a2293f5e68ac36a2914be1b40d0cb4c6836d",
+    "count": 84,
+    "previous_83_records_unchanged": true
+  },
+  "website_write_verified": false,
+  "database_write_verified": false,
+  "live_verification_limitation": "Live archive, app.js and API requests returned 403 or were inaccessible through web retrieval. No deployment status or push workflow run was returned at check time.",
+  "date_audit": {
+    "current_default_branch_code": "Main feed sorts by gih_added_at first; displayed added calendar date uses America/New_York; source publication date separately labeled. Collector preserves timestamps and database upsert prefers earliest known timestamp.",
+    "stitch_maggie": {
+      "gih_added_date": "2026-11-10",
+      "source_published_at": "2026-11-04",
+      "verified_in": "current repository archive; live rendering unavailable"
+    },
+    "missing_historical_added_at_archive": 33,
+    "remaining_limitations": "Historical missing timestamps and URL-alias deduplication remain unresolved; do not invent first-addition times."
+  },
+  "already_recorded": [
+    {
+      "url": "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+      "status": "Already in feed, GIH December 3; no edit or date bump."
+    },
+    {
+      "url": "https://www.energy.gov/cmei/articles/energy-department-announces-digital-infrastructure-innovation-forum",
+      "status": "Already queued December 6; GENESIS LINK NOT CONFIRMED. No repeated approval request."
+    }
+  ],
+  "screened": [
+    {
+      "url": "https://www.alcf.anl.gov/events/argonne-neurips-2026",
+      "classification": "Genesis link not confirmed",
+      "editorial_status": "Skip conference listing as a new research-result article; event dates are not publication dates. Laboratory participation and navigation links do not prove affiliation."
+    },
+    {
+      "url": "https://www.pnnl.gov/publications/ocean-data-assimilation-improves-earth-system-variability-e3sm",
+      "classification": "irrelevant",
+      "editorial_status": "No documented Genesis project connection or substantive AI research established; AI-assisted drafting disclosure does not qualify."
+    }
+  ],
+  "sandia_aigm_lite": "Existing editorial approval preserved; no new approval requested.",
+  "notification": "One new confirmed Genesis finding; repository addition verified, live publication unverified."
+}
