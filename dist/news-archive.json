@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T02:18:05.321883+00:00",
-  "count": 84,
+  "updated_at": "2026-12-08T12:01:24Z",
+  "count": 86,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,89 @@
     }
   ],
   "items": [
+    {
+      "source_published_at": "2026-12-07",
+      "gih_added_at": "2026-12-08T12:01:24Z",
+      "gih_added_date": "2026-12-08",
+      "date": "2026-12-08",
+      "date_basis": "Actual first repository addition; America/New_York display date. Source publication date retained separately.",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "kind": "discovery",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "source_method": "editorially-verified-original-reporting",
+      "id": "globalfoundries-genesis-manufacturing-access-2026-12-07",
+      "title": "GlobalFoundries details chip-design and prototyping support for Genesis",
+      "source": "GlobalFoundries",
+      "url": "https://gf.com/news-and-events/blog/from-research-to-reality-how-globalfoundries-is-supporting-the-genesis-mission/",
+      "official_source": "https://gf.com/news-and-events/blog/from-research-to-reality-how-globalfoundries-is-supporting-the-genesis-mission/",
+      "project": "Genesis Mission Consortium semiconductor design and manufacturing support",
+      "participants": [
+        "GlobalFoundries",
+        "Genesis Mission Consortium",
+        "DOE"
+      ],
+      "summary": "GlobalFoundries describes design kits, device models, engineering guidance and shared-wafer prototyping support for Genesis researchers.",
+      "what_changed": "December 7 account explains contributions following October consortium entry, including working-group participation.",
+      "significance": "Clarifies a route from research designs to manufacturable silicon.",
+      "affiliation_evidence": "The company explicitly ties these contributions to Genesis; the consortium's own member directory independently lists GlobalFoundries.",
+      "evidence_urls": [
+        "https://gf.com/news-and-events/blog/from-research-to-reality-how-globalfoundries-is-supporting-the-genesis-mission/",
+        "https://genesismissionconsortium.org/our-members"
+      ],
+      "project_ids": [],
+      "editorial_note": "Corporate account of capabilities; no new award or completed Genesis chip fabrication is announced.",
+      "deduplication_note": "New substantive participant account, absent from 84 feed records and 101 review candidates. German-language mirror suppressed as substantially identical."
+    },
+    {
+      "source_published_at": "2026-12-07",
+      "gih_added_at": "2026-12-08T12:01:24Z",
+      "gih_added_date": "2026-12-08",
+      "date": "2026-12-08",
+      "date_basis": "Actual first repository addition; America/New_York display date. Source publication date retained separately.",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "kind": "discovery",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "source_method": "editorially-verified-original-reporting",
+      "id": "aip-genesis-researcher-experiences-2026-12-07",
+      "title": "AIP reports Genesis researchers’ gains in computing access and concerns about execution",
+      "source": "American Institute of Physics — FYI",
+      "author": "Clare Zhang",
+      "url": "https://www.aip.org/fyi/scientists-mixed-on-new-and-different-genesis-mission",
+      "official_source": "https://science.osti.gov/-/media/funding/pdf/Awards-Lists/2026/GM-RFA-Awards-List.pdf",
+      "project": "Genesis implementation; Emory plasma-fluid dynamics and Duke heavy-ion observables projects",
+      "participants": [
+        "DOE",
+        "UCLA / Prineha Narang",
+        "Emory University / Justin Burton",
+        "Duke University / Steffen Bass"
+      ],
+      "summary": "AIP interviews researchers about improved computing and collaboration access, short project timelines and administrative difficulties. DOE responds that it is refining execution while maintaining urgency.",
+      "what_changed": "Original December 7 interviews add participant experience beyond earlier leadership coverage.",
+      "significance": "Highlights practical opportunities and delivery constraints for research teams.",
+      "affiliation_evidence": "DOE's July roster independently identifies Burton's Emory project and Bass's Duke project. AIP directly interviews these researchers about Genesis.",
+      "evidence_urls": [
+        "https://www.aip.org/fyi/scientists-mixed-on-new-and-different-genesis-mission",
+        "https://science.osti.gov/-/media/funding/pdf/Awards-Lists/2026/GM-RFA-Awards-List.pdf"
+      ],
+      "project_ids": [
+        "genesis-f179d9ef55cad5679ef1",
+        "genesis-41cfaa80b27a0f0a529d"
+      ],
+      "editorial_note": "Budget-cut claims remain attributed to interviewees; DOE disputes that Genesis takes resources from other disciplines. This is reporting on implementation, not a new award.",
+      "deduplication_note": "Distinct interviews and DOE response; retain alongside November 20 AIP leadership interview."
+    },
     {
       "id": "lbl-genesis-cascade-quantum-bridges-2026-12-04",
       "title": "Berkeley Lab details Genesis CASCADE’s AI-driven quantum photonics collaboration",
