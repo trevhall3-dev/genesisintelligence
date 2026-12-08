@@ -1,0 +1,139 @@
+{
+  "checked_at": "2026-12-08 12:01:59 UTC",
+  "new_qualifying": [
+    {
+      "source_published_at": "2026-12-07",
+      "gih_added_at": "2026-12-08T12:01:24Z",
+      "gih_added_date": "2026-12-08",
+      "date": "2026-12-08",
+      "date_basis": "Actual first repository addition; America/New_York display date. Source publication date retained separately.",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "kind": "discovery",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "source_method": "editorially-verified-original-reporting",
+      "id": "globalfoundries-genesis-manufacturing-access-2026-12-07",
+      "title": "GlobalFoundries details chip-design and prototyping support for Genesis",
+      "source": "GlobalFoundries",
+      "url": "https://gf.com/news-and-events/blog/from-research-to-reality-how-globalfoundries-is-supporting-the-genesis-mission/",
+      "official_source": "https://gf.com/news-and-events/blog/from-research-to-reality-how-globalfoundries-is-supporting-the-genesis-mission/",
+      "project": "Genesis Mission Consortium semiconductor design and manufacturing support",
+      "participants": [
+        "GlobalFoundries",
+        "Genesis Mission Consortium",
+        "DOE"
+      ],
+      "summary": "GlobalFoundries describes design kits, device models, engineering guidance and shared-wafer prototyping support for Genesis researchers.",
+      "what_changed": "December 7 account explains contributions following October consortium entry, including working-group participation.",
+      "significance": "Clarifies a route from research designs to manufacturable silicon.",
+      "affiliation_evidence": "The company explicitly ties these contributions to Genesis; the consortium's own member directory independently lists GlobalFoundries.",
+      "evidence_urls": [
+        "https://gf.com/news-and-events/blog/from-research-to-reality-how-globalfoundries-is-supporting-the-genesis-mission/",
+        "https://genesismissionconsortium.org/our-members"
+      ],
+      "project_ids": [],
+      "editorial_note": "Corporate account of capabilities; no new award or completed Genesis chip fabrication is announced.",
+      "deduplication_note": "New substantive participant account, absent from 84 feed records and 101 review candidates. German-language mirror suppressed as substantially identical."
+    },
+    {
+      "source_published_at": "2026-12-07",
+      "gih_added_at": "2026-12-08T12:01:24Z",
+      "gih_added_date": "2026-12-08",
+      "date": "2026-12-08",
+      "date_basis": "Actual first repository addition; America/New_York display date. Source publication date retained separately.",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "kind": "discovery",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "source_method": "editorially-verified-original-reporting",
+      "id": "aip-genesis-researcher-experiences-2026-12-07",
+      "title": "AIP reports Genesis researchers’ gains in computing access and concerns about execution",
+      "source": "American Institute of Physics — FYI",
+      "author": "Clare Zhang",
+      "url": "https://www.aip.org/fyi/scientists-mixed-on-new-and-different-genesis-mission",
+      "official_source": "https://science.osti.gov/-/media/funding/pdf/Awards-Lists/2026/GM-RFA-Awards-List.pdf",
+      "project": "Genesis implementation; Emory plasma-fluid dynamics and Duke heavy-ion observables projects",
+      "participants": [
+        "DOE",
+        "UCLA / Prineha Narang",
+        "Emory University / Justin Burton",
+        "Duke University / Steffen Bass"
+      ],
+      "summary": "AIP interviews researchers about improved computing and collaboration access, short project timelines and administrative difficulties. DOE responds that it is refining execution while maintaining urgency.",
+      "what_changed": "Original December 7 interviews add participant experience beyond earlier leadership coverage.",
+      "significance": "Highlights practical opportunities and delivery constraints for research teams.",
+      "affiliation_evidence": "DOE's July roster independently identifies Burton's Emory project and Bass's Duke project. AIP directly interviews these researchers about Genesis.",
+      "evidence_urls": [
+        "https://www.aip.org/fyi/scientists-mixed-on-new-and-different-genesis-mission",
+        "https://science.osti.gov/-/media/funding/pdf/Awards-Lists/2026/GM-RFA-Awards-List.pdf"
+      ],
+      "project_ids": [
+        "genesis-f179d9ef55cad5679ef1",
+        "genesis-41cfaa80b27a0f0a529d"
+      ],
+      "editorial_note": "Budget-cut claims remain attributed to interviewees; DOE disputes that Genesis takes resources from other disciplines. This is reporting on implementation, not a new award.",
+      "deduplication_note": "Distinct interviews and DOE response; retain alongside November 20 AIP leadership interview."
+    }
+  ],
+  "repository_write": {
+    "commit_sha": "eda097cb9a8b640d6a025a99f131a1ecedbaddc7",
+    "content_sha": "5830351c409712b93d63f91006cd0ac918df90af",
+    "verified": true,
+    "previous_84_records_unchanged": true,
+    "count": 86
+  },
+  "website_write_verified": false,
+  "database_write_verified": false,
+  "live_verification": "GET /api/news and /app.js returned HTTP 403. GitHub combined status and push workflow run lists were empty when checked; no live deployment claim.",
+  "date_audit": {
+    "code_review": "Current default-branch app.js sorts main feed by gih_added_at before fallback dates, derives displayed calendar date in America/New_York and separately labels source publication date.",
+    "stitch_maggie": {
+      "gih_added_date": "2026-11-10",
+      "source_published_at": "2026-11-04"
+    },
+    "legacy_records_missing_added_at": 33,
+    "actual_dashboard_rendering_verified": false
+  },
+  "prior_checks": {
+    "archive_records": 84,
+    "review_candidates": 101,
+    "google_discovery_latest": "December 8 result reported no additions; repository comparison independently found the two new articles.",
+    "previous_cascade": "Preserved December 7 first-addition timestamp.",
+    "pending_forum": "December 6 review candidate remains pending, labeled GENESIS LINK NOT CONFIRMED; no repeated approval request.",
+    "sandia_aigm_lite": "Existing approval preserved."
+  },
+  "screened": [
+    {
+      "url": "https://www.bnl.gov/newsroom/news.php?a=223305",
+      "source_published_at": "2026-12-07",
+      "classification": "irrelevant",
+      "editorial_status": "skip",
+      "reason": "Detector timing electronics report; no substantive AI research or documented Genesis project affiliation established. National lab involvement alone insufficient."
+    },
+    {
+      "url": "https://www.anl.gov/article/its-a-wonderful-lab",
+      "source_published_at": "2026-12-07",
+      "classification": "confirmed Genesis",
+      "editorial_status": "skip_low_novelty",
+      "reason": "Broad institutional anniversary retrospective mentions ALCF's Genesis role but does not establish a new substantive Genesis development."
+    },
+    {
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-national-science-and-technology-challenges",
+      "classification": "confirmed Genesis",
+      "editorial_status": "reference_only",
+      "reason": "A page update date alone does not establish a newly announced challenge; no new news record created."
+    }
+  ],
+  "new_nonconfirmed_qualifying": [],
+  "feed_policy": "Unified Genesis News feed; confirmed records have no visible affiliation label; distinct original reporting retained."
+}
