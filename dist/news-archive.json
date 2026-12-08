@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T12:05:05Z",
+  "updated_at": "2026-12-08T02:18:05.321883+00:00",
   "count": 84,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -60,7 +60,7 @@
       "name": "Lawrence Livermore National Laboratory",
       "group": "Labs",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "endpoint": "https://www.llnl.gov/news",
       "method": "html"
     },
