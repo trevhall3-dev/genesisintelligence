@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:53:05.271354+00:00",
+  "updated_at": "2026-12-09T01:56:08.565928+00:00",
   "count": 86,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -67,16 +67,15 @@
     {
       "name": "Los Alamos National Laboratory",
       "group": "Labs",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "endpoint": "https://www.lanl.gov/media/news/",
-      "method": "html"
+      "error": "404 Client Error: Not Found for url: https://www.lanl.gov/media/news/"
     },
     {
       "name": "Oak Ridge National Laboratory",
       "group": "Labs",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "endpoint": "https://www.ornl.gov/news",
       "method": "html"
     },
