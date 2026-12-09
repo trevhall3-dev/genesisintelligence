@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T11:03:22Z",
-  "count": 87,
+  "updated_at": "2026-12-09T12:01:45Z",
+  "count": 89,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,90 @@
     }
   ],
   "items": [
+    {
+      "source_published_at": "2026-12-08",
+      "gih_added_at": "2026-12-09T12:01:45Z",
+      "gih_added_date": "2026-12-09",
+      "date": "2026-12-09",
+      "date_basis": "Actual first repository addition; America/New_York display date; publisher date retained separately.",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "kind": "discovery",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "source_method": "editorially-verified-original-reporting",
+      "project_ids": [],
+      "id": "rdworld-cuplasma-benchmark-context-2026-12-08",
+      "title": "R&D World examines cuPlasma benchmark limits and software availability",
+      "source": "R&D World",
+      "author": "Julia Rock-Torcivia",
+      "url": "https://www.rdworldonline.com/nvidia-cuplasma-fusion-library-genesis-mission/",
+      "official_source": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "project": "cuPlasma / Genesis fusion simulation support",
+      "participants": [
+        "NVIDIA",
+        "LLNL",
+        "SRNL",
+        "PPPL",
+        "Pacific Fusion",
+        "Inertia Enterprises"
+      ],
+      "summary": "R&D World adds scrutiny of unspecified benchmark baselines and unresolved release details to NVIDIA’s cuPlasma announcement.",
+      "what_changed": "December 8 coverage adds evaluation and availability context beyond the archived launch reports.",
+      "significance": "Helps research teams assess what the announced speedups establish and what remains unknown.",
+      "affiliation_evidence": "NVIDIA explicitly identifies cuPlasma as a Genesis contribution and includes laboratory statements about the work.",
+      "evidence_urls": [
+        "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+        "https://www.rdworldonline.com/nvidia-cuplasma-fusion-library-genesis-mission/"
+      ],
+      "editorial_note": "Performance figures are vendor claims. This article does not announce software availability or a new award.",
+      "deduplication_note": "Distinct benchmark and availability analysis retained alongside NVIDIA and Nextgov launch coverage."
+    },
+    {
+      "source_published_at": "2026-12-08",
+      "gih_added_at": "2026-12-09T12:01:45Z",
+      "gih_added_date": "2026-12-09",
+      "date": "2026-12-09",
+      "date_basis": "Actual first repository addition; America/New_York display date; publisher date retained separately.",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "kind": "discovery",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "source_method": "editorially-verified-original-reporting",
+      "project_ids": [],
+      "id": "fedscoop-genesis-shared-agent-validation-2026-12-08",
+      "title": "Commentary: Making Genesis agent workflows reusable across laboratories",
+      "source": "FedScoop",
+      "author": "Gleb Tsipursky",
+      "url": "https://fedscoop.com/does-ai-agents-need-a-shared-scientific-learning-system/",
+      "official_source": "https://www.energy.gov/science/articles/genesis-agent-skills-release-support-innovation-across-genesis-mission",
+      "project": "Genesis Agent Skills / ModCon / American Science Cloud",
+      "participants": [
+        "DOE national laboratories",
+        "ModCon BASE team",
+        "American Science Cloud"
+      ],
+      "summary": "FedScoop commentary proposes shared validation records, named workflow owners and mechanisms for learning from scientific-agent failures across laboratories.",
+      "what_changed": "A new perspective develops governance recommendations around the existing Genesis Agent Skills release.",
+      "significance": "Identifies practical considerations for reliable reuse of scientific workflows.",
+      "affiliation_evidence": "DOE explicitly identifies Genesis Agent Skills as a ModCon and American Science Cloud contribution to Genesis. The commentary directly discusses that release.",
+      "evidence_urls": [
+        "https://www.energy.gov/science/articles/genesis-agent-skills-release-support-innovation-across-genesis-mission",
+        "https://fedscoop.com/does-ai-agents-need-a-shared-scientific-learning-system/"
+      ],
+      "editorial_note": "Independent commentary; recommendations are not announced DOE policy, funded projects or demonstrated outcomes. The author is not represented as a Genesis project participant.",
+      "content_type": "commentary",
+      "deduplication_note": "Substantive original perspective, distinct from the existing release and funding announcements."
+    },
     {
       "id": "lanl-additional-genesis-projects-2026-12-08",
       "title": "Los Alamos details five additional Genesis project roles",
