@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T01:56:08.565928+00:00",
-  "count": 86,
+  "updated_at": "2026-12-09T11:03:22Z",
+  "count": 87,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,40 @@
     }
   ],
   "items": [
+    {
+      "id": "lanl-additional-genesis-projects-2026-12-08",
+      "title": "Los Alamos details five additional Genesis project roles",
+      "source": "Los Alamos National Laboratory (release via Los Alamos Reporter)",
+      "group": "Labs",
+      "category": "National challenges",
+      "categories": [
+        "National challenges",
+        "AI models",
+        "Infrastructure"
+      ],
+      "url": "https://losalamosreporter.com/2026/12/08/los-alamos-national-lab-elected-to-lead-and-support-additional-genesis-mission-projects/",
+      "source_published_at": "2026-12-08",
+      "summary": "LANL reports selection to lead an autonomous accelerator Phase I project and participate in four Phase II projects spanning scientific software, quantum error correction, geothermal reservoirs and particle physics. The laboratory reports eight lead roles and 22 partner roles in total; this is institutional reporting of selections, not evidence of a new DOE award round.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "project_ids": [],
+      "affiliation_evidence": "The reproduced LANL news release explicitly identifies DOE Genesis Phase I and Phase II selections.",
+      "evidence_urls": [
+        "https://losalamosreporter.com/2026/12/08/los-alamos-national-lab-elected-to-lead-and-support-additional-genesis-mission-projects/"
+      ],
+      "editorial_note": "Laboratory-authored release reproduced by local outlet; direct LANL article URL not located. No registry count change inferred.",
+      "date": "2026-12-09",
+      "gih_added_date": "2026-12-09",
+      "gih_added_at": "2026-12-09T11:03:22Z",
+      "feed_published_at": "2026-12-09T11:03:22Z",
+      "date_basis": "First repository addition; America/New_York. Source date retained separately."
+    },
     {
       "source_published_at": "2026-12-07",
       "gih_added_at": "2026-12-08T12:01:24Z",
