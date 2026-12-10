@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T09:00:09.707567+00:00",
-  "count": 89,
+  "updated_at": "2026-12-10T18:52:00Z",
+  "count": 90,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -128,6 +128,38 @@
     }
   ],
   "items": [
+    {
+      "id": "netl-ultralab-2026-12-09",
+      "title": "NETL launches UltraLab, uniting national labs to speed energy technology development",
+      "source": "National Energy Technology Laboratory",
+      "group": "Labs",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Data"
+      ],
+      "url": "https://netl.doe.gov/node/15737",
+      "source_published_at": "2026-12-09",
+      "date": "2026-12-10",
+      "gih_added_date": "2026-12-10",
+      "gih_added_at": "2026-12-10T18:52:00Z",
+      "date_basis": "Site addition date; America/New_York",
+      "classification": "Genesis-related",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "GENESIS-RELATED",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "project_ids": [],
+      "summary": "NETL and four DOE partners demonstrated a distributed research environment linking AI-driven discovery, digital engineering and hardware validation. NETL explicitly identifies alignment with Genesis Mission objectives, but formal Genesis project funding or designation is not established.",
+      "affiliation_evidence": "NETL states that UltraLab advances Genesis Mission goals.",
+      "evidence_urls": [
+        "https://netl.doe.gov/node/15737"
+      ]
+    },
     {
       "source_published_at": "2026-12-08",
       "gih_added_at": "2026-12-09T12:01:45Z",
