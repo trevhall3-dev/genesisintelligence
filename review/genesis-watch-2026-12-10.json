@@ -1,0 +1,92 @@
+{
+  "run_date": "2026-12-10",
+  "timezone": "America/New_York",
+  "qualifying_findings": [
+    {
+      "id": "netl-ultralab-distributed-demonstration-2026-12-09",
+      "title": "NETL demonstrates UltraLab across five DOE partners",
+      "url": "https://netl.doe.gov/node/15737",
+      "official_source": "https://netl.doe.gov/node/15737",
+      "source": "National Energy Technology Laboratory",
+      "source_published_at": "2026-12-09",
+      "published_at_source": "2026-12-09",
+      "gih_added_at": "2026-12-10T12:01:40Z",
+      "gih_added_date": "2026-12-10",
+      "date": "2026-12-10",
+      "date_basis": "Actual first repository addition to editorial review; America/New_York. Preserve on feed promotion.",
+      "group": "Labs",
+      "category": "Infrastructure",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "project": "UltraLab",
+      "participants": [
+        "NETL",
+        "Idaho National Laboratory",
+        "National Laboratory of the Rockies",
+        "Savannah River National Laboratory",
+        "ESnet"
+      ],
+      "summary": "NETL reports a distributed demonstration connecting SI materials discovery, simulation and physical testing.",
+      "what_changed": "December report details the integrated workflow beyond October workshop coverage; the demonstration occurred at the September LEAP workshop.",
+      "significance": "Demonstrates a way to evaluate energy designs across remote facilities before building new infrastructure.",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "affiliation_evidence": "NETL states that UltraLab advances Genesis goals, but does not identify a formal Genesis assignment or award. No UltraLab or SuperLab match was found in the current 297-project registry or reviewed mission records. Shared participants and goal alignment alone do not confirm affiliation.",
+      "evidence_urls": [
+        "https://netl.doe.gov/node/15737",
+        "https://www.netl.doe.gov/node/15658",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list",
+        "https://www.energy.gov/articles/fact-sheet-energy-department-delivering-president-trumps-genesis-mission"
+      ],
+      "editorial_status": "pending approval",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "editorial_note": "Do not present the lab's 15-year/15-minute comparison as independently validated commercialization performance.",
+      "deduplication_note": "Absent from 89 archive entries and 103 review candidates. December account adds integration detail beyond October workshop report."
+    }
+  ],
+  "repository_write": {
+    "path": "review/science-discoveries.json",
+    "commit": "f66dcd2bb741b3fe9ec320bf45583d7b8f537ac0",
+    "readback_verified": true,
+    "prior_candidates_preserved": true
+  },
+  "feed_articles_added": 0,
+  "review_candidates_added": 1,
+  "comparison_counts": {
+    "archive": 89,
+    "prior_review": 103,
+    "projects": 297
+  },
+  "other_reviewed": [
+    {
+      "url": "https://www.executivegov.com/articles/los-alamos-lands-genesis-mission-ai-project-roles",
+      "classification": "confirmed Genesis",
+      "decision": "Not added: restates the five roles already archived December 9, with general program funding context; no new project outcome or interview identified."
+    },
+    {
+      "url": "https://www.bizjournals.com/albuquerque/news/2026/12/09/lanl-genesis-mission-ai.html",
+      "classification": "confirmed Genesis",
+      "decision": "Deferred: only preview accessible; cannot determine whether full reporting adds substantive differences. Not marked duplicate."
+    }
+  ],
+  "dating_verification": {
+    "repository_app": "Added-date helper uses America/New_York; news sort uses added_at then added_date; display separates Added to Genesis Intel from Published.",
+    "live_dashboard": "Not verified: live /api/news inaccessible through web retrieval.",
+    "legacy_entries_missing_added_at": 33,
+    "stitch_maggie": {
+      "gih_added_date": "2026-11-10",
+      "source_published_at": "2026-11-04",
+      "verified_in_archive": true
+    },
+    "existing_dates_unchanged": true
+  },
+  "limitations": [
+    "Official-source search is not exhaustive; some lab collectors report access errors.",
+    "No live deployment or database write claimed.",
+    "UltraLab linkage remains unconfirmed despite explicit alignment language."
+  ]
+}
