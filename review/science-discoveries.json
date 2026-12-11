@@ -37,9 +37,9 @@
       "summary": "STORM combines forecasting and observational updates in one generative workflow trained on Frontier.",
       "what_changed": "December 10 laboratory report explains the method, weather validation and proposed fusion applications following November's prize recognition.",
       "significance": "Could reduce data movement and computing costs in observation-constrained scientific models; fusion applications remain future work.",
-      "classification": "Genesis link not confirmed",
+      "classification": "NO GENESIS LINK",
       "verified_genesis_affiliation": false,
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "NO GENESIS LINK",
       "affiliation_evidence": "ORNL attributes support to ASCR and its AI Initiative. Zhang's own project record documents a separate Genesis turbulent-flow project, corroborated by DOE's roster under Cornell PI Jian-Xun Wang. Neither the STORM paper nor laboratory report establishes a connection to that award; shared personnel are insufficient.",
       "evidence_urls": [
         "https://www.olcf.ornl.gov/2026/12/10/ornls-frontier-supercharges-weather-forecasts-for-science/",
@@ -123,9 +123,9 @@
       "summary": "NETL reports a distributed demonstration connecting SI materials discovery, simulation and physical testing.",
       "what_changed": "December report details the integrated workflow beyond October workshop coverage; the demonstration occurred at the September LEAP workshop.",
       "significance": "Demonstrates a way to evaluate energy designs across remote facilities before building new infrastructure.",
-      "classification": "Genesis link not confirmed",
+      "classification": "NO GENESIS LINK",
       "verified_genesis_affiliation": false,
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "NO GENESIS LINK",
       "affiliation_evidence": "NETL states that UltraLab advances Genesis goals, but does not identify a formal Genesis assignment or award. No UltraLab or SuperLab match was found in the current 297-project registry or reviewed mission records. Shared participants and goal alignment alone do not confirm affiliation.",
       "evidence_urls": [
         "https://netl.doe.gov/node/15737",
@@ -236,7 +236,7 @@
       "summary": "DOE launched a forum to organize laboratory-supported technical work on AI data-center infrastructure, including energy flexibility, building performance and water use. The launch follows a November 30 industry–government roundtable.",
       "what_changed": "The December 2 announcement establishes a new coordination initiative and plans industry-led technical working groups supported by national laboratories. DOE will connect participants with existing REFLEX and DC Cool programs; group deliverables and participation details are still forthcoming.",
       "significance": "A national technical collaboration addressing power, cooling and construction constraints on AI infrastructure, with explicit links to laboratory modeling and technology-demonstration resources. This is an initiative launch, not a reported research breakthrough or new funding award.",
-      "classification": "Genesis link not confirmed",
+      "classification": "NO GENESIS LINK",
       "verified_genesis_affiliation": false,
       "affiliation_evidence": "The official announcement and program page place the Forum in DOE's Critical Minerals and Energy Innovation / Industrial Technologies organization. They document laboratory support and links to REFLEX, DC Cool and Building America. The reviewed mission and consortium searches and 297-project registry do not identify a project-specific Genesis designation. DOE/laboratory participation, overlapping industry participants and AI infrastructure relevance alone do not establish Genesis affiliation.",
       "evidence_urls": [
@@ -248,7 +248,7 @@
         "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission",
         "https://genesismissionconsortium.org/news"
       ],
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "NO GENESIS LINK",
       "editorial_status": "pending_user_approval",
       "review_status": "pending_user_approval",
       "publication_approved": false,
@@ -279,7 +279,7 @@
         "ORNL / OLCF (Lux host)"
       ],
       "underlying_result_announced_at": "2026-11-24",
-      "classification": "Genesis link not confirmed",
+      "classification": "NO GENESIS LINK",
       "verified_genesis_affiliation": false,
       "affiliation_evidence": "Execution on Lux and AMD's comparison with Quantum Genesis priorities are documented. ORNL separately allocates roughly half of Lux's capacity to Genesis and half to AMD. Neither the reviewed official mission records nor the 297-project registry identifies this experiment's Genesis assignment or allocation; shared infrastructure and priority alignment do not by themselves confirm affiliation.",
       "evidence_urls": [
@@ -300,7 +300,7 @@
         "Genesis-specific allocation or project assignment for this experiment.",
         "A DOE Genesis award to the CFD collaboration."
       ],
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "NO GENESIS LINK",
       "editorial_status": "published",
       "review_status": "approved",
       "publication_approved": true,
@@ -348,7 +348,7 @@
         "ORNL / OLCF (Lux host)"
       ],
       "underlying_result_announced_at": "2026-11-24",
-      "classification": "Genesis link not confirmed",
+      "classification": "NO GENESIS LINK",
       "verified_genesis_affiliation": false,
       "affiliation_evidence": "Execution on Lux and AMD's comparison with Quantum Genesis priorities are documented. ORNL separately allocates roughly half of Lux's capacity to Genesis and half to AMD. Neither the reviewed official mission records nor the 297-project registry identifies this experiment's Genesis assignment or allocation; shared infrastructure and priority alignment do not by themselves confirm affiliation.",
       "evidence_urls": [
@@ -369,7 +369,7 @@
         "Genesis-specific allocation or project assignment for this experiment.",
         "A DOE Genesis award to the CFD collaboration."
       ],
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "NO GENESIS LINK",
       "editorial_status": "pending_user_approval",
       "review_status": "pending_user_approval",
       "publication_approved": false,
@@ -418,7 +418,7 @@
         "ORNL / OLCF (Lux host)"
       ],
       "underlying_result_announced_at": "2026-11-24",
-      "classification": "Genesis link not confirmed",
+      "classification": "NO GENESIS LINK",
       "verified_genesis_affiliation": false,
       "affiliation_evidence": "Execution on Lux and AMD's comparison with Quantum Genesis priorities are documented. ORNL separately allocates roughly half of Lux's capacity to Genesis and half to AMD. Neither the reviewed official mission records nor the 297-project registry identifies this experiment's Genesis assignment or allocation; shared infrastructure and priority alignment do not by themselves confirm affiliation.",
       "evidence_urls": [
@@ -439,7 +439,7 @@
         "Genesis-specific allocation or project assignment for this experiment.",
         "A DOE Genesis award to the CFD collaboration."
       ],
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "NO GENESIS LINK",
       "editorial_status": "pending_user_approval",
       "review_status": "pending_user_approval",
       "publication_approved": false,
@@ -479,7 +479,7 @@
         "ORNL / OLCF (Lux host)"
       ],
       "underlying_result_announced_at": "2026-11-24",
-      "classification": "Genesis link not confirmed",
+      "classification": "NO GENESIS LINK",
       "verified_genesis_affiliation": false,
       "affiliation_evidence": "Execution on Lux and AMD's comparison with Quantum Genesis priorities are documented. ORNL separately allocates roughly half of Lux's capacity to Genesis and half to AMD. Neither the reviewed official mission records nor the 297-project registry identifies this experiment's Genesis assignment or allocation; shared infrastructure and priority alignment do not by themselves confirm affiliation.",
       "evidence_urls": [
@@ -500,7 +500,7 @@
         "Genesis-specific allocation or project assignment for this experiment.",
         "A DOE Genesis award to the CFD collaboration."
       ],
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "NO GENESIS LINK",
       "editorial_status": "pending_user_approval",
       "review_status": "pending_user_approval",
       "publication_approved": false,
@@ -550,7 +550,7 @@
       "summary": "An interview with ORNL co-director Chins Chinnasamy details electrode processing, inline defect detection and digital twins, with validated automatic process adjustments described as a future research goal.",
       "what_changed": "The interview adds ORNL-specific manufacturing methods and validation limits beyond the October 28 consortium launch.",
       "significance": "Explains how scientific AI could reduce scrap and manufacturing scale-up risk while retaining process validation.",
-      "classification": "Genesis link not confirmed",
+      "classification": "NO GENESIS LINK",
       "verified_genesis_affiliation": false,
       "affiliation_evidence": "DOE and PNNL identify BattMan as an AMMTO-supported consortium. Binghamton says it aligns with DOE's Genesis vision, but that broad alignment statement does not establish program assignment, a Genesis award or integration with a verified Genesis project. The 297-project registry and reviewed official project records provide no documented linkage. Laboratory participation alone is insufficient.",
       "evidence_urls": [
@@ -560,7 +560,7 @@
         "https://www.binghamton.edu/news/story/6564/binghamton-joins-new-doe-backed-consortium",
         "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
       ],
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "NO GENESIS LINK",
       "editorial_status": "pending_user_approval",
       "review_status": "pending_user_approval",
       "publication_approved": false,
@@ -882,7 +882,7 @@
       "summary": "PNNL highlights a two-stage neural-network method that separates lightning occurrence from ignition conditions and uses explainability analysis to identify their different controls.",
       "what_changed": "A December 1 laboratory highlight explains a September 23 paper and its evaluation results; this is new coverage, not a new December paper.",
       "significance": "The approach improves on the study's one-stage comparator and diagnoses failure conditions, informing future wildfire-risk research.",
-      "classification": "Genesis link not confirmed",
+      "classification": "NO GENESIS LINK",
       "verified_genesis_affiliation": false,
       "affiliation_evidence": "The paper and laboratory highlight acknowledge DOE BER HyperFACETS and NERSC. DOE's project record identifies HyperFACETS under RGMA/MSD. The 297-project registry and PNNL Genesis project descriptions establish no connection to this study. Leung's participation in GENESIS-AR and RIVER-AI does not establish linkage for the wildfire work.",
       "evidence_urls": [
@@ -892,7 +892,7 @@
         "https://www.pnnl.gov/projects/genesis-mission/projects",
         "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
       ],
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "NO GENESIS LINK",
       "editorial_status": "pending_user_approval",
       "review_status": "pending_user_approval",
       "publication_approved": false,
@@ -937,7 +937,7 @@
       "summary": "The PNNL-listed report presents an open specification for AI-assisted data preparation, documentation and deposit, with human oversight and provenance requirements.",
       "what_changed": "PNNL cataloged the report November 25. The underlying blueprint dates to September 3; this is newly reviewed coverage, not a new December release.",
       "significance": "Offers implementers a reusable architecture for making scientific datasets easier to document and share.",
-      "classification": "Genesis link not confirmed",
+      "classification": "NO GENESIS LINK",
       "verified_genesis_affiliation": false,
       "affiliation_evidence": "The report's author appendix and RDA organizational profile confirm Anderson's PNNL participation. The specification describes an RDA–Microsoft initiative; full-document search, targeted mission searches and the 297-project registry did not establish a Genesis project connection.",
       "evidence_urls": [
@@ -947,7 +947,7 @@
         "https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/outputs/?output=238230",
         "https://www.rd-alliance.org/members/lindsey-anderson/"
       ],
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "NO GENESIS LINK",
       "editorial_status": "pending_user_approval",
       "review_status": "pending_user_approval",
       "publication_approved": false,
@@ -996,7 +996,7 @@
       "summary": "A peer-reviewed perspective proposes cost-aware information gathering, hypotheses translated into executable experimental actions, and explicit reward design for autonomous laboratories. It offers design principles rather than a demonstrated performance improvement.",
       "what_changed": "The November 20 journal publication develops a practical framework for connecting AI planning with physical experiments; newly reviewed for GIH on December 1.",
       "significance": "Addresses the gap between language-based planning and reliable instrument execution, relevant to scientific-AI laboratory design.",
-      "classification": "Genesis link not confirmed",
+      "classification": "NO GENESIS LINK",
       "verified_genesis_affiliation": false,
       "affiliation_evidence": "The publisher lists Kalinin's PNNL affiliation and NSF support; PNNL independently documents his joint appointment. No project-specific Genesis linkage was verified in the paper metadata, acknowledgements, mission searches or project registry. PNNL's broader Genesis autonomy work does not establish this paper's affiliation.",
       "evidence_urls": [
@@ -1006,7 +1006,7 @@
         "https://www.pnnl.gov/news-media/autonomy-accelerates-science-national-scale",
         "https://www.pnnl.gov/people/sergei-kalinin"
       ],
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "NO GENESIS LINK",
       "review_status": "approved",
       "editorial_status": "published",
       "publication_approved": true,
@@ -1193,7 +1193,7 @@
       "summary": "Sandia describes repeatable cyber-physical test environments for grid AI and reports an existing proof-of-concept evaluating an AI-enabled industrial-control intrusion detector. STAISYS combines emulation, threat modeling and statistical testing across operating configurations.",
       "what_changed": "Provides implementation and proof-of-concept details beyond the earlier AI-FORTS funding announcement; DOE's November 16 follow-up highlights the grid-resilience use case.",
       "significance": "Tests AI as part of an operational energy system, helping identify vulnerabilities and readiness limits before deployment. No quantitative security-performance gain is established in these reports.",
-      "classification": "Genesis link not confirmed",
+      "classification": "NO GENESIS LINK",
       "verified_genesis_affiliation": false,
       "affiliation_evidence": "STAISYS is explicitly an AI-FORTS-funded project. CESER's AI-FORTS page states alignment with executive actions including Genesis, but does not establish STAISYS as a Genesis project. No project-specific connection was found in the official reports or the 297-project registry; thematic overlap and Sandia participation were not treated as affiliation.",
       "evidence_urls": [
@@ -1202,7 +1202,7 @@
         "https://www.energy.gov/ceser/artificial-intelligence-operationally-resilient-technologies-and-systems",
         "https://energy.sandia.gov/news/multiple-teams-receive-funding-to-protect-energy-infrastructure-against-ai-enabled-threats/"
       ],
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "NO GENESIS LINK",
       "review_status": "approved",
       "editorial_status": "approved",
       "publication_approved": true,

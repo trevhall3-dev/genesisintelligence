@@ -110,7 +110,7 @@ function render(){
   const sourceName=challenge?item.group:project?(item.institution||"Lead institution not listed"):source?item.source||"Official source":item.source||filterType(item);
   const detail=challenge?"Official DOE challenge · not a project award":project?([item.principal_investigator?"PI: "+item.principal_investigator:"",item.source_phase||"DOE project selection"].filter(Boolean).join(" · ")):source?"Official Genesis reference":newsAddedDate(item)?"Added to Genesis Intel "+dateLabel(newsAddedDate(item))+" · Published "+dateLabel(item.source_published_at):dateLabel(item.date);
   const tags=project?'<span class="record-tag">'+safe((item.categories||[item.category]).filter(t=>areas.includes(t)).slice(0,2).map(t=>areaLabels[t]).join(" · "))+'</span>':"";
-  const editorialLabel=(!project&&!challenge&&!source&&["GENESIS LINK NOT CONFIRMED","NOT GENESIS","Genesis link not confirmed"].includes(item.classification))?'<span class="news-affiliation-label">GENESIS LINK NOT CONFIRMED</span>':"";
+  const editorialLabel=(!project&&!challenge&&!source&&[item.classification,item.suggested_visible_label].some(label=>["GENESIS LINK NOT CONFIRMED","NOT GENESIS","NO GENESIS LINK"].includes(String(label||"").trim().toUpperCase())))?'<span class="news-affiliation-label">NO GENESIS LINK</span>':"";
   const newBadge=(!project&&!challenge&&!source&&isNewNewsItem(item))?'<span class="news-new-label" title="Added to Genesis Intel within the past 48 hours">NEW</span>':"";
   return '<article class="compact-item">'+head+'<div class="compact-meta"><span class="article-source">'+safe(sourceName)+'</span><span class="article-date">'+safe(detail)+'</span>'+tags+editorialLabel+newBadge+'</div>'+(challenge&&item.description?'<p class="challenge-description">'+safe(item.description)+'</p>':'')+'</article>';
  }).join("")||'<p class="empty">No records match this view. Try All, clear search, or choose another category.</p>';
@@ -203,7 +203,27 @@ $("researchToggle").onclick=()=>{const el=$("researchSub");el.hidden=!el.hidden;
 $("viewProjects").onclick=()=>setView("Projects");$("resources").onclick=()=>setView("Sources");
 function comingSoon(){$("dialogBody").innerHTML="<h2>Ask Genesis SI</h2><p>Coming Soon. Genesis Intel is currently publishing verified research and editorial intelligence briefings. A conversational assistant may be added in a future release.</p>";$("dialog").showModal()}
 $("askAI").onclick=comingSoon;$("pillarAI").onclick=comingSoon;
-$("about").onclick=()=>{$("dialogBody").innerHTML="<h2>About Genesis Intel (SI)</h2><p>This is an independent public-source intelligence dashboard about the DOE Genesis Mission. It is not an official DOE website or endorsed by DOE.</p><p>Genesis Intel is an independently developed, cloud-native scientific intelligence platform built to monitor and organize the evolving U.S. Department of Energy Genesis Mission. Powered by Cloudflare serverless infrastructure, a structured SQL intelligence database, Python-based research collectors, GitHub automation and a custom JavaScript dashboard, the platform brings together hundreds of documented projects, official national challenges and continuously collected research news. Its evidence-first methodology emphasizes source traceability, affiliation verification and responsible classification, creating a foundation for future AI-assisted Super Intelligence.</p><p>Announced project funding does not necessarily reflect money awarded or paid. Research tags are provisional classifications developed by Genesis Intel. News links open original publisher pages in new tabs.</p><h3>Office of Synergy</h3><p>Office of Synergy is an independent creative identity behind Genesis Intel. It is not affiliated with any government office, department, or agency. It reflects a quiet interest in the intersection of human ingenuity, scientific discovery and emerging intelligence. Its name suggests the value of bringing ideas, information and technology together in unexpected ways. The subtle <strong>S and i</strong> carry a nod to scientific intelligence, strategic intelligence and superintelligence.</p>";$("dialog").showModal()};
+function showGenesisAbout(){
+  $("dialogBody").innerHTML=`
+    <div class="about-genesis-mark" aria-hidden="true"><span class="orbit"><img src="/genesis-orbits.png" alt=""></span><img class="wordmark" src="/genesis-wordmark.png" alt=""></div>
+    <h2>About Genesis Intel (SI)</h2>
+    <p>Genesis Intel is an independent scientific intelligence platform designed to save time, connect information, and provide perspective on the rapidly evolving landscape of scientific discovery.</p>
+    <p>While anchored in the Genesis Mission, its coverage extends to significant advancements in artificial intelligence, superintelligence, quantum computing, and emerging technologies that are transforming scientific research and decision-making.</p>
+    <p>Through curated news, project tracking, and the Weekly Genesis Intelligence Briefing, Genesis Intel helps readers see the bigger picture without having to navigate hundreds of individual sources. Our purpose is not simply to collect information, but to connect the dots and make it meaningful.</p>
+    <p>Announced project funding does not necessarily reflect money awarded or paid. Research tags are provisional classifications developed by Genesis Intel. News links open original publisher pages in new tabs.</p>`;
+  $("dialog").showModal();
+}
+$("about").onclick=showGenesisAbout;
+$("genesisLogo").onclick=showGenesisAbout;
+$("officeLogo").onclick=()=>{
+  $("dialogBody").innerHTML=`
+    <img class="office-monogram" src="/synergy-monogram.webp" alt="SI monogram">
+    <h2>Office of Synergy</h2>
+    <p>The Office of Synergy is an independent initiative exploring the convergence of human ingenuity, emerging intelligence, and collective potential.</p>
+    <p>Its premise is simple: intelligence amplified through synergy can achieve what neither humanity nor technology can accomplish alone. It explores new possibilities for collaboration, problem-solving, and the integration of SI into the way we work, think, and create.</p>
+    <p>Genesis Intel is its first public endeavor. The rest is yet to unfold.</p>`;
+  $("dialog").showModal();
+};
 $("close").onclick=()=>$("dialog").close();
 render();renderSources();renderHealth();fetchAll();
 

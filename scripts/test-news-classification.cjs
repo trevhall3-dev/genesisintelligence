@@ -36,12 +36,12 @@ assert(worker.includes("map(i=>({...i,group:publisherGroup(i)}))"),"D1 response 
 assert(app.includes("function filterType(item){return publisherGroup(item)}"),"Frontend filters must use original publisher");
 for(const text of [
  "About Genesis Intel (SI)",
- "future AI-assisted Super Intelligence",
+ "to connect the dots and make it meaningful.",
  "Announced project funding does not necessarily reflect money awarded or paid.",
  "Research tags are provisional classifications developed by Genesis Intel.",
- "Office of Synergy is an independent creative identity behind Genesis Intel.",
- "It is not affiliated with any government office, department, or agency.",
- "The subtle <strong>S and i</strong>"
+ "Genesis Intel is its first public endeavor. The rest is yet to unfold.",
+ "intelligence amplified through synergy",
+ "Weekly Genesis Intelligence Briefing"
 ])assert(app.includes(text),"Missing exact approved About text: "+text);
 assert(!app.includes("Private candidate partnerships are not published."),"Deleted disclaimer is still present");
 const top=index.match(/<div class="pillars">([\s\S]*?)<\/div>/)[1];

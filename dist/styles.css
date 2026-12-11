@@ -201,3 +201,25 @@ body{font-size:16px;line-height:1.37}
 .challenge-themes summary:focus-visible{outline:2px solid var(--green);outline-offset:2px}
 .challenge-themes .context-filters{margin:0;padding:8px 0;border:0}
 @media(max-width:800px){.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}.side-nav .challenge-themes{grid-column:1/-1}}
+
+.hero.image-masthead{display:block}
+.brand-banner{position:relative}
+.brand-banner .brand-link{position:absolute;top:0;bottom:0;height:100%;border:0;border-radius:0;background:transparent;cursor:pointer}
+.brand-link:focus-visible{outline:2px solid #fff;outline-offset:-3px}
+.genesis-link{left:0;width:36%}
+.office-link{right:0;width:19%}
+.brand-disclosures{display:flex;justify-content:space-between;gap:1rem;padding:4px 2% 7px;color:#e3eddf;font-size:clamp(.72rem,1vw,.95rem);line-height:1.25}
+.brand-disclosures strong:last-child{text-align:right}
+.office-monogram{display:block;width:min(100%,420px);max-height:200px;object-fit:contain;margin:0 auto 1rem}
+.about-genesis-mark{display:flex;align-items:center;gap:2%;max-width:360px;margin-bottom:1rem;padding:12px;background:#000}
+.about-genesis-mark .orbit{position:relative;width:18%;display:block}
+.orbit img{display:block;width:100%;border-radius:50%}
+.about-genesis-mark .wordmark{width:79%}
+@media(prefers-reduced-motion:no-preference){
+  dialog[open] .orbit img{animation:about-orbit 3s ease-in-out}
+  dialog[open] .orbit::after{content:"";position:absolute;inset:44%;border-radius:50%;background:#63caff;box-shadow:0 0 9px #489fff;opacity:0;animation:about-pulse 3s ease-in-out}
+  dialog[open] .wordmark{animation:about-shimmer 3s ease-in-out}
+}
+@keyframes about-orbit{to{transform:rotate(360deg)}}
+@keyframes about-pulse{50%{opacity:1}}
+@keyframes about-shimmer{55%{filter:brightness(1.4) drop-shadow(0 0 3px #b9ff8255)}}
