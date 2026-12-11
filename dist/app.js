@@ -203,6 +203,31 @@ $("researchToggle").onclick=()=>{const el=$("researchSub");el.hidden=!el.hidden;
 $("viewProjects").onclick=()=>setView("Projects");$("resources").onclick=()=>setView("Sources");
 function comingSoon(){$("dialogBody").innerHTML="<h2>Ask Genesis SI</h2><p>Coming Soon. Genesis Intel is currently publishing verified research and editorial intelligence briefings. A conversational assistant may be added in a future release.</p>";$("dialog").showModal()}
 $("askAI").onclick=comingSoon;$("pillarAI").onclick=comingSoon;
+function playDialogLogo(name) {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const still = $("dialogBody").firstElementChild;
+  const video = document.createElement("video");
+  video.className = "office-monogram";
+  video.setAttribute("aria-hidden", "true");
+  video.muted = true;
+  video.playsInline = true;
+  video.src = "/media/" + name + ".mp4";
+  video.style.display = "none";
+  still.before(video);
+  video.addEventListener("playing", () => {
+    still.style.display = "none";
+    video.style.display = "block";
+  }, { once: true });
+  function restoreStill() {
+    video.remove();
+    still.style.display = "";
+  }
+  video.addEventListener("error", restoreStill, { once: true });
+  video.play().catch(restoreStill);
+}
+$("dialog").addEventListener("close", () => {
+  $("dialogBody").querySelector("video")?.pause();
+});
 function showGenesisAbout(){
   $("dialogBody").innerHTML=`
     <div class="about-genesis-mark" aria-hidden="true"><span class="orbit"><img src="/genesis-orbits.png" alt=""></span><img class="wordmark" src="/genesis-wordmark.png" alt=""></div>
@@ -212,6 +237,7 @@ function showGenesisAbout(){
     <p>Through curated news, project tracking, and the Weekly Genesis Intelligence Briefing, Genesis Intel helps readers see the bigger picture without having to navigate hundreds of individual sources. Our purpose is not simply to collect information, but to connect the dots and make it meaningful.</p>
     <p>Announced project funding does not necessarily reflect money awarded or paid. Research tags are provisional classifications developed by Genesis Intel. News links open original publisher pages in new tabs.</p>`;
   $("dialog").showModal();
+  playDialogLogo("genesis-intel");
 }
 $("about").onclick=showGenesisAbout;
 $("genesisLogo").onclick=showGenesisAbout;
@@ -223,6 +249,7 @@ $("officeLogo").onclick=()=>{
     <p>Its premise is simple: intelligence amplified through synergy can achieve what neither humanity nor technology can accomplish alone. It explores new possibilities for collaboration, problem-solving, and the integration of SI into the way we work, think, and create.</p>
     <p>Genesis Intel is its first public endeavor. The rest is yet to unfold.</p>`;
   $("dialog").showModal();
+  playDialogLogo("office-of-synergy");
 };
 $("close").onclick=()=>$("dialog").close();
 render();renderSources();renderHealth();fetchAll();
