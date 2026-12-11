@@ -223,3 +223,9 @@ body{font-size:16px;line-height:1.37}
 @keyframes about-orbit{to{transform:rotate(360deg)}}
 @keyframes about-pulse{50%{opacity:1}}
 @keyframes about-shimmer{55%{filter:brightness(1.4) drop-shadow(0 0 3px #b9ff8255)}}
+
+/* December 11 header-only disclosure placement: retain exact wording. */
+.hero.image-masthead{position:relative}
+.hero.image-masthead .brand-disclosures{position:absolute;z-index:2;left:0;right:0;bottom:2%;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding:0 2%;font-size:clamp(10px,.92vw,15px);line-height:1.12;color:#e3eddf;pointer-events:none;text-shadow:0 1px 3px #000,0 0 7px #000}
+.hero.image-masthead .brand-disclosures strong{max-width:49%}
+@media(max-width:800px){.hero.image-masthead .brand-disclosures{bottom:1%;gap:6px;padding:0 1.5%;font-size:clamp(8px,1.85vw,11px);line-height:1.05}.hero.image-masthead .brand-disclosures strong{max-width:49%}}
