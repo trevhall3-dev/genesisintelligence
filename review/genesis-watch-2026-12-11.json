@@ -1,0 +1,85 @@
+{
+  "run_date": "2026-12-11",
+  "qualifying_findings": [
+    {
+      "id": "ornl-storm-data-assimilation-2026-12-10",
+      "title": "ORNL details STORM's one-step approach to weather data assimilation",
+      "url": "https://www.olcf.ornl.gov/2026/12/10/ornls-frontier-supercharges-weather-forecasts-for-science/",
+      "official_source": "https://www.olcf.ornl.gov/2026/12/10/ornls-frontier-supercharges-weather-forecasts-for-science/",
+      "source": "Oak Ridge Leadership Computing Facility",
+      "source_published_at": "2026-12-10",
+      "gih_added_at": "2026-12-11T11:57:29Z",
+      "gih_added_date": "2026-12-11",
+      "date": "2026-12-11",
+      "date_basis": "Actual first repository addition to editorial review; America/New_York. Preserve on feed promotion.",
+      "group": "Labs",
+      "category": "AI models",
+      "kind": "discovery",
+      "project": "STORM — Spatiotemporal Transformer for Observation-informed Reconstruction and Modeling",
+      "participants": [
+        "ORNL / Xiao Wang, Guannan Zhang, Dan Lu and colleagues",
+        "Auburn University",
+        "Florida State University",
+        "Colorado State University",
+        "AMD"
+      ],
+      "summary": "STORM combines forecasting and observational updates in one generative workflow trained on Frontier.",
+      "what_changed": "December 10 laboratory report explains the method, weather validation and proposed fusion applications following November's prize recognition.",
+      "significance": "Could reduce data movement and computing costs in observation-constrained scientific models; fusion applications remain future work.",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "affiliation_evidence": "ORNL attributes support to ASCR and its AI Initiative. Zhang's own project record documents a separate Genesis turbulent-flow project, corroborated by DOE's roster under Cornell PI Jian-Xun Wang. Neither the STORM paper nor laboratory report establishes a connection to that award; shared personnel are insufficient.",
+      "evidence_urls": [
+        "https://www.olcf.ornl.gov/2026/12/10/ornls-frontier-supercharges-weather-forecasts-for-science/",
+        "https://arxiv.org/pdf/2604.16590",
+        "https://sites.google.com/view/guannan-zhang",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "editorial_status": "pending approval",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "source_method": "editorially-verified-primary-source",
+      "deduplication_note": "Absent from current 90-item archive and 106-item review queue. Phys.org reproduction suppressed; retain official report.",
+      "editorial_note": "December 10 is the news publication date, not the date of the underlying paper or prize."
+    }
+  ],
+  "new_feed_additions": 0,
+  "review_additions": 1,
+  "writes_verified": true,
+  "queue_commit": "64f41f4b602074e03f14d275c31b0ed96b9d01a2",
+  "archive_commit": "ab86089e6f702c9c69c01135e8fccb42c2d9a68d",
+  "ultralab_reconciliation": {
+    "approval_preserved": true,
+    "pending_status_cleared": true,
+    "first_added_at": "2026-12-10T12:01:40Z",
+    "source_published_at": "2026-12-09",
+    "label": "GENESIS LINK NOT CONFIRMED"
+  },
+  "dating_check": {
+    "code": "Added timestamp used for news sorting; America/New_York calendar display; publisher date separately labeled.",
+    "live_dashboard": "Unable to verify: /api/news inaccessible via web retrieval.",
+    "legacy_missing_added_at": 33,
+    "stitch_maggie": [
+      {
+        "added": "2026-11-10",
+        "source": "2026-11-04"
+      }
+    ]
+  },
+  "deduplication": {
+    "archive_checked": 90,
+    "review_checked": 106,
+    "suppressed": [
+      "https://phys.org/news/2026-12-supercomputer-ai-combines-weather.html"
+    ],
+    "reason": "Reproduction of official STORM article."
+  },
+  "limitations": [
+    "Search coverage is not exhaustive.",
+    "Live deployment and database writes not verified.",
+    "Two newly collected arXiv candidates remain unclassified; no qualifying DOE connection established from abstracts."
+  ]
+}
