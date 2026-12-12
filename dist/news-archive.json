@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-12T01:52:47.995410+00:00",
-  "count": 90,
+  "count": 91,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,47 @@
   ],
   "items": [
     {
+      "gih_added_at": "2026-12-12T12:01:13Z",
+      "gih_added_date": "2026-12-12",
+      "date": "2026-12-12",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve on refresh and feed promotion.",
+      "group": "Labs",
+      "category": "Infrastructure",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "id": "ornl-qcup-genesis-plasma-hackathon-2026-12-10",
+      "title": "Genesis plasma team runs quantum time-stepper at ORNL hackathon",
+      "source": "Oak Ridge Leadership Computing Facility",
+      "url": "https://www.olcf.ornl.gov/2026/12/10/ornl-launches-first-quantum-hackathon-to-advance-quantum-research-and-train-future-users/",
+      "source_published_at": "2026-12-10",
+      "project": "Yuan Shi plasma quantum-simulation project / QCUP hackathon",
+      "participants": [
+        "University of Colorado / Yuan Shi",
+        "Quantinuum",
+        "ORNL / OLCF"
+      ],
+      "summary": "ORNL reports that a Genesis plasma team ran its advection time-stepper using Quantinuum's Guppy language for Helios.",
+      "what_changed": "December reporting documents a working component for plasma simulation from the September 28–October 8 hackathon.",
+      "significance": "Shows progress from a research proposal toward executable quantum workflows; no end-to-end fusion simulation or quantum advantage is claimed.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "affiliation_evidence": "OLCF explicitly identifies the plasma team as part of Genesis. DOE's July roster independently names Yuan Shi's Colorado project on quantum simulations of nonlinear plasma dynamics.",
+      "evidence_urls": [
+        "https://www.olcf.ornl.gov/2026/12/10/ornl-launches-first-quantum-hackathon-to-advance-quantum-research-and-train-future-users/",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "project_ids": [
+        "genesis-8b917509dba91c48fc2b"
+      ],
+      "editorial_note": "Genesis confirmation applies to the plasma team, not automatically to all four hackathon teams.",
+      "deduplication_note": "Distinct from October's general Genesis Mission Hackathon; absent from 90 archive records and 107 review candidates.",
+      "official_source": "https://www.olcf.ornl.gov/2026/12/10/ornl-launches-first-quantum-hackathon-to-advance-quantum-research-and-train-future-users/"
+    },
+    {
       "id": "netl-ultralab-2026-12-09",
       "title": "NETL launches UltraLab, uniting national labs to speed energy technology development",
       "source": "National Energy Technology Laboratory",
@@ -143,9 +184,9 @@
       "gih_added_date": "2026-12-10",
       "gih_added_at": "2026-12-10T12:01:40Z",
       "date_basis": "First repository addition to editorial queue; America/New_York. Preserved on feed promotion.",
-      "classification": "NO GENESIS LINK",
+      "classification": "Genesis link not confirmed",
       "verified_genesis_affiliation": false,
-      "suggested_visible_label": "NO GENESIS LINK",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
       "editorial_status": "published",
       "publication_approved": true,
       "feed_published": true,
@@ -446,9 +487,9 @@
       ],
       "url": "https://xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design",
       "source_published_at": "2026-11-24",
-      "classification": "NO GENESIS LINK",
+      "classification": "Genesis link not confirmed",
       "verified_genesis_affiliation": false,
-      "suggested_visible_label": "NO GENESIS LINK",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
       "summary": "The companies report testing a quantum computational fluid dynamics workflow using PennyLane and AMD hardware on ORNL’s Lux supercomputer. The demonstration uses Genesis infrastructure, but a separate Genesis project award or formal project affiliation has not been established.",
       "affiliation_evidence": "Execution on Lux and AMD's comparison with Quantum Genesis priorities are documented. ORNL separately allocates roughly half of Lux's capacity to Genesis and half to AMD. Neither the reviewed official mission records nor the 297-project registry identifies this experiment's Genesis assignment or allocation; shared infrastructure and priority alignment do not by themselves confirm affiliation.",
       "evidence_urls": [
@@ -1125,7 +1166,7 @@
       "summary": "A peer-reviewed perspective proposes cost-aware information gathering, hypotheses translated into executable experimental actions, and explicit reward design for autonomous laboratories. It offers design principles rather than a demonstrated performance improvement.",
       "what_changed": "The November 20 journal publication develops a practical framework for connecting AI planning with physical experiments; newly reviewed for GIH on December 1.",
       "significance": "Addresses the gap between language-based planning and reliable instrument execution, relevant to scientific-AI laboratory design.",
-      "classification": "NO GENESIS LINK",
+      "classification": "Genesis link not confirmed",
       "verified_genesis_affiliation": false,
       "affiliation_evidence": "The publisher lists Kalinin's PNNL affiliation and NSF support; PNNL independently documents his joint appointment. No project-specific Genesis linkage was verified in the paper metadata, acknowledgements, mission searches or project registry. PNNL's broader Genesis autonomy work does not establish this paper's affiliation.",
       "evidence_urls": [
@@ -1135,7 +1176,7 @@
         "https://www.pnnl.gov/news-media/autonomy-accelerates-science-national-scale",
         "https://www.pnnl.gov/people/sergei-kalinin"
       ],
-      "suggested_visible_label": "NO GENESIS LINK",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
       "review_status": "approved",
       "editorial_status": "published",
       "publication_approved": true,
@@ -1348,7 +1389,7 @@
       "summary": "Sandia describes repeatable cyber-physical test environments for grid AI and reports an existing proof-of-concept evaluating an AI-enabled industrial-control intrusion detector. STAISYS combines emulation, threat modeling and statistical testing across operating configurations.",
       "what_changed": "Provides implementation and proof-of-concept details beyond the earlier AI-FORTS funding announcement; DOE's November 16 follow-up highlights the grid-resilience use case.",
       "significance": "Tests AI as part of an operational energy system, helping identify vulnerabilities and readiness limits before deployment. No quantitative security-performance gain is established in these reports.",
-      "classification": "NO GENESIS LINK",
+      "classification": "Genesis link not confirmed",
       "verified_genesis_affiliation": false,
       "affiliation_evidence": "STAISYS is explicitly an AI-FORTS-funded project. CESER's AI-FORTS page states alignment with executive actions including Genesis, but does not establish STAISYS as a Genesis project. No project-specific connection was found in the official reports or the 297-project registry; thematic overlap and Sandia participation were not treated as affiliation.",
       "evidence_urls": [
@@ -1357,7 +1398,7 @@
         "https://www.energy.gov/ceser/artificial-intelligence-operationally-resilient-technologies-and-systems",
         "https://energy.sandia.gov/news/multiple-teams-receive-funding-to-protect-energy-infrastructure-against-ai-enabled-threats/"
       ],
-      "suggested_visible_label": "NO GENESIS LINK",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
       "review_status": "approved",
       "editorial_status": "approved",
       "publication_approved": true,
@@ -1766,8 +1807,8 @@
       "gih_added_date": "2026-11-23",
       "date": "2026-11-23",
       "date_basis": "First repository review-queue addition; America/New_York. Preserve if later published.",
-      "classification": "NO GENESIS LINK",
-      "suggested_visible_label": "NO GENESIS LINK",
+      "classification": "Genesis link not confirmed",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
       "editorial_status": "approved",
       "publication_approved": true,
       "feed_published": true,
@@ -1974,8 +2015,8 @@
       "group": "Labs",
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
-      "classification": "NO GENESIS LINK",
-      "suggested_visible_label": "NO GENESIS LINK",
+      "classification": "Genesis link not confirmed",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
       "editorial_status": "approved",
       "publication_approved": true,
       "feed_published": true,
@@ -2004,8 +2045,8 @@
       "group": "Labs",
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
-      "classification": "NO GENESIS LINK",
-      "suggested_visible_label": "NO GENESIS LINK",
+      "classification": "Genesis link not confirmed",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
       "editorial_status": "approved",
       "publication_approved": true,
       "feed_published": true,
@@ -2102,7 +2143,7 @@
       ],
       "what_changed": "Reports more than 10,700 predicted protein structures per second on 45,200 MI300A APUs, 71.7-fold speedup over an extrapolated baseline, and estimated generation of approximately 41 million structures in 2.5 hours instead of eight days. Gordon Bell finalist; winner not yet announced.",
       "significance": "Accelerates synthetic training-data production for open biomolecular models and antibody-antigen prediction. Substantive performance update beyond earlier roughly 2,400 structures/second report.",
-      "classification": "NO GENESIS LINK",
+      "classification": "Genesis link not confirmed",
       "affiliation_evidence": "LLNL's new article and official ElMerFold project page describe OpenFold distillation and NNSA mission applications without project-specific Genesis attribution. Checked DOE RFA roster, repository project records, LLNL's ten-project Genesis announcement and targeted ElMerFold/OpenFold searches. LLNL's BIND metalloprotein project and common biology themes do not document affiliation for ElMerFold.",
       "evidence_urls": [
         "https://www.llnl.gov/article/55276/llnl-team-accelerates-protein-structure-prediction-el-capitan-elmerfold-collaboration",
@@ -2111,7 +2152,7 @@
         "https://www.energy.gov/documents/genesis-mission-rfa-awards-list",
         "https://www.llnl.gov/article/54711/llnl-selected-lead-10-projects-under-does-genesis-mission"
       ],
-      "suggested_visible_label": "NO GENESIS LINK",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
       "editorial_status": "approved",
       "publication_approved": true,
       "feed_published": true,
@@ -2217,8 +2258,8 @@
       ],
       "what_changed": "Newly discovered October report describes tested natural-language microscope control through constrained MCP actions, tomography and ptychography workflows, and links to NERSC and Crucible. It reports processing in seconds instead of hours and documents an initial sample-tilt error requiring human correction.",
       "significance": "Could make sophisticated microscopy workflows more accessible and reduce analysis bottlenecks; this is supervised research capability, not evidence of error-free autonomy.",
-      "classification": "NO GENESIS LINK",
-      "suggested_visible_label": "NO GENESIS LINK",
+      "classification": "Genesis link not confirmed",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
       "affiliation_evidence": "Official article credits DOE Office of Science support without Genesis attribution. Peter Ercius participates in Ceder's Genesis autonomous-lab team (registry project A-WILD), but shared personnel do not establish that TEM Agent belongs to that award. No project-specific linkage verified.",
       "evidence_urls": [
         "https://newscenter.lbl.gov/2026/10/29/new-virtual-assistant-streamlines-one-of-the-most-advanced-microscopes/",
@@ -2562,7 +2603,7 @@
         "AI models",
         "National challenges"
       ],
-      "classification": "NO GENESIS LINK",
+      "classification": "Genesis link not confirmed",
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
       "editorial_status": "approved",
@@ -2570,7 +2611,8 @@
         "https://www.sandia.gov/labnews/2026/11/05/building-computer-models-that-stay-current-as-conditions-change/"
       ],
       "evidence_note": "Sandia identifies AIGM Lite as an internally funded Laboratory Directed Research and Development project. No official Genesis Mission or verified Genesis-project connection was found.",
-      "id": "sandia-aigm-lite-2026-11-05"
+      "id": "sandia-aigm-lite-2026-11-05",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED"
     },
     {
       "title": "EMSL opens FY 2027 Systems Biology Modeling campaign",
@@ -2586,11 +2628,11 @@
         "National challenges",
         "Partnerships"
       ],
-      "classification": "NO GENESIS LINK",
+      "classification": "Genesis link not confirmed",
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
       "id": "a1c89f3385110400f467",
-      "suggested_visible_label": "NO GENESIS LINK",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
       "verified_genesis_affiliation": false,
       "editorial_metadata_note": "Legacy related-research classification normalized to the required display label. Existing summary already records the absence of documented Genesis affiliation; publication approval and date fields are unchanged."
     },
@@ -2607,11 +2649,11 @@
         "Data",
         "Partnerships"
       ],
-      "classification": "NO GENESIS LINK",
+      "classification": "Genesis link not confirmed",
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
       "id": "a4c2d0b9994174084cf7",
-      "suggested_visible_label": "NO GENESIS LINK",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
       "verified_genesis_affiliation": false,
       "editorial_metadata_note": "Legacy related-research classification normalized to the required display label. Existing summary already records the absence of documented Genesis affiliation; publication approval and date fields are unchanged."
     },
@@ -2629,11 +2671,11 @@
         "National challenges",
         "Partnerships"
       ],
-      "classification": "NO GENESIS LINK",
+      "classification": "Genesis link not confirmed",
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
       "id": "b701c5994025227540a5",
-      "suggested_visible_label": "NO GENESIS LINK",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
       "verified_genesis_affiliation": false,
       "editorial_metadata_note": "Legacy related-research classification normalized to the required display label. Existing summary already records the absence of documented Genesis affiliation; publication approval and date fields are unchanged."
     },
@@ -2650,11 +2692,11 @@
         "Data",
         "Partnerships"
       ],
-      "classification": "NO GENESIS LINK",
+      "classification": "Genesis link not confirmed",
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
       "id": "94453b9e61550de43188",
-      "suggested_visible_label": "NO GENESIS LINK",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
       "verified_genesis_affiliation": false,
       "editorial_metadata_note": "Legacy related-research classification normalized to the required display label. Existing summary already records the absence of documented Genesis affiliation; publication approval and date fields are unchanged."
     },
@@ -2750,11 +2792,11 @@
         "Infrastructure",
         "AI models"
       ],
-      "classification": "NO GENESIS LINK",
+      "classification": "Genesis link not confirmed",
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
       "id": "cb8488f2f24e7f251808",
-      "suggested_visible_label": "NO GENESIS LINK",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
       "verified_genesis_affiliation": false,
       "editorial_metadata_note": "Legacy related-research classification normalized to the required display label. Existing summary already records the absence of documented Genesis affiliation; publication approval and date fields are unchanged."
     },
