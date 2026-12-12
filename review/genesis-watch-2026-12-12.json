@@ -1,0 +1,122 @@
+{
+  "run_date": "2026-12-12",
+  "findings": [
+    {
+      "gih_added_at": "2026-12-12T12:01:13Z",
+      "gih_added_date": "2026-12-12",
+      "date": "2026-12-12",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve on refresh and feed promotion.",
+      "group": "Labs",
+      "category": "Infrastructure",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "id": "ornl-qcup-genesis-plasma-hackathon-2026-12-10",
+      "title": "Genesis plasma team runs quantum time-stepper at ORNL hackathon",
+      "source": "Oak Ridge Leadership Computing Facility",
+      "url": "https://www.olcf.ornl.gov/2026/12/10/ornl-launches-first-quantum-hackathon-to-advance-quantum-research-and-train-future-users/",
+      "source_published_at": "2026-12-10",
+      "project": "Yuan Shi plasma quantum-simulation project / QCUP hackathon",
+      "participants": [
+        "University of Colorado / Yuan Shi",
+        "Quantinuum",
+        "ORNL / OLCF"
+      ],
+      "summary": "ORNL reports that a Genesis plasma team ran its advection time-stepper using Quantinuum's Guppy language for Helios.",
+      "what_changed": "December reporting documents a working component for plasma simulation from the September 28–October 8 hackathon.",
+      "significance": "Shows progress from a research proposal toward executable quantum workflows; no end-to-end fusion simulation or quantum advantage is claimed.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "affiliation_evidence": "OLCF explicitly identifies the plasma team as part of Genesis. DOE's July roster independently names Yuan Shi's Colorado project on quantum simulations of nonlinear plasma dynamics.",
+      "evidence_urls": [
+        "https://www.olcf.ornl.gov/2026/12/10/ornl-launches-first-quantum-hackathon-to-advance-quantum-research-and-train-future-users/",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "project_ids": [
+        "genesis-8b917509dba91c48fc2b"
+      ],
+      "editorial_note": "Genesis confirmation applies to the plasma team, not automatically to all four hackathon teams.",
+      "deduplication_note": "Distinct from October's general Genesis Mission Hackathon; absent from 90 archive records and 107 review candidates.",
+      "official_source": "https://www.olcf.ornl.gov/2026/12/10/ornl-launches-first-quantum-hackathon-to-advance-quantum-research-and-train-future-users/"
+    },
+    {
+      "gih_added_at": "2026-12-12T12:01:13Z",
+      "gih_added_date": "2026-12-12",
+      "date": "2026-12-12",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve on refresh and feed promotion.",
+      "group": "Labs",
+      "category": "Infrastructure",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "id": "ornl-pathfinder-qhpc-research-2026-12-11",
+      "title": "ORNL details Pathfinder's role in hybrid quantum research",
+      "source": "Oak Ridge National Laboratory",
+      "url": "https://www.ornl.gov/news/preparing-for-a-quantum-leap-in-scientific-quantum-computing/",
+      "source_published_at": "2026-12-11",
+      "project": "Pathfinder / OpenQSE",
+      "participants": [
+        "ORNL / QSC, NCCS and computational research groups",
+        "IQM"
+      ],
+      "summary": "ORNL describes plans to connect its 20-qubit Pathfinder system to classical computing and test hybrid software and algorithms.",
+      "what_changed": "December feature adds OpenQSE integration and research-team plans beyond the earlier hardware deployment announcement.",
+      "significance": "Provides practical infrastructure context for quantum scientific workflows; plans are not demonstrated quantum advantage.",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending approval",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "affiliation_evidence": "The article discusses Quantum Genesis but describes Pathfinder as institutional investment. Reviewed records do not assign Pathfinder/OpenQSE to Genesis; a separate hackathon's confirmed plasma team used Quantinuum, not Pathfinder.",
+      "evidence_urls": [
+        "https://www.ornl.gov/news/preparing-for-a-quantum-leap-in-scientific-quantum-computing/",
+        "https://iqm.tech/press-releases/iqm-deploys-its-first-u-s-quantum-computer-at-oak-ridge-national-laboratory/",
+        "https://www.olcf.ornl.gov/2026/12/10/ornl-launches-first-quantum-hackathon-to-advance-quantum-research-and-train-future-users/"
+      ],
+      "project_ids": [],
+      "deduplication_note": "Distinct substantive feature, absent from archive/review. No new installation date inferred.",
+      "official_source": "https://www.ornl.gov/news/preparing-for-a-quantum-leap-in-scientific-quantum-computing/"
+    }
+  ],
+  "repository_writes_verified": true,
+  "feed_additions": 1,
+  "review_additions": 1,
+  "archive_count": 91,
+  "queue_count": 108,
+  "commits": [
+    "1fffe6d6d7e744e987217dafaf2929617194ba92",
+    "d7f932e5d0027bc4f5c026855c5617428956e896",
+    "c9d13155365fbcac4fa7641aced1d4a97f588e97"
+  ],
+  "label_correction": "Restored exact GENESIS LINK NOT CONFIRMED renderer and normalized 15 archive labels; existing approvals and dates preserved.",
+  "dating_verification": {
+    "repository": "Code sorts news by added_at then added_date; displays America/New_York added date separately from publication date.",
+    "prior_dates_preserved": true,
+    "stitch_maggie": {
+      "added": "2026-11-10",
+      "published": "2026-11-04"
+    },
+    "legacy_missing_added_at": 33,
+    "live": "Not verified; API retrieval inaccessible at genesisintelhub.com and genesisintelsi.com."
+  },
+  "other_reviewed": [
+    {
+      "url": "https://www.ornl.gov/news/nolan-hayes-reshapes-construction-with-robotics/",
+      "classification": "irrelevant",
+      "decision": "Excluded from this feed: mainly a researcher profile and robotic construction positioning; SI tool is a brief reference without substantive new SI research result."
+    },
+    {
+      "url": "https://inl.gov/super-intelligence/prometheus/",
+      "classification": "confirmed Genesis",
+      "decision": "Retained as project reference, not new dated news; publication/change date not established."
+    }
+  ],
+  "limitations": [
+    "Direct opening of OLCF hackathon article failed; full official-source text retrieved by search and roster corroborated.",
+    "No live website or database write verified."
+  ]
+}
