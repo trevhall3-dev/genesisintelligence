@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:49:07.719768+00:00",
+  "updated_at": "2026-12-12T20:02:16.037638+00:00",
   "count": 91,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -67,10 +67,9 @@
     {
       "name": "Los Alamos National Laboratory",
       "group": "Labs",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "endpoint": "https://www.lanl.gov/media/news/",
-      "method": "html"
+      "error": "404 Client Error: Not Found for url: https://www.lanl.gov/media/news/"
     },
     {
       "name": "Oak Ridge National Laboratory",
@@ -91,10 +90,9 @@
     {
       "name": "Sandia National Laboratories",
       "group": "Labs",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "endpoint": "https://newsreleases.sandia.gov/",
-      "method": "html"
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "name": "Caltech News",
