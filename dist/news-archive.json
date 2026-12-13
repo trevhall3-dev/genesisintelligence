@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-13T10:58:29.033Z",
-  "count": 94,
+  "count": 95,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,49 @@
     }
   ],
   "items": [
+    {
+      "gih_added_at": "2026-12-13T12:03:23Z",
+      "gih_added_date": "2026-12-13",
+      "date": "2026-12-13",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve through refresh and feed promotion.",
+      "source": "Princeton Plasma Physics Laboratory",
+      "group": "Labs",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "project_ids": [],
+      "id": "pppl-stellar-si-opening-2026-12-11",
+      "title": "PPPL opens STELLAR-SI fusion computing platform",
+      "url": "https://www.pppl.gov/news/2026/fusion-researchers-get-new-computing-platform-their-own",
+      "source_published_at": "2026-12-11",
+      "category": "Infrastructure",
+      "project": "STELLAR-SI / American Science Cloud",
+      "participants": [
+        "PPPL",
+        "Princeton University",
+        "DOE",
+        "Type One Energy",
+        "Thea Energy",
+        "Realta Fusion",
+        "Commonwealth Fusion Systems"
+      ],
+      "summary": "PPPL and Princeton marked the platform's opening; PPPL reports more than 100 users across laboratory, university and private fusion teams.",
+      "what_changed": "December 11 ceremony and operating-user update, with more than 11,000 CPU cores and 160 NVIDIA B200 GPUs.",
+      "significance": "Provides dedicated capacity to develop fusion simulations and SI workflows before scaling to larger systems.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "affiliation_evidence": "Both the official announcement and STELLAR-SI project page explicitly identify Genesis affiliation; the project page also places the platform in American Science Cloud.",
+      "evidence_urls": [
+        "https://www.pppl.gov/news/2026/fusion-researchers-get-new-computing-platform-their-own",
+        "https://www.pppl.gov/stellar-si"
+      ],
+      "editorial_note": "Planned SUNRISE linkage is not represented as already operational.",
+      "deduplication_note": "Absent from archive and review queue. Newswise reproduction suppressed as identical release.",
+      "official_source": "https://www.pppl.gov/news/2026/fusion-researchers-get-new-computing-platform-their-own"
+    },
     {
       "date": "2026-12-13",
       "gih_added_date": "2026-12-13",
