@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T08:52:31.106956+00:00",
-  "count": 91,
+  "updated_at": "2026-12-13T10:58:29.033Z",
+  "count": 94,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,147 @@
     }
   ],
   "items": [
+    {
+      "date": "2026-12-13",
+      "gih_added_date": "2026-12-13",
+      "gih_added_at": "2026-12-13T10:58:29.033Z",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve source publication date separately.",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-13T10:58:29.033Z",
+      "project_ids": [],
+      "id": "fnal-amsc-iaas-physics-2026-12-09",
+      "title": "Fermilab and Berkeley Lab halve a DUNE data-analysis workflow using American Science Cloud",
+      "source": "Fermi National Accelerator Laboratory",
+      "group": "Labs",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "Data",
+        "AI models"
+      ],
+      "url": "https://news.fnal.gov/2026/12/si-powered-platform-turbocharges-physics-data-processing-with-inference-as-a-service/",
+      "source_published_at": "2026-12-09",
+      "project": "American Science Cloud Scientific User Facilities / shared inference as a service",
+      "participants": [
+        "Fermilab",
+        "Lawrence Berkeley National Laboratory / NERSC",
+        "American Science Cloud"
+      ],
+      "summary": "An initial multi-experiment demonstration routed inference requests from the Fermi Data Platform to Berkeley Lab's Perlmutter system. Fermilab reports that one DUNE simulation-data analysis workflow fell from approximately five hours to two and a half hours, with tests on other laboratory supercomputers underway.",
+      "what_changed": "A measured end-to-end cross-facility workflow result, beyond prior general model-serving announcements.",
+      "significance": "Demonstrates a concrete use of shared computing infrastructure to reduce scientific data-analysis time.",
+      "affiliation_evidence": "Fermilab explicitly identifies the demonstration as using the American Science Cloud within Genesis; its collaborative-project listing identifies the Scientific User Facilities infrastructure partnership.",
+      "evidence_urls": [
+        "https://news.fnal.gov/2026/12/si-powered-platform-turbocharges-physics-data-processing-with-inference-as-a-service/",
+        "https://news.fnal.gov/",
+        "https://artificialintelligence.fnal.gov/collaborative-project-opportunities-genesis-mission/"
+      ],
+      "editorial_note": "The measured result is a specific workflow, not a universal performance claim or a new funding award.",
+      "deduplication_note": "Distinct from archived Argonne inference-service expansion and FemtoMind work; absent from archive and review queue.",
+      "official_source": "https://news.fnal.gov/2026/12/si-powered-platform-turbocharges-physics-data-processing-with-inference-as-a-service/"
+    },
+    {
+      "date": "2026-12-13",
+      "gih_added_date": "2026-12-13",
+      "gih_added_at": "2026-12-13T10:58:29.033Z",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve source publication date separately.",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-13T10:58:29.033Z",
+      "project_ids": [
+        "genesis-9c96a1f12535ab1e2626",
+        "genesis-b34eea9c90c5a88482fe"
+      ],
+      "id": "odu-moat-core-injector-digital-twin-2026-12-10",
+      "title": "Old Dominion details its Genesis accelerator digital-twin work and MOAT-Core role",
+      "source": "Old Dominion University",
+      "author": "Monika Yadav",
+      "group": "Partners",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "Infrastructure",
+        "National challenges"
+      ],
+      "url": "https://www.odu.edu/article/odu-joins-national-research-effort-to-advance-ai-driven-particle-accelerators",
+      "source_published_at": "2026-12-10",
+      "project": "AI-Enabled Digital Twin for Scalable Injector Optimization and Control; Multi-Office Accelerator Team Core (MOAT-Core)",
+      "participants": [
+        "Old Dominion University",
+        "Lawrence Berkeley National Laboratory",
+        "Jefferson Lab",
+        "Pacific Northwest National Laboratory"
+      ],
+      "summary": "ODU reports that its Phase I team developed a data-driven accelerator-injector digital twin. Within Berkeley Lab-led MOAT-Core, the university plans to improve simulation fidelity, incorporate diagnostic measurements and test AI-assisted operating recommendations across a 16-institution collaboration.",
+      "what_changed": "New institution-specific reporting on the Phase I result and planned Phase II research responsibilities.",
+      "significance": "Clarifies how accelerator digital twins may move toward deployment at additional scientific facilities.",
+      "affiliation_evidence": "ODU directly names both Genesis phases and the MOAT-Core project. Berkeley Lab independently identifies Genesis Phase II MOAT funding; both project titles appear in the Genesis Intel project registry.",
+      "evidence_urls": [
+        "https://www.odu.edu/article/odu-joins-national-research-effort-to-advance-ai-driven-particle-accelerators",
+        "https://www.lbl.gov/genesis-mission/"
+      ],
+      "editorial_note": "Phase II work is planned; no new DOE funding round or measured operational improvement is claimed.",
+      "deduplication_note": "New ODU-specific detail not present in archive or review queue; distinct from existing Stony Brook accelerator coverage.",
+      "official_source": "https://www.odu.edu/article/odu-joins-national-research-effort-to-advance-ai-driven-particle-accelerators"
+    },
+    {
+      "date": "2026-12-13",
+      "gih_added_date": "2026-12-13",
+      "gih_added_at": "2026-12-13T10:58:29.033Z",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve source publication date separately.",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-13T10:58:29.033Z",
+      "project_ids": [],
+      "id": "pnnl-genesis-secretary-honor-awards-2026-12-10",
+      "title": "PNNL details Genesis platform and partnership contributions recognized by DOE",
+      "source": "Pacific Northwest National Laboratory",
+      "author": "Mike Wasem",
+      "group": "Labs",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "Partnerships",
+        "AI models"
+      ],
+      "url": "https://www.pnnl.gov/news-media/pnnl-teams-receive-doe-secretarys-honor-awards",
+      "source_published_at": "2026-12-10",
+      "project": "Genesis Mission team / American Science Cloud / Transformational AI and Model Consortium",
+      "participants": [
+        "Pacific Northwest National Laboratory",
+        "DOE",
+        "National Nuclear Security Administration"
+      ],
+      "summary": "PNNL reports that a DOE Secretary's Honor Award recognized eight principal Genesis contributors for platform leadership, external partnerships, safety and security, and coordinating early multi-lab prototypes. The same announcement separately describes high-purity isotope production aligned with Genesis objectives, without establishing a separate Genesis project award for that work.",
+      "what_changed": "December reporting documents specific institutional contributions and recognition from an earlier fall ceremony.",
+      "significance": "Identifies PNNL's cross-cutting role in Genesis infrastructure and implementation.",
+      "affiliation_evidence": "PNNL explicitly names its recognized Genesis Mission team and its platform responsibilities. The separate isotope team's activity is described as aligned with Genesis, not as a verified Genesis-funded project.",
+      "evidence_urls": [
+        "https://www.pnnl.gov/news-media/pnnl-teams-receive-doe-secretarys-honor-awards"
+      ],
+      "editorial_note": "Recognition is not a new research funding award. The confirmed classification applies to the Genesis team, not every team in the article.",
+      "deduplication_note": "Distinct from PNNL's earlier Genesis Agent Skills release and project award reporting; absent from current archive and review queue.",
+      "official_source": "https://www.pnnl.gov/news-media/pnnl-teams-receive-doe-secretarys-honor-awards"
+    },
     {
       "gih_added_at": "2026-12-12T12:01:13Z",
       "gih_added_date": "2026-12-12",
