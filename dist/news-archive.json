@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:12:00Z",
+  "updated_at": "2026-12-13T22:03:55.389352+00:00",
   "count": 96,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -208,36 +208,35 @@
       "feed_published": true,
       "feed_published_at": "2026-12-13T10:58:29.033Z",
       "project_ids": [],
-      "id": "fnal-amsc-iaas-physics-2026-12-09",
-      "title": "Fermilab and Berkeley Lab halve a DUNE data-analysis workflow using American Science Cloud",
-      "source": "Fermi National Accelerator Laboratory",
+      "id": "pnnl-genesis-secretary-honor-awards-2026-12-10",
+      "title": "PNNL details Genesis platform and partnership contributions recognized by DOE",
+      "source": "Pacific Northwest National Laboratory",
+      "author": "Mike Wasem",
       "group": "Labs",
       "category": "Infrastructure",
       "categories": [
         "Infrastructure",
-        "Data",
+        "Partnerships",
         "AI models"
       ],
-      "url": "https://news.fnal.gov/2026/12/si-powered-platform-turbocharges-physics-data-processing-with-inference-as-a-service/",
-      "source_published_at": "2026-12-09",
-      "project": "American Science Cloud Scientific User Facilities / shared inference as a service",
+      "url": "https://www.pnnl.gov/news-media/pnnl-teams-receive-doe-secretarys-honor-awards",
+      "source_published_at": "2026-12-10",
+      "project": "Genesis Mission team / American Science Cloud / Transformational AI and Model Consortium",
       "participants": [
-        "Fermilab",
-        "Lawrence Berkeley National Laboratory / NERSC",
-        "American Science Cloud"
+        "Pacific Northwest National Laboratory",
+        "DOE",
+        "National Nuclear Security Administration"
       ],
-      "summary": "An initial multi-experiment demonstration routed inference requests from the Fermi Data Platform to Berkeley Lab's Perlmutter system. Fermilab reports that one DUNE simulation-data analysis workflow fell from approximately five hours to two and a half hours, with tests on other laboratory supercomputers underway.",
-      "what_changed": "A measured end-to-end cross-facility workflow result, beyond prior general model-serving announcements.",
-      "significance": "Demonstrates a concrete use of shared computing infrastructure to reduce scientific data-analysis time.",
-      "affiliation_evidence": "Fermilab explicitly identifies the demonstration as using the American Science Cloud within Genesis; its collaborative-project listing identifies the Scientific User Facilities infrastructure partnership.",
+      "summary": "PNNL reports that a DOE Secretary's Honor Award recognized eight principal Genesis contributors for platform leadership, external partnerships, safety and security, and coordinating early multi-lab prototypes. The same announcement separately describes high-purity isotope production aligned with Genesis objectives, without establishing a separate Genesis project award for that work.",
+      "what_changed": "December reporting documents specific institutional contributions and recognition from an earlier fall ceremony.",
+      "significance": "Identifies PNNL's cross-cutting role in Genesis infrastructure and implementation.",
+      "affiliation_evidence": "PNNL explicitly names its recognized Genesis Mission team and its platform responsibilities. The separate isotope team's activity is described as aligned with Genesis, not as a verified Genesis-funded project.",
       "evidence_urls": [
-        "https://news.fnal.gov/2026/12/si-powered-platform-turbocharges-physics-data-processing-with-inference-as-a-service/",
-        "https://news.fnal.gov/",
-        "https://artificialintelligence.fnal.gov/collaborative-project-opportunities-genesis-mission/"
+        "https://www.pnnl.gov/news-media/pnnl-teams-receive-doe-secretarys-honor-awards"
       ],
-      "editorial_note": "The measured result is a specific workflow, not a universal performance claim or a new funding award.",
-      "deduplication_note": "Distinct from archived Argonne inference-service expansion and FemtoMind work; absent from archive and review queue.",
-      "official_source": "https://news.fnal.gov/2026/12/si-powered-platform-turbocharges-physics-data-processing-with-inference-as-a-service/"
+      "editorial_note": "Recognition is not a new research funding award. The confirmed classification applies to the Genesis team, not every team in the article.",
+      "deduplication_note": "Distinct from PNNL's earlier Genesis Agent Skills release and project award reporting; absent from current archive and review queue.",
+      "official_source": "https://www.pnnl.gov/news-media/pnnl-teams-receive-doe-secretarys-honor-awards"
     },
     {
       "date": "2026-12-13",
@@ -304,35 +303,36 @@
       "feed_published": true,
       "feed_published_at": "2026-12-13T10:58:29.033Z",
       "project_ids": [],
-      "id": "pnnl-genesis-secretary-honor-awards-2026-12-10",
-      "title": "PNNL details Genesis platform and partnership contributions recognized by DOE",
-      "source": "Pacific Northwest National Laboratory",
-      "author": "Mike Wasem",
+      "id": "fnal-amsc-iaas-physics-2026-12-09",
+      "title": "Fermilab and Berkeley Lab halve a DUNE data-analysis workflow using American Science Cloud",
+      "source": "Fermi National Accelerator Laboratory",
       "group": "Labs",
       "category": "Infrastructure",
       "categories": [
         "Infrastructure",
-        "Partnerships",
+        "Data",
         "AI models"
       ],
-      "url": "https://www.pnnl.gov/news-media/pnnl-teams-receive-doe-secretarys-honor-awards",
-      "source_published_at": "2026-12-10",
-      "project": "Genesis Mission team / American Science Cloud / Transformational AI and Model Consortium",
+      "url": "https://news.fnal.gov/2026/12/si-powered-platform-turbocharges-physics-data-processing-with-inference-as-a-service/",
+      "source_published_at": "2026-12-09",
+      "project": "American Science Cloud Scientific User Facilities / shared inference as a service",
       "participants": [
-        "Pacific Northwest National Laboratory",
-        "DOE",
-        "National Nuclear Security Administration"
+        "Fermilab",
+        "Lawrence Berkeley National Laboratory / NERSC",
+        "American Science Cloud"
       ],
-      "summary": "PNNL reports that a DOE Secretary's Honor Award recognized eight principal Genesis contributors for platform leadership, external partnerships, safety and security, and coordinating early multi-lab prototypes. The same announcement separately describes high-purity isotope production aligned with Genesis objectives, without establishing a separate Genesis project award for that work.",
-      "what_changed": "December reporting documents specific institutional contributions and recognition from an earlier fall ceremony.",
-      "significance": "Identifies PNNL's cross-cutting role in Genesis infrastructure and implementation.",
-      "affiliation_evidence": "PNNL explicitly names its recognized Genesis Mission team and its platform responsibilities. The separate isotope team's activity is described as aligned with Genesis, not as a verified Genesis-funded project.",
+      "summary": "An initial multi-experiment demonstration routed inference requests from the Fermi Data Platform to Berkeley Lab's Perlmutter system. Fermilab reports that one DUNE simulation-data analysis workflow fell from approximately five hours to two and a half hours, with tests on other laboratory supercomputers underway.",
+      "what_changed": "A measured end-to-end cross-facility workflow result, beyond prior general model-serving announcements.",
+      "significance": "Demonstrates a concrete use of shared computing infrastructure to reduce scientific data-analysis time.",
+      "affiliation_evidence": "Fermilab explicitly identifies the demonstration as using the American Science Cloud within Genesis; its collaborative-project listing identifies the Scientific User Facilities infrastructure partnership.",
       "evidence_urls": [
-        "https://www.pnnl.gov/news-media/pnnl-teams-receive-doe-secretarys-honor-awards"
+        "https://news.fnal.gov/2026/12/si-powered-platform-turbocharges-physics-data-processing-with-inference-as-a-service/",
+        "https://news.fnal.gov/",
+        "https://artificialintelligence.fnal.gov/collaborative-project-opportunities-genesis-mission/"
       ],
-      "editorial_note": "Recognition is not a new research funding award. The confirmed classification applies to the Genesis team, not every team in the article.",
-      "deduplication_note": "Distinct from PNNL's earlier Genesis Agent Skills release and project award reporting; absent from current archive and review queue.",
-      "official_source": "https://www.pnnl.gov/news-media/pnnl-teams-receive-doe-secretarys-honor-awards"
+      "editorial_note": "The measured result is a specific workflow, not a universal performance claim or a new funding award.",
+      "deduplication_note": "Distinct from archived Argonne inference-service expansion and FemtoMind work; absent from archive and review queue.",
+      "official_source": "https://news.fnal.gov/2026/12/si-powered-platform-turbocharges-physics-data-processing-with-inference-as-a-service/"
     },
     {
       "gih_added_at": "2026-12-12T12:01:13Z",
