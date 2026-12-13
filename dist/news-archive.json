@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T10:58:29.033Z",
-  "count": 95,
+  "updated_at": "2026-12-13T15:12:00Z",
+  "count": 96,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,29 @@
     }
   ],
   "items": [
+    {
+      "id": "weekly-genesis-intelligence-issue-006-2026-12-13",
+      "title": "Weekly Genesis Intelligence Briefing — Issue 006 (December 6–12, 2026)",
+      "summary": "NETL’s UltraLab, GlobalFoundries manufacturing support, Los Alamos collaborations, researcher feedback and reusable scientific workflows.",
+      "source": "Genesis Intel",
+      "url": "https://genesisintelhub.com/briefings/2026-12-13.html",
+      "source_published_at": "2026-12-13",
+      "gih_added_at": "2026-12-13T15:12:00Z",
+      "gih_added_date": "2026-12-13",
+      "date": "2026-12-13",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "kind": "weekly-briefing",
+      "source_method": "editorial-synthesis-of-linked-original-sources",
+      "classification": "Independent editorial briefing",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "briefing_issue": "006",
+      "briefing_period": "December 6–12, 2026",
+      "briefing_teaser": "NETL’s UltraLab, GlobalFoundries manufacturing support, Los Alamos collaborations, researcher feedback and reusable scientific workflows.",
+      "briefing_path": "/briefings/2026-12-13"
+    },
     {
       "gih_added_at": "2026-12-13T12:03:23Z",
       "gih_added_date": "2026-12-13",
