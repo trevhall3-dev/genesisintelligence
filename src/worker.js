@@ -1,3 +1,4 @@
+import {protect,expireAccess} from "./private-access.js";
 import {visitorEvent,visitorAdmin,visitorCleanup} from "./visitor-intelligence.js";
 // Genesis Intelligence Hub Build 2.1 — public-source data, private intelligence.
 // All public APIs return only projects, news and non-sensitive health metadata.
@@ -63,7 +64,10 @@ function publisherGroup(item){
 }
 async function archivedDocument(env){
  const doc=await asset(env,"news-archive.json");
- return {items:Array.isArray(doc.items)?doc.items.filter(d=>d.title&&/^https:\/\//.test(d.url||"")).map(d=>({...d,group:publisherGroup(d)})):[],
+ return {items:Array.isArray(doc.items)?doc.items.filter(d=>d.title&&/^https:\/\//.test(d.url||"")).map(d=>{
+   const related=[d.classification,d.suggested_visible_label].some(v=>/^(genesis link not confirmed|not genesis|no genesis link|related science & si)$/i.test(String(v||"").trim()));
+   return {...d,group:publisherGroup(d),...(related?{suggested_visible_label:"RELATED SCIENCE & SI"}:{})};
+  }):[],
          sources:Array.isArray(doc.sources)?doc.sources:[],checkedAt:doc.updated_at||null,method:doc.method||"First-party public-source discovery"};
 }
 async function syncNews(env){
@@ -234,10 +238,12 @@ export default{
  async scheduled(controller,env,ctx){
   console.log("GIH hourly scheduled sync",controller.cron);
   if(!env.DB){console.error("DB binding missing");return}
+  try{await expireAccess(env.DB)}catch{console.error("Access retention failed")}
   try{await visitorCleanup(env)}catch(e){console.error("Visitor retention failed",e)}
   try{await synchronize(env)}catch(e){console.error("GIH scheduled sync failed",e);try{await recordEvent(env.DB,"hourly-sync","error",0,0,String(e))}catch{}}
  },
  async fetch(request,env,ctx){
+  return protect(request,env,ctx,async()=>{
   const path=new URL(request.url).pathname;
   if(path==="/api/visitor-event")return visitorEvent(request,env);
   if(path==="/api/admin/visitor-intelligence")return visitorAdmin(request,env);
@@ -247,5 +253,6 @@ export default{
   // No private partnership API. Review only using authenticated Cloudflare D1 Console.
   if(path.startsWith("/api/"))return respond({error:"Unknown endpoint"},404);
   return env.ASSETS.fetch(request);
+  });
  }
 };

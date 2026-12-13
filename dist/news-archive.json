@@ -394,7 +394,7 @@
       "date_basis": "First repository addition to editorial queue; America/New_York. Preserved on feed promotion.",
       "classification": "Genesis link not confirmed",
       "verified_genesis_affiliation": false,
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "RELATED SCIENCE & SI",
       "editorial_status": "published",
       "publication_approved": true,
       "feed_published": true,
@@ -697,7 +697,7 @@
       "source_published_at": "2026-11-24",
       "classification": "Genesis link not confirmed",
       "verified_genesis_affiliation": false,
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "RELATED SCIENCE & SI",
       "summary": "The companies report testing a quantum computational fluid dynamics workflow using PennyLane and AMD hardware on ORNL’s Lux supercomputer. The demonstration uses Genesis infrastructure, but a separate Genesis project award or formal project affiliation has not been established.",
       "affiliation_evidence": "Execution on Lux and AMD's comparison with Quantum Genesis priorities are documented. ORNL separately allocates roughly half of Lux's capacity to Genesis and half to AMD. Neither the reviewed official mission records nor the 297-project registry identifies this experiment's Genesis assignment or allocation; shared infrastructure and priority alignment do not by themselves confirm affiliation.",
       "evidence_urls": [
@@ -1384,7 +1384,7 @@
         "https://www.pnnl.gov/news-media/autonomy-accelerates-science-national-scale",
         "https://www.pnnl.gov/people/sergei-kalinin"
       ],
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "RELATED SCIENCE & SI",
       "review_status": "approved",
       "editorial_status": "published",
       "publication_approved": true,
@@ -1606,7 +1606,7 @@
         "https://www.energy.gov/ceser/artificial-intelligence-operationally-resilient-technologies-and-systems",
         "https://energy.sandia.gov/news/multiple-teams-receive-funding-to-protect-energy-infrastructure-against-ai-enabled-threats/"
       ],
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "RELATED SCIENCE & SI",
       "review_status": "approved",
       "editorial_status": "approved",
       "publication_approved": true,
@@ -2016,7 +2016,7 @@
       "date": "2026-11-23",
       "date_basis": "First repository review-queue addition; America/New_York. Preserve if later published.",
       "classification": "Genesis link not confirmed",
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "RELATED SCIENCE & SI",
       "editorial_status": "approved",
       "publication_approved": true,
       "feed_published": true,
@@ -2224,7 +2224,7 @@
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
       "classification": "Genesis link not confirmed",
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "RELATED SCIENCE & SI",
       "editorial_status": "approved",
       "publication_approved": true,
       "feed_published": true,
@@ -2254,7 +2254,7 @@
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
       "classification": "Genesis link not confirmed",
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "RELATED SCIENCE & SI",
       "editorial_status": "approved",
       "publication_approved": true,
       "feed_published": true,
@@ -2360,7 +2360,7 @@
         "https://www.energy.gov/documents/genesis-mission-rfa-awards-list",
         "https://www.llnl.gov/article/54711/llnl-selected-lead-10-projects-under-does-genesis-mission"
       ],
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "RELATED SCIENCE & SI",
       "editorial_status": "approved",
       "publication_approved": true,
       "feed_published": true,
@@ -2467,7 +2467,7 @@
       "what_changed": "Newly discovered October report describes tested natural-language microscope control through constrained MCP actions, tomography and ptychography workflows, and links to NERSC and Crucible. It reports processing in seconds instead of hours and documents an initial sample-tilt error requiring human correction.",
       "significance": "Could make sophisticated microscopy workflows more accessible and reduce analysis bottlenecks; this is supervised research capability, not evidence of error-free autonomy.",
       "classification": "Genesis link not confirmed",
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "RELATED SCIENCE & SI",
       "affiliation_evidence": "Official article credits DOE Office of Science support without Genesis attribution. Peter Ercius participates in Ceder's Genesis autonomous-lab team (registry project A-WILD), but shared personnel do not establish that TEM Agent belongs to that award. No project-specific linkage verified.",
       "evidence_urls": [
         "https://newscenter.lbl.gov/2026/10/29/new-virtual-assistant-streamlines-one-of-the-most-advanced-microscopes/",
@@ -2820,7 +2820,7 @@
       ],
       "evidence_note": "Sandia identifies AIGM Lite as an internally funded Laboratory Directed Research and Development project. No official Genesis Mission or verified Genesis-project connection was found.",
       "id": "sandia-aigm-lite-2026-11-05",
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED"
+      "suggested_visible_label": "RELATED SCIENCE & SI"
     },
     {
       "title": "EMSL opens FY 2027 Systems Biology Modeling campaign",
@@ -2840,7 +2840,7 @@
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
       "id": "a1c89f3385110400f467",
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "RELATED SCIENCE & SI",
       "verified_genesis_affiliation": false,
       "editorial_metadata_note": "Legacy related-research classification normalized to the required display label. Existing summary already records the absence of documented Genesis affiliation; publication approval and date fields are unchanged."
     },
@@ -2861,7 +2861,7 @@
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
       "id": "a4c2d0b9994174084cf7",
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "RELATED SCIENCE & SI",
       "verified_genesis_affiliation": false,
       "editorial_metadata_note": "Legacy related-research classification normalized to the required display label. Existing summary already records the absence of documented Genesis affiliation; publication approval and date fields are unchanged."
     },
@@ -2883,7 +2883,7 @@
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
       "id": "b701c5994025227540a5",
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "RELATED SCIENCE & SI",
       "verified_genesis_affiliation": false,
       "editorial_metadata_note": "Legacy related-research classification normalized to the required display label. Existing summary already records the absence of documented Genesis affiliation; publication approval and date fields are unchanged."
     },
@@ -2904,7 +2904,7 @@
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
       "id": "94453b9e61550de43188",
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "RELATED SCIENCE & SI",
       "verified_genesis_affiliation": false,
       "editorial_metadata_note": "Legacy related-research classification normalized to the required display label. Existing summary already records the absence of documented Genesis affiliation; publication approval and date fields are unchanged."
     },
@@ -3004,7 +3004,7 @@
       "kind": "discovery",
       "source_method": "editorially-verified-official-source",
       "id": "cb8488f2f24e7f251808",
-      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "suggested_visible_label": "RELATED SCIENCE & SI",
       "verified_genesis_affiliation": false,
       "editorial_metadata_note": "Legacy related-research classification normalized to the required display label. Existing summary already records the absence of documented Genesis affiliation; publication approval and date fields are unchanged."
     },

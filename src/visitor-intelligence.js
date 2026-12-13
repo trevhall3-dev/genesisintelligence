@@ -71,7 +71,7 @@ function accessCookie(req){
  if(!cookie)return "";
  try{return decodeURIComponent(cookie.slice("CF_Authorization=".length))}catch{return ""}
 }
-async function accessAuthorized(req,env){
+export async function accessAuthorized(req,env){
  if(!env.ACCESS_TEAM_DOMAIN||!env.ACCESS_AUD_API)return accessDenial("missing-worker-configuration");
  const token=req.headers.get("cf-access-jwt-assertion")||accessCookie(req);
  if(!token)return accessDenial("missing-access-assertion-and-cookie");

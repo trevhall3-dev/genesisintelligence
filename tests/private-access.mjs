@@ -1,0 +1,61 @@
+// Run with Node 24. No network or production credentials required.
+import assert from "node:assert/strict";
+import {DatabaseSync} from "node:sqlite";
+import worker from "../src/worker.js";
+import {expireAccess} from "../src/private-access.js";
+const sql=new DatabaseSync(":memory:");
+const DB={prepare(query){
+ const stmt=()=>sql.prepare(query);let args=[];
+ return {bind(...a){args=a;return this},first:()=>stmt().get(...args),run:()=>stmt().run(...args),all:()=>({results:stmt().all(...args)})};
+},batch:stmts=>stmts.map(s=>s.run())};
+const origin="https://genesisintelhub.com",api="/api/admin/visitor-intelligence?access=";
+const env={DB,ASSETS:{fetch:()=>new Response("site")},ACCESS_TEAM_DOMAIN:"test.cloudflareaccess.com",ACCESS_AUD_API:"test"};
+const call=(path,init={},host=origin)=>worker.fetch(new Request(host+path,init),env,{waitUntil(){}});
+const alg={name:"RSASSA-PKCS1-v1_5",hash:"SHA-256",modulusLength:2048,publicExponent:new Uint8Array([1,0,1])};
+const key=await crypto.subtle.generateKey(alg,true,["sign","verify"]);
+const jwk=await crypto.subtle.exportKey("jwk",key.publicKey);
+globalThis.fetch=async()=>Response.json({keys:[{...jwk,kid:"1"}]});
+const enc=x=>Buffer.from(JSON.stringify(x)).toString("base64url");
+const msg=enc({alg:"RS256",kid:"1"})+"."+enc({iss:"https://"+env.ACCESS_TEAM_DOMAIN,exp:Date.now()/1000+300,aud:["test"]});
+const jwt=msg+"."+Buffer.from(await crypto.subtle.sign(alg,key.privateKey,Buffer.from(msg))).toString("base64url");
+const headers={"cf-access-jwt-assertion":jwt,Origin:origin,"Content-Type":"application/json"};
+const admin=async body=>(await call(api+"data",{headers,method:body?"POST":"GET",body:JSON.stringify(body)})).json();
+assert.equal(await (await call("/")).text(),"site");
+assert.equal((await call(api+"manage")).status,403);
+assert.equal((await admin()).enabled,0);
+const {phrase,invitations:[{id}]}=await admin({action:"create",label:"test"});
+assert.ok(phrase&&!JSON.stringify(await admin()).includes(phrase));
+assert.equal((await admin({action:"mode",confirm:"RECOVERY AND FEED VERIFIED"})).enabled,1);
+for(const host of [origin,"https://example.workers.dev","https://other.example"])
+ for(const p of ["/","/app.js","/api/news","/briefings/example","/news-archive.json","/media/other.mp4","/api/visitor-event"])
+ assert.equal((await call(p,{},host)).status,401);
+assert.equal((await call("/media/genesis-intel.mp4")).status,200);
+assert.equal((await call(api+"manage",{headers})).status,200);
+const login=value=>call("/access/login",{method:"POST",headers:{Origin:origin},body:new URLSearchParams({phrase:value})});
+const visit=Cookie=>call("/",{headers:{Cookie}});
+const signIn=async()=>{
+ const r=await login(phrase);assert.equal(r.status,303);
+ const cookie=r.headers.get("set-cookie");assert.match(cookie,/Secure; HttpOnly; SameSite=Lax/);return cookie.split(";")[0];
+};
+let cookie=await signIn();
+assert.equal((await visit(cookie)).status,200);
+assert.equal((await admin()).invitations[0].visits,1);
+sql.exec("UPDATE gi_sessions SET expires=0");
+assert.equal((await visit(cookie)).status,401);
+cookie=await signIn();
+await admin({action:"disable",id});
+assert.equal((await visit(cookie)).status,401);
+await admin({action:"activate",id});
+assert.equal((await visit(cookie)).status,401);
+cookie=await signIn();
+await admin({action:"revoke",id});
+assert.equal((await visit(cookie)).status,401);
+assert.equal((await login(phrase)).status,401);
+for(let i=0;i<7;i++)await login("bad");
+assert.equal((await login("bad")).status,429);
+await admin({action:"mode",confirm:"no"});
+assert.equal((await admin()).enabled,1);
+assert.equal((await admin({action:"mode",confirm:"MAKE PUBLIC"})).enabled,0);
+await expireAccess(DB);
+assert.equal((await call("/")).status,200);
+console.log("Private access checks passed");
