@@ -1,0 +1,48 @@
+{
+  "run_date": "2026-12-14",
+  "qualifying_findings": [],
+  "feed_additions": 0,
+  "review_additions": 0,
+  "comparison_counts": {
+    "archive": 96,
+    "review": 109
+  },
+  "reviewed": [
+    {
+      "url": "https://news.fnal.gov/2026/12/fermilabs-2026-building-toward-big-discoveries-and-leading-innovation/",
+      "classification": "confirmed Genesis",
+      "decision": "Not selected: broad year-end retrospective; Genesis section recaps existing projects and inference-service work without a material new result. Not classified as an identical-content duplicate.",
+      "publication_date": "Not explicitly displayed in retrieved body; search indexed it as current."
+    },
+    {
+      "url": "https://science.osti.gov/grants/FOAs/FOAs/2026/DE-FOA-0003612",
+      "classification": "confirmed Genesis",
+      "decision": "Existing funding notice last updated April 20; December 17 Phase II deadline is not a newly announced change."
+    }
+  ],
+  "official_indexes_checked": [
+    "https://www.energy.gov/undersecretaryforscience/genesis-mission/listings/genesis-mission-news",
+    "https://www.ornl.gov/news/",
+    "https://www.pppl.gov/news"
+  ],
+  "dating_verification": {
+    "code": "News sorting prefers gih_added_at; calendar display uses America/New_York with separately labeled source date.",
+    "stitch_maggie": {
+      "added": "2026-11-10",
+      "source": "2026-11-04"
+    },
+    "legacy_missing_added_at": 33,
+    "live_dashboard": "Unverified: live /api/news retrieval failed.",
+    "existing_records_unchanged": true
+  },
+  "label_observation": {
+    "repository_renderer": "RELATED SCIENCE & SI for related records and GENESIS for confirmed records.",
+    "monitor_specification": "GENESIS LINK NOT CONFIRMED for unconfirmed records; no visible label for confirmed records.",
+    "context": "Recent user conversation approved a related-SI label redesign. No UI mutation made by this news scan; divergence from this monitor prompt recorded."
+  },
+  "limitations": [
+    "Search coverage is not exhaustive.",
+    "Collector records report access failures for several laboratories; web search supplemented them.",
+    "No feed, website or database update claimed."
+  ]
+}
