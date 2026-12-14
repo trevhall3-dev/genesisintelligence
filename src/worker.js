@@ -243,6 +243,15 @@ export default{
   try{await synchronize(env)}catch(e){console.error("GIH scheduled sync failed",e);try{await recordEvent(env.DB,"hourly-sync","error",0,0,String(e))}catch{}}
  },
  async fetch(request,env,ctx){
+  // Only the five public publisher links used by TrevHall Signals survive the gate.
+  if(request.method==="GET"&&new URL(request.url).pathname==="/api/signals"){
+   try{
+    const {items}=await archivedDocument(env);
+    const stamp=i=>String(i.gih_added_at||i.gih_added_date||i.date||"");
+    return respond({items:items.sort((a,b)=>stamp(b).localeCompare(stamp(a))).slice(0,5)
+     .map(({title,url,source,date,gih_added_at,gih_added_date})=>({title,url,source,date,gih_added_at,gih_added_date}))});
+   }catch{return respond({error:"Headlines unavailable"},503)}
+  }
   return protect(request,env,ctx,async()=>{
   const path=new URL(request.url).pathname;
   if(path==="/api/visitor-event")return visitorEvent(request,env);

@@ -59,3 +59,50 @@ assert.equal((await admin({action:"mode",confirm:"MAKE PUBLIC"})).enabled,0);
 await expireAccess(DB);
 assert.equal((await call("/")).status,200);
 console.log("Private access checks passed");
+
+// Test with a disposable keyword, never the production credential.
+sql.exec("DELETE FROM gi_attempts");
+const create=(kind,value)=>admin({action:"create",label:kind,kind,value});
+const shared=await create("shared","Orchid");
+assert.equal(shared.enabled,0);
+const sharedId=shared.invitations[0].id;
+assert.ok((await create("shared","Another")).error);
+assert.ok((await create("custom","blueorchid")).error);
+const custom=await create("custom","Blue sky #7");
+const customId=custom.invitations[0].id;
+assert.ok(!JSON.stringify(custom).includes("Blue sky"));
+assert.ok((await create("custom","Blue sky #7")).error);
+await admin({action:"mode",confirm:"RECOVERY AND FEED VERIFIED"});
+const enter=async value=>{
+ const res=await login(value);
+ assert.equal(res.status,303);
+ assert.match(res.headers.get("set-cookie"),/Max-Age=2592000/);
+ return res.headers.get("set-cookie").split(";")[0];
+};
+const a=await enter("myORcHid123"), b=await enter("Blue sky #7");
+await enter("orchid");
+assert.equal((await login("blue sky #7")).status,401);
+assert.equal((await login("Orchi")).status,401);
+for(const c of [a,b,b])assert.equal((await visit(c)).status,200);
+const stats=(await admin()).invitations;
+assert.equal(stats.find(i=>i.id===sharedId).visits,1);
+assert.equal(stats.find(i=>i.id===customId).visits,2);
+await admin({action:"disable",id:sharedId});
+assert.equal((await visit(a)).status,401);
+assert.equal((await login("myorchid")).status,401);
+assert.equal((await visit(b)).status,200);
+await admin({action:"revoke",id:customId});
+assert.equal((await visit(b)).status,401);
+assert.equal((await login("Blue sky #7")).status,401);
+const {readFileSync}=await import("node:fs");
+const archive=readFileSync(new URL("../dist/news-archive.json",import.meta.url),"utf8");
+env.ASSETS.fetch=req=>{assert.equal(new URL(req.url).pathname,"/news-archive.json");return new Response(archive)};
+const feed=await (await call("/api/signals")).json();
+assert.equal(feed.items.length,5);
+for(const item of feed.items){
+ assert.ok(item.title&&item.url.startsWith("https://"));
+ assert.ok(Object.keys(item).every(k=>["title","url","source","date","gih_added_at","gih_added_date"].includes(k)));
+}
+assert.equal((await call("/api/news")).status,401);
+assert.equal((await admin({action:"mode",confirm:"MAKE PUBLIC"})).enabled,0);
+console.log("Keyword, custom phrase, isolated tracking and public headlines passed");
