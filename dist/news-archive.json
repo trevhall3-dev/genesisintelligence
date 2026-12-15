@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T21:09:19.607075+00:00",
-  "count": 96,
+  "updated_at": "2026-12-15T10:55:36Z",
+  "count": 97,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,47 @@
     }
   ],
   "items": [
+    {
+      "id": "lbl-genesis-first-year-results-2026-12-14",
+      "title": "Berkeley Lab Delivers Genesis Mission Results in Its First Year",
+      "source": "Lawrence Berkeley National Laboratory",
+      "group": "Labs",
+      "category": "National challenges",
+      "categories": [
+        "National challenges",
+        "Infrastructure",
+        "AI models",
+        "Data",
+        "Partnerships"
+      ],
+      "url": "https://newscenter.lbl.gov/2026/12/14/berkeley-lab-delivers-genesis-mission-results-in-its-first-year/",
+      "official_source": "https://newscenter.lbl.gov/2026/12/14/berkeley-lab-delivers-genesis-mission-results-in-its-first-year/",
+      "source_published_at": "2026-12-14",
+      "date": "2026-12-15",
+      "gih_added_date": "2026-12-15",
+      "gih_added_at": "2026-12-15T10:55:36Z",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve original source date separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-15T10:55:36Z",
+      "source_method": "editorially-verified-primary-source",
+      "kind": "discovery",
+      "project_ids": [],
+      "summary": "Berkeley Lab reports leadership of 14 Genesis projects and participation in 39 others, with results in accelerator operations, autonomous experimentation, biological production and computing infrastructure. Its first Genesis A-Lab campaign tested more than 1,000 samples and improved model accuracy tenfold, while Berkeley Lab and PNNL more than doubled microbial isoprenol production. The laboratory also reports a demonstration of 50,000 concurrent SI agents across Frontier and Perlmutter.",
+      "what_changed": "December 14 institutional report consolidates specific experimental and computing results not previously reported in this combination in the archive.",
+      "significance": "Provides measurable evidence of research outputs and infrastructure scale across multiple Genesis workstreams.",
+      "affiliation_evidence": "Berkeley Lab explicitly identifies its Genesis project portfolio, initial Genesis A-Lab campaign, OPAL collaboration, and American Science Cloud work.",
+      "evidence_urls": [
+        "https://newscenter.lbl.gov/2026/12/14/berkeley-lab-delivers-genesis-mission-results-in-its-first-year/",
+        "https://www.lbl.gov/genesis-mission/"
+      ],
+      "editorial_note": "These are laboratory-reported results from particular workflows, not universal speedup claims, independently reproduced benchmarks, or newly announced awards. Some first-year milestones recap previously reported work.",
+      "deduplication_note": "Original publisher article absent from archive and recent review reports; HPCwire December 14 reproduction suppressed. Other previously covered Berkeley Lab project articles retained."
+    },
     {
       "id": "weekly-genesis-intelligence-issue-006-2026-12-13",
       "title": "Weekly Genesis Intelligence Briefing — Issue 006 (December 6–12, 2026)",
