@@ -1,0 +1,57 @@
+{
+  "run_date": "2026-12-15",
+  "feed_additions": 1,
+  "review_additions": 1,
+  "archive_count": 97,
+  "archive_commit": "555bbe235ed031707281cc7180527f87a7d1f95b",
+  "findings": [
+    {
+      "id": "pnnl-five-labs-one-vision-2026-12-11",
+      "title": "Five Labs, One Vision",
+      "source": "Pacific Northwest National Laboratory",
+      "author": "Bethany Lee",
+      "source_published_at": "2026-12-11",
+      "gih_added_at": "2026-12-15T10:55:36Z",
+      "gih_added_date": "2026-12-15",
+      "date": "2026-12-15",
+      "date_basis": "First addition to editorial review; source publication date retained separately.",
+      "url": "https://www.pnnl.gov/publications/five-labs-one-vision",
+      "official_source": "https://www.pnnl.gov/publications/five-labs-one-vision",
+      "group": "Labs",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "category": "Partnerships",
+      "categories": [
+        "Partnerships",
+        "Infrastructure",
+        "AI models"
+      ],
+      "participants": [
+        "PNNL",
+        "Argonne",
+        "Berkeley Lab",
+        "Brookhaven",
+        "Oak Ridge"
+      ],
+      "summary": "PNNL describes a November 19 planning meeting of five DOE laboratories to connect autonomous research capabilities in chemistry and materials science. Participants demonstrated an emerging ORNL–PNNL workflow and discussed cross-institutional data integration, experimental coordination and reliable machine-assisted hypothesis development. The collaboration is still forming and the announcement does not identify it as a formal Genesis project.",
+      "classification": "Genesis-related",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "RELATED SCIENCE & SI",
+      "editorial_status": "pending approval",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "affiliation_evidence": "PNNL describes a grassroots Office of Science collaboration and does not identify Genesis funding or a formal Genesis partnership for this effort. Thematic alignment with autonomous science is not project affiliation.",
+      "evidence_urls": [
+        "https://www.pnnl.gov/publications/five-labs-one-vision"
+      ],
+      "editorial_note": "Not the previously approved November 20 Nature Machine Intelligence autonomous-laboratory perspective; distinct event and source.",
+      "deduplication_note": "Absent from the 96-record archive and December 1–14 review reports checked."
+    }
+  ],
+  "limitations": [
+    "Live site and D1 sync not verified; both live API retrievals unsuccessful.",
+    "Private D1 queue not accessible; recent repository review reports screened."
+  ]
+}
