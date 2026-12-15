@@ -112,10 +112,8 @@ function render(){
   const tags=project?'<span class="record-tag">'+safe((item.categories||[item.category]).filter(t=>areas.includes(t)).slice(0,2).map(t=>areaLabels[t]).join(" · "))+'</span>':"";
   const labels=[item.classification,item.suggested_visible_label].map(v=>String(v||"").trim().toUpperCase());
   const related=labels.some(v=>["GENESIS LINK NOT CONFIRMED","NOT GENESIS","NO GENESIS LINK","RELATED SCIENCE & SI"].includes(v));
-  const official=labels.some(v=>["CONFIRMED GENESIS","GENESIS"].includes(v));
-  const editorialLabel=project||challenge||source?"":related?
-   '<span class="news-affiliation-label" title="Related research or technology; official Genesis Mission affiliation is not established.">RELATED SCIENCE &amp; SI</span>':
-   official?'<span class="news-affiliation-label">GENESIS</span>':"";
+  const editorialLabel=!project&&!challenge&&!source&&related?
+   '<span class="news-affiliation-label" title="Related research or technology; official Genesis Mission affiliation is not established.">RELATED SCIENCE &amp; SI</span>':"";
   const newBadge=(!project&&!challenge&&!source&&isNewNewsItem(item))?'<span class="news-new-label" title="Added to Genesis Intel within the past 48 hours">NEW</span>':"";
   return '<article class="compact-item">'+head+'<div class="compact-meta"><span class="article-source">'+safe(sourceName)+'</span><span class="article-date">'+safe(detail)+'</span>'+tags+editorialLabel+newBadge+'</div>'+(challenge&&item.description?'<p class="challenge-description">'+safe(item.description)+'</p>':'')+'</article>';
  }).join("")||'<p class="empty">No records match this view. Try All, clear search, or choose another category.</p>';

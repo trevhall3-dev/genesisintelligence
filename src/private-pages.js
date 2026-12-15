@@ -2,7 +2,7 @@ const start=`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="vi
 <style>
 *{box-sizing:border-box}body{margin:0;background:#040d12;color:#edf9ff;font:16px/1.5 system-ui}
 main{width:min(94%,920px);margin:4vh auto;position:relative}
-video{position:fixed;width:100%;height:65svh;pointer-events:none;object-fit:contain;inset:0;opacity:.55}
+video{position:fixed;width:100%;height:65svh;pointer-events:none;object-fit:contain;inset:0;opacity:1}
 article,section{padding:clamp(16px,4vw,32px);margin:16px 0;border:1px solid #386372;border-radius:18px;background:#07151def;overflow-wrap:anywhere}
 h1{font-size:clamp(21px,4vw,30px);line-height:1.2;margin:0 0 20px}small,p{color:#bdd2df}a{color:#8deaff}
 input,button,select{border-radius:8px;padding:12px;font:inherit;max-width:100%;margin:6px 6px 6px 0;border:1px solid #56798b}
