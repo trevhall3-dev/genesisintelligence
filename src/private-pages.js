@@ -11,7 +11,7 @@ input,select{background:#03121d;color:white}button{cursor:pointer;background:#8b
 #notice{color:#ffd19a}code{display:block;user-select:all;font-size:17px}
 @media(prefers-reduced-motion:reduce){video{display:none}}
 </style>`;
-export const entrance=message=>start+`<video autoplay muted playsinline loop src="/media/genesis-intel.mp4"></video>
+export const entrance=message=>start+`<meta name="referrer" content="same-origin"><video autoplay muted playsinline loop src="/media/genesis-intel.mp4"></video>
 <main id="gate"><article><h1>Genesis Intel — Private Access</h1>
 <form action="/access/login" method="post"><label>Access Passphrase<input type="password" name="phrase" required maxlength="160" autocomplete="current-password"></label>
 <div role="alert" id="notice">${message}</div><button>Enter Genesis Intel</button></form>

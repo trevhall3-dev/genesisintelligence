@@ -38,6 +38,8 @@ assert.equal(gate.headers.get("Referrer-Policy"),"same-origin");
 for(const badOrigin of ["null","https://other.example"]){
  const rejected=await call("/access/login",{method:"POST",headers:{Origin:badOrigin},body:new URLSearchParams({phrase})});
  assert.equal(rejected.status,403);
+ assert.equal(rejected.headers.get("Set-Cookie"),null);
+ assert.match(await rejected.text(),/<meta name="referrer" content="same-origin">/);
 }
 const visit=Cookie=>call("/",{headers:{Cookie}});
 const signIn=async()=>{

@@ -113,7 +113,8 @@ async function manage(req,env,url){
  return Response.json({enabled:await mode(db),invitations:rows.results,phrase},{headers});
 }
 async function login(req,url,db){
- if(req.method!=="POST"||req.headers.get("Origin")!==url.origin||!req.headers.get("content-type")?.startsWith("application/x-www-form-urlencoded"))return error(403);
+ if(req.method!=="POST"||req.headers.get("Origin")!==url.origin||!req.headers.get("content-type")?.startsWith("application/x-www-form-urlencoded"))
+  return entrancePage("Your browser could not verify the sign-in page. Please try again from this form.",403);
  const stamp=now(), bucket=await hash((req.headers.get("CF-Connecting-IP")||"unknown")+"|"+Math.floor(stamp/900));
  const result=await db.prepare("INSERT INTO gi_attempts VALUES(?,?,1) ON CONFLICT(bucket) DO UPDATE SET hits=hits+1 RETURNING hits").bind(bucket,stamp).first();
  if(result.hits>10)return entrancePage("Too many attempts. Try again in 15 minutes.",429);
