@@ -33,6 +33,12 @@ function hex(bytes){return Array.from(bytes,n=>n.toString(16).padStart(2,"0")).j
 async function hash(input){return hex(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(input))))}
 const random=n=>hex(crypto.getRandomValues(new Uint8Array(n)));
 const headers={"Cache-Control":"private, no-store","Referrer-Policy":"no-referrer","X-Content-Type-Options":"nosniff","X-Frame-Options":"DENY"};
+// Form POSTs need the browser's Origin for the strict same-origin login check.
+function entrancePage(message,status){
+ const response=page(entrance(message),status);
+ response.headers.set("Referrer-Policy","same-origin");
+ return response;
+}
 function page(body,status=200){
  return new Response(body,{status,headers:{...headers,"Content-Type":"text/html; charset=utf-8",
  "Content-Security-Policy":"default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"}})
@@ -110,16 +116,16 @@ async function login(req,url,db){
  if(req.method!=="POST"||req.headers.get("Origin")!==url.origin||!req.headers.get("content-type")?.startsWith("application/x-www-form-urlencoded"))return error(403);
  const stamp=now(), bucket=await hash((req.headers.get("CF-Connecting-IP")||"unknown")+"|"+Math.floor(stamp/900));
  const result=await db.prepare("INSERT INTO gi_attempts VALUES(?,?,1) ON CONFLICT(bucket) DO UPDATE SET hits=hits+1 RETURNING hits").bind(bucket,stamp).first();
- if(result.hits>10)return page(entrance("Too many attempts. Try again in 15 minutes."),429);
+ if(result.hits>10)return entrancePage("Too many attempts. Try again in 15 minutes.",429);
  if(Number(req.headers.get("content-length")||0)>2048)return error(400);
  const phrase=new URLSearchParams(await req.text()).get("phrase")?.trim()||"";
- if(!phrase||phrase.length>160)return page(entrance("Passphrase declined."),401);
+ if(!phrase||phrase.length>160)return entrancePage("Passphrase declined.",401);
  const lookup=key=>db.prepare("SELECT id,active FROM gi_invites WHERE verifier=?").bind(key).first();
  let invite=await lookup(await hash(phrase));
  if(!invite&&await db.prepare("SELECT id FROM gi_invites WHERE verifier LIKE 'exact:%' LIMIT 1").first())
   invite=await lookup(await customKey(db,phrase));
  if(!invite)invite=await sharedMatch(db,phrase);
- if(!invite?.active)return page(entrance("Passphrase declined. Check it and try again."),401);
+ if(!invite?.active)return entrancePage("Passphrase declined. Check it and try again.",401);
  const token=random(32);
  await db.prepare("INSERT INTO gi_sessions SELECT ?,id,unixepoch()+2592000 FROM gi_invites WHERE id=? AND active=1").bind(await hash(token),invite.id).run();
  return new Response(null,{status:303,headers:{...headers,Location:"/","Set-Cookie":cookie+"="+token+"; Secure; HttpOnly; SameSite=Lax; Path=/; Max-Age=2592000"}});
@@ -139,7 +145,7 @@ export async function protect(req,env,ctx,serve){
    const guest=token&&await db.prepare("SELECT i.id FROM gi_sessions s JOIN gi_invites i ON i.id=s.invitation WHERE token=? AND expires>unixepoch() AND active=1").bind(await hash(token)).first();
    if(!guest){
     if(path.startsWith("/api/")||!req.headers.get("Accept")?.includes("text/html"))return error(401);
-    return page(entrance(""),401);
+    return entrancePage("",401);
    }
    let section=path==="/"?"Dashboard":path.startsWith("/briefings/")?"Weekly Briefing":null;
    if(path==="/api/visitor-event"&&req.method==="POST"){

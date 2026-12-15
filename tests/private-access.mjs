@@ -32,6 +32,13 @@ for(const host of [origin,"https://example.workers.dev","https://other.example"]
 assert.equal((await call("/media/genesis-intel.mp4")).status,200);
 assert.equal((await call(api+"manage",{headers})).status,200);
 const login=value=>call("/access/login",{method:"POST",headers:{Origin:origin},body:new URLSearchParams({phrase:value})});
+// Check the HTML form policy as well as the simulated login request.
+const gate=await call("/",{headers:{Accept:"text/html"}});
+assert.equal(gate.headers.get("Referrer-Policy"),"same-origin");
+for(const badOrigin of ["null","https://other.example"]){
+ const rejected=await call("/access/login",{method:"POST",headers:{Origin:badOrigin},body:new URLSearchParams({phrase})});
+ assert.equal(rejected.status,403);
+}
 const visit=Cookie=>call("/",{headers:{Cookie}});
 const signIn=async()=>{
  const r=await login(phrase);assert.equal(r.status,303);
@@ -50,7 +57,9 @@ assert.equal((await visit(cookie)).status,401);
 cookie=await signIn();
 await admin({action:"revoke",id});
 assert.equal((await visit(cookie)).status,401);
-assert.equal((await login(phrase)).status,401);
+const declined=await login(phrase);
+assert.equal(declined.status,401);
+assert.equal(declined.headers.get("Referrer-Policy"),"same-origin");
 for(let i=0;i<7;i++)await login("bad");
 assert.equal((await login("bad")).status,429);
 await admin({action:"mode",confirm:"no"});
