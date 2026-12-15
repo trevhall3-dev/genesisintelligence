@@ -1,0 +1,125 @@
+{
+  "run_date": "2026-12-15",
+  "timezone": "America/New_York",
+  "qualifying_findings": [
+    {
+      "id": "anl-hpdc-ai-computing-research-2026-12-14",
+      "title": "Argonne highlights faster inference and scientific AI computing methods",
+      "url": "https://www.anl.gov/mcs/article/mcs-researchers-showcase-advances-at-hpdc-symposium",
+      "official_source": "https://www.anl.gov/mcs/article/mcs-researchers-showcase-advances-at-hpdc-symposium",
+      "source": "Argonne National Laboratory",
+      "source_published_at": "2026-12-14",
+      "gih_added_at": "2026-12-15T12:03:01Z",
+      "gih_added_date": "2026-12-15",
+      "date": "2026-12-15",
+      "date_basis": "Actual first repository addition to editorial review; America/New_York. Preserve through refresh, imports, deduplication and feed promotion.",
+      "group": "Labs",
+      "kind": "discovery",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models"
+      ],
+      "project": "PKAS; GLANCED-IO; neural-network provenance and LLM-driven checkpointing research",
+      "participants": [
+        "Argonne National Laboratory / Mathematics and Computer Science division",
+        "Illinois Tech / Gnosis Research Center",
+        "Red Hat (PKAS coauthor affiliation)",
+        "University of Chicago and other HPDC collaborators"
+      ],
+      "summary": "Argonne's December 14 research roundup describes predictive KV-cache scheduling, cross-layer deep-learning I/O optimization, training-provenance methods and LLM-assisted checkpointing. PKAS collaborator documentation reports up to 7.34 times higher throughput and eightfold lower latency on tested inference workloads.",
+      "what_changed": "New laboratory coverage consolidates technical findings presented at HPDC in July 2026. It is a newly reported article for this repository, not a December invention, new deployment or new Genesis award.",
+      "significance": "These methods address memory pressure, data movement, reproducibility and resilience that constrain scientific AI workloads. PKAS gains are workload-specific reported benchmarks, largest for long contexts.",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending approval",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "affiliation_evidence": "Argonne's report does not assign the work to Genesis. GRC identifies PKAS as DeepIO research. Its Genesis partnership announcement cites PKAS as evidence of longstanding collaboration with Nicolae, not a SPOTTER-AI deliverable. DOE's July roster and GRC's SPOTTER-AI record confirm that separate Genesis project; neither establishes PKAS or the entire HPDC portfolio as Genesis. Shared investigators and lab participation are insufficient. GLANCED-IO authors' separate Genesis roles likewise do not establish project linkage.",
+      "evidence_urls": [
+        "https://www.anl.gov/mcs/article/mcs-researchers-showcase-advances-at-hpdc-symposium",
+        "https://grc.iit.edu/gnosis/articles/2026/07/14/hpdc-2026-pkas-metis/",
+        "https://grc.iit.edu/gnosis/articles/2026/08/26/grc-joins-genesis-mission/",
+        "https://grc.iit.edu/research/projects/spotter-ai/",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "source_method": "editorially-verified-primary-source",
+      "deduplication_note": "Absent from the 98-item feed and 112-item review queue. Existing Genesis project articles remain; shared topic/personnel alone did not trigger deduplication.",
+      "editorial_note": "Suggested label follows this monitor's exact instruction. Existing site renderer uses the separately approved RELATED SCIENCE & SI designation; rendering divergence recorded in run audit. Do not auto-publish."
+    }
+  ],
+  "feed_additions": 0,
+  "review_additions": 1,
+  "comparison_counts": {
+    "archive": 98,
+    "review_before": 112,
+    "review_after": 113,
+    "projects": 297
+  },
+  "verified_writes": [
+    {
+      "path": "review/science-discoveries.json",
+      "commit": "3742ef561f59dd697de8c40f9b6e5403018af2b7",
+      "readback_verified": true
+    }
+  ],
+  "already_handled": [
+    {
+      "url": "https://newscenter.lbl.gov/2026/12/14/berkeley-lab-delivers-genesis-mission-results-in-its-first-year/",
+      "classification": "confirmed Genesis",
+      "decision": "Already in feed and previously reported earlier today. No duplicate addition or alert."
+    },
+    {
+      "url": "https://www.pnnl.gov/publications/five-labs-one-vision",
+      "classification": "Genesis link not confirmed",
+      "decision": "Already approved by user and present in feed. No repeated approval request. Original review-added timestamp 2026-12-15T10:55:36Z retained on feed promotion."
+    }
+  ],
+  "reviewed_not_selected": [
+    {
+      "url": "https://www.bnl.gov/newsroom/news.php?a=223266",
+      "publication_date": "2026-12-09",
+      "classification": "Genesis link not confirmed",
+      "decision": "Protein Data Bank historical feature with general ongoing fragment-screening context; no sufficiently material new AI/SI result identified. Excluded for materiality, not identical-content deduplication."
+    },
+    {
+      "url": "https://news.fnal.gov/2026/12/fermilabs-2026-building-toward-big-discoveries-and-leading-innovation/",
+      "classification": "confirmed Genesis",
+      "decision": "Previously reviewed year-end retrospective; no additional material development identified."
+    }
+  ],
+  "official_indexes_checked": [
+    "https://www.energy.gov/undersecretaryforscience/genesis-mission/listings/genesis-mission-news",
+    "https://www.anl.gov/topic/science-technology/high-performance-computing"
+  ],
+  "search_coverage": "DOE and lab-domain searches covering Argonne, Berkeley, Brookhaven, Fermilab, ORNL, PNNL, LANL, LLNL, Sandia, INL, SLAC, NETL, SRNL, NLR/NREL, JLab, PPPL and Ames; recent searches supplemented with targeted primary project records.",
+  "dating_verification": {
+    "repository_code": "newsDate prefers gih_added_at; newsAddedDate uses America/New_York; card details distinguish Added to Genesis Intel from Published.",
+    "stitch_maggie": {
+      "gih_added_at": "2026-11-10T13:37:21Z",
+      "gih_added_date": "2026-11-10",
+      "source_published_at": "2026-11-04",
+      "correct": true
+    },
+    "legacy_missing_added_at": 33,
+    "new_queue_record": "Immutable first-added timestamp assigned at this write; source date separate.",
+    "existing_record_dates_changed": false,
+    "live_dashboard": "Not verified: both genesisintelhub.com/api/news and genesisintelsi.com/api/news were inaccessible via retrieval.",
+    "refresh_import_dedup_end_to_end": "Not executed or verified during this run."
+  },
+  "label_observation": {
+    "monitor_requested": "GENESIS LINK NOT CONFIRMED; confirmed Genesis has no visible label",
+    "repository_renderer": "RELATED SCIENCE & SI for related items; GENESIS branch remains for confirmed labels.",
+    "cross_chat_context": "December 14 user approved RELATED SCIENCE & SI for relevant unconfirmed items and requested no special confirmed tag. December 15 user approved Five Labs, One Vision with that related designation.",
+    "action": "No site-label rewrite during monitoring. New pending record uses this monitor's required label; divergence retained for editorial resolution rather than overwriting other work."
+  },
+  "limitations": [
+    "Search coverage is not exhaustive.",
+    "Collector reports access errors for ALCF, Argonne, Berkeley, LANL, Caltech and Stanford; web search supplemented coverage.",
+    "Argonne article direct open failed; indexed official full text was retrieved and corroborated with collaborator documentation.",
+    "No website deployment or database write verified or claimed."
+  ]
+}
