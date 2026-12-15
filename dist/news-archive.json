@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T10:55:36Z",
-  "count": 97,
+  "updated_at": "2026-12-15T11:10:47.016Z",
+  "count": 98,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,48 @@
     }
   ],
   "items": [
+    {
+      "id": "pnnl-five-labs-one-vision-2026-12-11",
+      "title": "Five Labs, One Vision",
+      "source": "Pacific Northwest National Laboratory",
+      "author": "Bethany Lee",
+      "source_published_at": "2026-12-11",
+      "gih_added_at": "2026-12-15T10:55:36Z",
+      "gih_added_date": "2026-12-15",
+      "date": "2026-12-15",
+      "date_basis": "First addition to editorial review; source publication date retained separately.",
+      "url": "https://www.pnnl.gov/publications/five-labs-one-vision",
+      "official_source": "https://www.pnnl.gov/publications/five-labs-one-vision",
+      "group": "Labs",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "category": "Partnerships",
+      "categories": [
+        "Partnerships",
+        "Infrastructure",
+        "AI models"
+      ],
+      "participants": [
+        "PNNL",
+        "Argonne",
+        "Berkeley Lab",
+        "Brookhaven",
+        "Oak Ridge"
+      ],
+      "summary": "Five DOE labs are exploring how to share data and coordinate experiments in chemistry and materials science. At a November 19 meeting, Oak Ridge demonstrated an early workflow linking its research capabilities with PNNL’s. Researchers also discussed how to resolve conflicting results and evaluate hypotheses proposed by AI.",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "RELATED SCIENCE & SI",
+      "editorial_status": "published",
+      "publication_approved": true,
+      "feed_published": true,
+      "project_ids": [],
+      "affiliation_evidence": "PNNL describes a grassroots Office of Science collaboration and does not identify Genesis funding or a formal Genesis partnership for this effort. Thematic alignment with autonomous science is not project affiliation.",
+      "evidence_urls": [
+        "https://www.pnnl.gov/publications/five-labs-one-vision"
+      ],
+      "feed_published_at": "2026-12-15T11:10:47.016Z"
+    },
     {
       "id": "lbl-genesis-first-year-results-2026-12-14",
       "title": "Berkeley Lab Delivers Genesis Mission Results in Its First Year",
