@@ -1,0 +1,144 @@
+{
+  "run_date": "2026-12-16",
+  "qualifying_findings": [
+    {
+      "source_published_at": "2026-12-15",
+      "gih_added_at": "2026-12-16T12:02:45Z",
+      "gih_added_date": "2026-12-16",
+      "date": "2026-12-16",
+      "date_basis": "Actual first repository addition to review; America/New_York. Preserve through refresh, import, deduplication and promotion.",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending approval",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "group": "Labs",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "project_ids": [],
+      "id": "anl-air-free-autonomous-battery-lab-2026-12-15",
+      "title": "Argonne details practical lessons from an air-free autonomous battery laboratory",
+      "source": "Argonne National Laboratory",
+      "url": "https://www.anl.gov/article/navigating-the-path-to-autonomy-what-it-really-takes-to-build-an-airfree-laboratory-for-autonomous",
+      "project": "Air-free self-driving laboratory for battery electrolyte stability",
+      "participants": [
+        "Argonne / Lily Robertson, Ilya Shkrob and collaborators",
+        "RAPID autonomous discovery facility",
+        "Center for Nanoscale Materials"
+      ],
+      "category": "AI models",
+      "summary": "A new laboratory feature explains how glovebox robotics, optical measurements and machine learning support battery-solvent screening.",
+      "what_changed": "December coverage adds practical workflow lessons; underlying perspective was first published June 23, 2026.",
+      "significance": "Shows how atmosphere control, chemical compatibility and human oversight determine whether autonomous experiments produce useful data.",
+      "affiliation_evidence": "The paper acknowledges LDRD, RAPID and BES-supported CNM under DE-AC02-06CH11357. No reviewed record assigns this study to Genesis; generic 'genesis' in the abstract means origin. Autonomous-discovery news aggregation and facility participation are insufficient.",
+      "evidence_urls": [
+        "https://www.anl.gov/article/navigating-the-path-to-autonomy-what-it-really-takes-to-build-an-airfree-laboratory-for-autonomous",
+        "https://pubs.rsc.org/en/content/articlehtml/2026/dd/d6dd00269b",
+        "https://www.anl.gov/argonne-scientific-publications/pub/203705",
+        "https://www.anl.gov/autonomous-discovery"
+      ],
+      "deduplication_note": "Absent from current feed and queue; distinct experimental perspective from MADSci software coverage. Newswise reproduction not separately added.",
+      "official_source": "https://www.anl.gov/article/navigating-the-path-to-autonomy-what-it-really-takes-to-build-an-airfree-laboratory-for-autonomous"
+    },
+    {
+      "source_published_at": "2026-12-15",
+      "gih_added_at": "2026-12-16T12:02:45Z",
+      "gih_added_date": "2026-12-16",
+      "date": "2026-12-16",
+      "date_basis": "Actual first repository addition to review; America/New_York. Preserve through refresh, import, deduplication and promotion.",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending approval",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "group": "Labs",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "project_ids": [],
+      "id": "llnl-cloud-microphysics-machine-learning-2026-12-15",
+      "title": "LLNL applies machine learning to cloud microphysics and hidden cloud structure",
+      "source": "Lawrence Livermore National Laboratory",
+      "url": "https://www.llnl.gov/article/55376/machine-learning-models-peek-behind-veil-microphysics-clouds",
+      "project": "LDRD cloud-microphysics parameterization and satellite/radar reconstruction",
+      "participants": [
+        "LLNL / Emily de Jong, Nipun Gunawardena, Kevin Smalley, Hassan Beydoun, Debo Ghosh and Peter Caldwell"
+      ],
+      "category": "AI models",
+      "summary": "Researchers are integrating simulation-trained cloud parameters into E3SM's atmosphere component and developing satellite/radar-based cloud reconstruction.",
+      "what_changed": "December feature details model integration and observation-based work beyond the November STITCH/MAGGIE report.",
+      "significance": "Targets cloud-related uncertainty in Earth-system predictions; validation and ice-cloud extensions remain ongoing.",
+      "affiliation_evidence": "December article explicitly credits LDRD. November 4 official STITCH documentation confirms Genesis-funded emulators built on superdroplet cloud modeling, but does not establish this particular LDRD study or satellite/radar branch as a STITCH deliverable. Shared methods and Caldwell alone do not confirm affiliation.",
+      "evidence_urls": [
+        "https://www.llnl.gov/article/55376/machine-learning-models-peek-behind-veil-microphysics-clouds",
+        "https://www.llnl.gov/article/55191/llnl-researchers-emulate-earths-atmosphere-faster-more-accurate-weather-predictions",
+        "https://st.llnl.gov/research/people/emily-de-jong",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "deduplication_note": "Distinct substantive coverage retained alongside STITCH/MAGGIE; neither identical content nor the same declared funding attribution.",
+      "official_source": "https://www.llnl.gov/article/55376/machine-learning-models-peek-behind-veil-microphysics-clouds"
+    }
+  ],
+  "feed_additions": 0,
+  "review_additions": 2,
+  "comparison_counts": {
+    "archive": 100,
+    "review_before": 113,
+    "review_after": 115,
+    "projects": 297
+  },
+  "queue_write": {
+    "verified": true,
+    "commit": "14b60adba39d28d48b446e328d3a398d5464cc21"
+  },
+  "already_present": [
+    "DOE Genesis Mission at CES 2027",
+    "XenoSpectrum Berkeley benchmark context",
+    "Argonne HPDC research pending approval"
+  ],
+  "excluded": [
+    {
+      "url": "https://www6.slac.stanford.edu/news/2026-12-15-x-ray-method-reveals-hidden-defects-qubits",
+      "classification": "irrelevant",
+      "reason": "Materials characterization report; no substantive AI/SI method or documented Genesis linkage in reviewed report."
+    },
+    {
+      "url": "https://jobs.ornl.gov/job/Oak-Ridge-Postdoc-Computational-Modeling%2C-Machine-Learning%2C-and-Data-Analysis-TN-37830/1458844700/",
+      "classification": "confirmed Genesis",
+      "reason": "AXIS affiliation explicitly documented, but routine recruitment not a material research or program update."
+    }
+  ],
+  "dating_verification": {
+    "stitch_maggie": [
+      {
+        "gih_added_at": "2026-11-10T13:37:21Z",
+        "gih_added_date": "2026-11-10",
+        "source_published_at": "2026-11-04"
+      }
+    ],
+    "legacy_missing_added_at": 33,
+    "code": "newsDate prefers added-at; display formats America/New_York and distinguishes Added from Published.",
+    "actual_live_dashboard": "Unverified: live API retrieval failed; access gate not bypassed.",
+    "refresh_import_dedup_end_to_end": "Not exercised; no claim of end-to-end persistence verification.",
+    "existing_dates_unchanged": true
+  },
+  "labels": {
+    "confirmed_tag": "Repository renderer now omits generic GENESIS tag.",
+    "related_tag": "Renderer still uses RELATED SCIENCE & SI per separate recent user redesign; new review records use this monitor's exact GENESIS LINK NOT CONFIRMED label. Divergence recorded, no UI overwrite."
+  },
+  "limitations": [
+    "Search coverage is not exhaustive.",
+    "No live website or database update verified or claimed.",
+    "No existing pending item re-alerted or reapproved. Sandia AIGM Lite approval retained."
+  ],
+  "source_checks": [
+    "DOE and national-laboratory recent-domain searches",
+    "Official Argonne report and publication record",
+    "Indexed primary Digital Discovery paper acknowledgments",
+    "LLNL December research report and November Genesis project description",
+    "SLAC official research report"
+  ]
+}
