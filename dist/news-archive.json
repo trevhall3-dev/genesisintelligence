@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T09:20:20.174366+00:00",
-  "count": 98,
+  "updated_at": "2026-12-16T11:01:14Z",
+  "count": 100,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -126,6 +126,88 @@
     }
   ],
   "items": [
+    {
+      "date": "2026-12-16",
+      "gih_added_date": "2026-12-16",
+      "gih_added_at": "2026-12-16T11:01:14Z",
+      "date_basis": "First repository addition; America/New_York. Source date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-16T11:01:14Z",
+      "kind": "discovery",
+      "project_ids": [],
+      "id": "doe-genesis-ces-2027-2026-12-15",
+      "title": "The Genesis Mission at CES 2027",
+      "source": "U.S. Department of Energy",
+      "group": "DOE",
+      "category": "Partnerships",
+      "categories": [
+        "Partnerships",
+        "Infrastructure",
+        "AI models",
+        "National challenges"
+      ],
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-ces-2027",
+      "official_source": "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-ces-2027",
+      "source_published_at": "2026-12-15",
+      "source_date_basis": "Page last updated December 15, 2026",
+      "source_method": "editorially-verified-primary-source",
+      "summary": "DOE published its Genesis Mission CES 2027 program, with demonstrations planned for January 6–8 on the American Science Cloud, fusion digital twins, grid foundation models, critical minerals and autonomous research. The January 8 program lists a cloud roadmap through 2029 and previews a major announcement during Under Secretary Darío Gil’s presentation, without disclosing its content.",
+      "what_changed": "New official schedule specifies public demonstrations and future presentations.",
+      "affiliation_evidence": "DOE directly identifies the exhibit as the Genesis Mission program.",
+      "evidence_urls": [
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-ces-2027"
+      ],
+      "editorial_note": "Future schedule, subject to change; no demonstration outcome or January 8 announcement has yet occurred. January 9 schedule pending."
+    },
+    {
+      "date": "2026-12-16",
+      "gih_added_date": "2026-12-16",
+      "gih_added_at": "2026-12-16T11:01:14Z",
+      "date_basis": "First repository addition; America/New_York. Source date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-16T11:01:14Z",
+      "kind": "discovery",
+      "project_ids": [],
+      "id": "xenospectrum-genesis-benchmark-context-2026-12-15",
+      "title": "XenoSpectrum examines baselines behind Berkeley Lab’s Genesis performance claims",
+      "source": "XenoSpectrum",
+      "author": "Y Kobayashi",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Data"
+      ],
+      "url": "https://xenospectrum.com/en/berkeley-lab-genesis-first-year-multipliers/",
+      "original_url": "https://xenospectrum.com/berkeley-lab-genesis-first-year-multipliers/",
+      "official_source": "https://newscenter.lbl.gov/2026/12/14/berkeley-lab-delivers-genesis-mission-results-in-its-first-year/",
+      "source_published_at": "2026-12-15",
+      "source_method": "editorially-verified-original-reporting",
+      "content_type": "analysis",
+      "summary": "XenoSpectrum examines seven numerical improvement claims in Berkeley Lab’s December 14 Genesis report and notes that only two identify comparison baselines in the release. Berkeley Lab’s own 2023 announcement already documented A-Lab’s 50–100-fold throughput relative to human work; a separate January 2026 accelerator paper reports faster experiment preparation relative to manual scripting. The analysis calls for documented benchmark conditions and separation of prior capabilities from new Genesis results.",
+      "what_changed": "Original source-comparison analysis of the already archived December 14 lab report.",
+      "affiliation_evidence": "The analysis directly addresses explicitly identified Genesis work in Berkeley Lab’s official report; the publisher is not represented as a mission participant.",
+      "evidence_urls": [
+        "https://xenospectrum.com/berkeley-lab-genesis-first-year-multipliers/",
+        "https://xenospectrum.com/en/berkeley-lab-genesis-first-year-multipliers/",
+        "https://newscenter.lbl.gov/2026/12/14/berkeley-lab-delivers-genesis-mission-results-in-its-first-year/",
+        "https://newscenter.lbl.gov/2023/04/17/meet-the-autonomous-lab-of-the-future/",
+        "https://doi.org/10.1103/jtqy-9jz1"
+      ],
+      "editorial_note": "Independent analysis, not a new scientific milestone or evidence that reported speedups are false. The earlier experiment-preparation result is not necessarily the same measurement as the current Osprey claim.",
+      "deduplication_note": "Distinct original benchmark scrutiny, not a syndicated copy of the lab announcement. English and Japanese editions treated as one article."
+    },
     {
       "id": "pnnl-five-labs-one-vision-2026-12-11",
       "title": "Five Labs, One Vision",
