@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:57:29Z",
+  "updated_at": "2026-12-17T13:09:30.470423+00:00",
   "count": 102,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -142,45 +142,6 @@
       "kind": "discovery",
       "project_ids": [],
       "source_published_at": "2026-12-16",
-      "id": "doe-genesis-phase-ii-deadline-extension-2026-12-16",
-      "title": "DOE extends Genesis Phase II application deadline to September 30, 2027",
-      "source": "U.S. Department of Energy — Office of Science",
-      "group": "DOE",
-      "category": "National challenges",
-      "categories": [
-        "National challenges",
-        "Partnerships"
-      ],
-      "url": "https://science.osti.gov/grants/FOAs/FOAs/2026/DE-FOA-0003612",
-      "official_source": "https://science.osti.gov/grants/FOAs/FOAs/2026/DE-FOA-0003612",
-      "source_date_basis": "Funding opportunity updated December 16, 2026; originally posted March 16, 2026.",
-      "source_method": "editorially-verified-primary-source",
-      "content_type": "funding update",
-      "summary": "DOE updated solicitation DE-FOA-0003612 on December 16, moving the deadline for FY2027 Phase II applications arising from FY2026 Phase I awards from December 17, 2026 to September 30, 2027 at 11:59 p.m. Eastern. The change concerns this specific follow-on funding opportunity, not all Genesis deadlines or a new award announcement.",
-      "what_changed": "Official extension of the follow-on Phase II submission deadline.",
-      "affiliation_evidence": "DOE's official Genesis Mission solicitation explicitly identifies the revised deadline.",
-      "evidence_urls": [
-        "https://science.osti.gov/grants/FOAs/FOAs/2026/DE-FOA-0003612",
-        "https://science.osti.gov/fes/Funding-Opportunities",
-        "https://fedscoop.com/energy-department-rfa-funding-round-genesis-mission-project-lead/"
-      ],
-      "editorial_note": "Some older DOE summary listings still show the previous deadline; rely on the updated solicitation page. No changes to the awarded-project count."
-    },
-    {
-      "date": "2026-12-17",
-      "gih_added_date": "2026-12-17",
-      "gih_added_at": "2026-12-17T10:57:29Z",
-      "date_basis": "First repository addition; America/New_York. Source date retained separately.",
-      "classification": "confirmed Genesis",
-      "verified_genesis_affiliation": true,
-      "suggested_visible_label": "",
-      "editorial_status": "approved",
-      "publication_approved": true,
-      "feed_published": true,
-      "feed_published_at": "2026-12-17T10:57:29Z",
-      "kind": "discovery",
-      "project_ids": [],
-      "source_published_at": "2026-12-16",
       "id": "fedscoop-genesis-phase-one-funding-implementation-2026-12-16",
       "title": "Inside the Energy Department’s first funding round for Genesis Mission projects",
       "source": "FedScoop",
@@ -206,6 +167,45 @@
       ],
       "editorial_note": "Reported negotiation status is attributed to DOE via FedScoop, not independently audited; the publisher is not a Genesis participant.",
       "deduplication_note": "Distinct from prior FedScoop interviews and commentary; official deadline change is recorded separately as an actionable primary-source update."
+    },
+    {
+      "date": "2026-12-17",
+      "gih_added_date": "2026-12-17",
+      "gih_added_at": "2026-12-17T10:57:29Z",
+      "date_basis": "First repository addition; America/New_York. Source date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-17T10:57:29Z",
+      "kind": "discovery",
+      "project_ids": [],
+      "source_published_at": "2026-12-16",
+      "id": "doe-genesis-phase-ii-deadline-extension-2026-12-16",
+      "title": "DOE extends Genesis Phase II application deadline to September 30, 2027",
+      "source": "U.S. Department of Energy — Office of Science",
+      "group": "Partners",
+      "category": "National challenges",
+      "categories": [
+        "National challenges",
+        "Partnerships"
+      ],
+      "url": "https://science.osti.gov/grants/FOAs/FOAs/2026/DE-FOA-0003612",
+      "official_source": "https://science.osti.gov/grants/FOAs/FOAs/2026/DE-FOA-0003612",
+      "source_date_basis": "Funding opportunity updated December 16, 2026; originally posted March 16, 2026.",
+      "source_method": "editorially-verified-primary-source",
+      "content_type": "funding update",
+      "summary": "DOE updated solicitation DE-FOA-0003612 on December 16, moving the deadline for FY2027 Phase II applications arising from FY2026 Phase I awards from December 17, 2026 to September 30, 2027 at 11:59 p.m. Eastern. The change concerns this specific follow-on funding opportunity, not all Genesis deadlines or a new award announcement.",
+      "what_changed": "Official extension of the follow-on Phase II submission deadline.",
+      "affiliation_evidence": "DOE's official Genesis Mission solicitation explicitly identifies the revised deadline.",
+      "evidence_urls": [
+        "https://science.osti.gov/grants/FOAs/FOAs/2026/DE-FOA-0003612",
+        "https://science.osti.gov/fes/Funding-Opportunities",
+        "https://fedscoop.com/energy-department-rfa-funding-round-genesis-mission-project-lead/"
+      ],
+      "editorial_note": "Some older DOE summary listings still show the previous deadline; rely on the updated solicitation page. No changes to the awarded-project count."
     },
     {
       "date": "2026-12-16",
