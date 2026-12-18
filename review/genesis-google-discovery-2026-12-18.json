@@ -1,0 +1,51 @@
+{
+  "run_date": "2026-12-18",
+  "feed_additions": 2,
+  "review_additions": 1,
+  "archive_count": 104,
+  "archive_commit": "801c8e4f0b6845325994ce78251af0d97570ef39",
+  "findings": [
+    {
+      "id": "emsl-autonomous-analysis-discovery-2026-12-17",
+      "title": "EMSL Connects Super Intelligence and Autonomous Systems to Advance Science",
+      "source": "Environmental Molecular Sciences Laboratory (PNNL)",
+      "author": "Maegan Murray",
+      "source_published_at": "2026-12-17",
+      "gih_added_at": "2026-12-18T11:00:31Z",
+      "gih_added_date": "2026-12-18",
+      "date": "2026-12-18",
+      "date_basis": "First addition to editorial review; source publication date retained separately.",
+      "url": "https://www.emsl.pnnl.gov/news/emsl-connects-super-intelligence-and-autonomous-systems-advance-science",
+      "official_source": "https://www.emsl.pnnl.gov/news/emsl-connects-super-intelligence-and-autonomous-systems-advance-science",
+      "group": "Labs",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Data"
+      ],
+      "summary": "EMSL describes the leadership and technical integration of its Autonomous Analysis and Discovery research platform, including reliability checks for AI agents and efforts to make autonomous experiments routinely available. The facility is building from demonstrated microbial phenotyping workflows toward production-ready tools for a future bioscience facility with more than 100 connected instruments. EMSL's separate platform description explicitly aligns the work with Genesis objectives, but no formal Genesis award is identified for the reported effort.",
+      "classification": "Genesis-related",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "RELATED SCIENCE & SI",
+      "editorial_status": "held for review",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "affiliation_evidence": "EMSL's AAD platform description explicitly names DOE Genesis Mission goals; the news article does not identify formal Genesis project funding or designation.",
+      "evidence_urls": [
+        "https://www.emsl.pnnl.gov/news/emsl-connects-super-intelligence-and-autonomous-systems-advance-science",
+        "https://www.emsl.pnnl.gov/science/integrated-research-platforms/autonomous-analysis-and-discovery"
+      ],
+      "editorial_note": "Distinguish existing demonstrations from planned routine access and future facility capabilities. New institutional detail, not a newly launched Genesis award.",
+      "deduplication_note": "Distinct from PNNL Five Labs, One Vision and previously archived EMSL proposal calls."
+    }
+  ],
+  "limitations": [
+    "Live site retrieval unsuccessful for both domains; Cloudflare deployment and D1 synchronization not verified.",
+    "Private D1 review queue not independently accessible; archive and available prior reports used for duplicate screening."
+  ]
+}
