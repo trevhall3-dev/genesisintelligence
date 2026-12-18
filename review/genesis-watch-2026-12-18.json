@@ -1,0 +1,98 @@
+{
+  "run_date": "2026-12-18",
+  "timezone": "America/New_York",
+  "qualifying_findings": [
+    {
+      "id": "emsl-autonomous-analysis-m2pc-integration-2026-12-17",
+      "record_path": "dist/news-archive.json",
+      "classification": "confirmed Genesis",
+      "editorial_status": "approved",
+      "suggested_visible_label": "",
+      "source_published_at": "2026-12-17",
+      "gih_added_at": "2026-12-18T12:05:56Z"
+    }
+  ],
+  "feed_additions": 1,
+  "review_additions": 0,
+  "comparison_counts": {
+    "archive_before": 104,
+    "archive_after": 105,
+    "review": 116,
+    "projects": 297
+  },
+  "verified_writes": [
+    {
+      "path": "dist/news-archive.json",
+      "commit": "6c8e5218c75e425560669aa134b2babe0401ed53",
+      "readback_verified": true
+    }
+  ],
+  "affiliation_investigation": {
+    "source": "https://www.emsl.pnnl.gov/news/emsl-connects-super-intelligence-and-autonomous-systems-advance-science",
+    "documents": [
+      "https://www.emsl.pnnl.gov/microbial-molecular-phenotyping-capability-m2pc",
+      "https://www.emsl.pnnl.gov/science/integrated-research-platforms/autonomous-analysis-and-discovery"
+    ],
+    "finding": "Documented connection to a specifically identified Genesis facility, supported by an organizational platform record. Registry name matching was not used as a substitute for official project documentation."
+  },
+  "already_handled": [
+    {
+      "url": "https://www.bnl.gov/newsroom/news.php?a=222905",
+      "classification": "confirmed Genesis",
+      "decision": "Already in feed. Newswise reproduction adds no distinct content."
+    },
+    {
+      "url": "https://science.osti.gov/grants/FOAs/FOAs/2026/DE-FOA-0003612",
+      "classification": "confirmed Genesis",
+      "decision": "December 16 deadline extension already recorded."
+    },
+    {
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-ces-2027",
+      "classification": "confirmed Genesis",
+      "decision": "Existing event coverage retained. Presenter details do not warrant a new item in this run."
+    }
+  ],
+  "reviewed_not_selected": [
+    {
+      "url": "https://newscenter.lbl.gov/2026/12/17/berkeley-labs-big-science-stories-of-2026/",
+      "classification": "confirmed Genesis",
+      "decision": "Broad year-end recap; no material new Genesis result identified beyond existing first-year reporting. Materiality decision, not identical-content suppression."
+    },
+    {
+      "url": "https://jobs.ornl.gov/job/Oak-Ridge-Postdoc-Neutron-Reflectometry-and-Scattering-TN-37830/1459287500/",
+      "classification": "confirmed Genesis",
+      "decision": "AXIS recruitment listing; below material news threshold. Retained as a potential organizational evidence source."
+    }
+  ],
+  "date_verification": {
+    "readback_verified": true,
+    "prior_records_unchanged": true,
+    "count": 105,
+    "topId": "emsl-autonomous-analysis-m2pc-integration-2026-12-17",
+    "displayedAddedDate": "2026-12-18",
+    "displayedSourceDate": "2026-12-17",
+    "stitch": [
+      {
+        "gih_added_at": "2026-11-10T13:37:21Z",
+        "displayedAddedDate": "2026-11-10",
+        "source_published_at": "2026-11-04"
+      }
+    ],
+    "timezoneBoundary": "2026-12-17",
+    "legacy_missing_added_at": 33,
+    "repository_code": "Executed repository newsAddedDate and newsDate functions against updated archive. Descending sort puts the new item first; display uses America/New_York and source date is separate.",
+    "live_dashboard": "Not verified: https://genesisintelhub.com/api/news inaccessible through retrieval tool; no authentication gate bypass.",
+    "refresh_import_dedup_end_to_end": "Not exercised in this run; no claim of end-to-end persistence verification."
+  },
+  "labels": {
+    "confirmed": "No visible affiliation label.",
+    "unconfirmed": "Monitor requires GENESIS LINK NOT CONFIRMED. Existing renderer displays RELATED SCIENCE & SI per separate user redesign; divergence remains, no UI change made."
+  },
+  "coverage": "Recent official-domain searches across DOE and national laboratories; primary EMSL announcement and linked project/organizational documentation; current feed, review queue, project registry and prior audit checked.",
+  "limitations": [
+    "Coverage is not exhaustive.",
+    "Repository write verified; live site deployment and database state not verified.",
+    "33 legacy records still lack first-added timestamps; no dates invented.",
+    "AIGM Lite approval retained; existing pending items not re-alerted."
+  ]
+}
