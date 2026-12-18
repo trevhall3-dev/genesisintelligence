@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T11:00:31Z",
-  "count": 104,
+  "updated_at": "2026-12-18T12:05:56Z",
+  "count": 105,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,54 @@
     }
   ],
   "items": [
+    {
+      "id": "emsl-autonomous-analysis-m2pc-integration-2026-12-17",
+      "title": "EMSL Connects Super Intelligence and Autonomous Systems to Advance Science",
+      "source": "Environmental Molecular Sciences Laboratory / PNNL",
+      "author": "Maegan Murray",
+      "url": "https://www.emsl.pnnl.gov/news/emsl-connects-super-intelligence-and-autonomous-systems-advance-science",
+      "original_url": "https://www.emsl.pnnl.gov/news/emsl-connects-super-intelligence-and-autonomous-systems-advance-science",
+      "official_source": "https://www.emsl.pnnl.gov/news/emsl-connects-super-intelligence-and-autonomous-systems-advance-science",
+      "source_published_at": "2026-12-17",
+      "gih_added_at": "2026-12-18T12:05:56Z",
+      "gih_added_date": "2026-12-18",
+      "date": "2026-12-18",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve through refresh, imports and deduplication. Source publication date retained separately.",
+      "project": "Autonomous Analysis and Discovery IRP; AMP2; M2PC",
+      "participants": [
+        "EMSL / Pacific Northwest National Laboratory",
+        "Timothy Boe",
+        "Todd Edwards"
+      ],
+      "summary": "EMSL is integrating scientific agents, computing and laboratory automation to move demonstrated autonomous experiments toward routine research use.",
+      "what_changed": "A new research platform and technology integration leadership coordinate shared infrastructure and reliability practices, extending AMP2 demonstrations toward M2PC.",
+      "significance": "Addresses the operational gap between prototypes and dependable autonomous biology workflows; routine access remains a goal.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "affiliation_evidence": "EMSL's M2PC project page explicitly identifies it as a Genesis Mission component. The December 17 article documents integration work preparing that facility; the AAD organizational page also links its agent systems to Genesis goals. This establishes a project-specific connection, not blanket affiliation for all EMSL research.",
+      "evidence_urls": [
+        "https://www.emsl.pnnl.gov/news/emsl-connects-super-intelligence-and-autonomous-systems-advance-science",
+        "https://www.emsl.pnnl.gov/microbial-molecular-phenotyping-capability-m2pc",
+        "https://www.emsl.pnnl.gov/science/integrated-research-platforms/autonomous-analysis-and-discovery"
+      ],
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-18T12:05:56Z",
+      "editorial_note": "Eligible for authorized automatic repository publication; no new award or completed M2PC facility claimed.",
+      "deduplication_note": "Absent from 104 feed records and 116 review candidates. Distinct integration and organizational reporting beyond the existing M2PC groundbreaking article.",
+      "group": "Labs",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Data"
+      ],
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "project_ids": []
+    },
     {
       "date": "2026-12-18",
       "gih_added_date": "2026-12-18",
