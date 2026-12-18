@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T20:45:01.219715+00:00",
-  "count": 102,
+  "updated_at": "2026-12-18T11:00:31Z",
+  "count": 104,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,85 @@
     }
   ],
   "items": [
+    {
+      "date": "2026-12-18",
+      "gih_added_date": "2026-12-18",
+      "gih_added_at": "2026-12-18T11:00:31Z",
+      "date_basis": "First repository addition; America/New_York. Source date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-18T11:00:31Z",
+      "kind": "discovery",
+      "project_ids": [],
+      "id": "bnl-microsoft-ai-hackathon-2026-12-17",
+      "title": "Brookhaven Partners with Microsoft for 'AI Hackathon'",
+      "source": "Brookhaven National Laboratory",
+      "author": "Denise Olds",
+      "group": "Labs",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "Data",
+        "AI models",
+        "Partnerships"
+      ],
+      "url": "https://www.bnl.gov/newsroom/news.php?a=222905",
+      "original_url": "https://www.bnl.gov/newsroom/news.php?a=222905",
+      "official_source": "https://www.bnl.gov/newsroom/news.php?a=222905",
+      "source_published_at": "2026-12-17",
+      "source_method": "editorially-verified-primary-source",
+      "content_type": "technical demonstration",
+      "summary": "Brookhaven's NSLS-II researchers and Microsoft Azure specialists developed a conversational prototype for retrieving experimental images and metadata from the Tiled data system using models hosted on Azure and the American Science Cloud. A demonstration used real microelectronics-related experimental data in support of a Genesis infrastructure partner demonstrator. The effort also advanced documentation and logbook assistants, although the Tiled prototype retrieves information rather than independently analyzing it.",
+      "what_changed": "New primary-source report on a working data-access prototype supporting Genesis infrastructure demonstrations.",
+      "affiliation_evidence": "Brookhaven explicitly identifies support for Genesis Mission infrastructure partner demonstrations and use of American Science Cloud-hosted models.",
+      "evidence_urls": [
+        "https://www.bnl.gov/newsroom/news.php?a=222905"
+      ],
+      "editorial_note": "Confirmed Genesis infrastructure support, not a newly announced Genesis award or a claim that every hackathon project is formally funded by Genesis. Event date not specified in article.",
+      "deduplication_note": "Original laboratory article preferred over Newswise reproduction."
+    },
+    {
+      "date": "2026-12-18",
+      "gih_added_date": "2026-12-18",
+      "gih_added_at": "2026-12-18T11:00:31Z",
+      "date_basis": "First repository addition; America/New_York. Source date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-18T11:00:31Z",
+      "kind": "discovery",
+      "project_ids": [],
+      "id": "aip-genesis-four-year-phd-policy-2026-12-16",
+      "title": "NSF, DOE Push for Four-year STEM PhDs",
+      "source": "American Institute of Physics — FYI",
+      "author": "Clare Zhang",
+      "group": "Partners",
+      "category": "Partnerships",
+      "categories": [
+        "Partnerships"
+      ],
+      "url": "https://www.aip.org/fyi/nsf-doe-push-for-four-year-stem-phds",
+      "original_url": "https://www.aip.org/fyi/nsf-doe-push-for-four-year-stem-phds",
+      "source_published_at": "2026-12-16",
+      "source_method": "editorially-verified-original-reporting",
+      "content_type": "workforce policy reporting",
+      "summary": "AIP examines DOE's Genesis Mission Graduate Fellowship alongside NSF accelerated doctoral programs and reports differing views among researchers about compressing doctoral training. The Genesis pilot requires AI and another scientific discipline plus research experiences with a DOE facility or laboratory and an industry partner; a Duke applicant anticipates that students may need an additional year. The reporting offers new perspectives on training design and institutional costs, rather than announcing awards or changes to fellowship rules.",
+      "what_changed": "Original reporting on the feasibility and resource implications of the existing Genesis fellowship pilot.",
+      "affiliation_evidence": "AIP directly reports on the named Genesis Mission Graduate Fellowship and interviews a university researcher applying for it.",
+      "evidence_urls": [
+        "https://www.aip.org/fyi/nsf-doe-push-for-four-year-stem-phds",
+        "https://www.energy.gov/articles/energy-department-launches-genesis-mission-graduate-fellowship-advance-american-scientific"
+      ],
+      "editorial_note": "Confirmed Genesis coverage, not a claim that the NSF programs belong to Genesis. Opinions are attributed to interviewed researchers; no new award or rule change reported.",
+      "deduplication_note": "Distinct from the October 8 fellowship announcement and earlier coverage of Genesis project funding."
+    },
     {
       "date": "2026-12-17",
       "gih_added_date": "2026-12-17",
