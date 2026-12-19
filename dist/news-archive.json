@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T10:57:38Z",
-  "count": 106,
+  "updated_at": "2026-12-19T12:01:03Z",
+  "count": 107,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,51 @@
     }
   ],
   "items": [
+    {
+      "gih_added_at": "2026-12-19T12:01:03Z",
+      "gih_added_date": "2026-12-19",
+      "date": "2026-12-19",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve through refresh, import, deduplication and review promotion. Source date retained separately.",
+      "group": "Labs",
+      "kind": "discovery",
+      "project_ids": [],
+      "source_method": "editorially-verified-primary-source",
+      "id": "inl-marvel-criticality-2026-12-18",
+      "title": "MARVEL reaches criticality, advancing a planned Genesis validation resource",
+      "source": "Idaho National Laboratory",
+      "url": "https://inl.gov/news-release/a-new-reactor-comes-to-life-the-energy-departments-microreactor-marvel-achieves-criticality-at-inl/",
+      "official_source": "https://inl.gov/news-release/a-new-reactor-comes-to-life-the-energy-departments-microreactor-marvel-achieves-criticality-at-inl/",
+      "source_published_at": "2026-12-18",
+      "event_date": "2026-12-17",
+      "project": "MARVEL; planned Prometheus digital-twin validation",
+      "participants": [
+        "INL",
+        "DOE Office of Nuclear Energy Microreactor Program",
+        "Carolina Fabricators",
+        "TRIGA International"
+      ],
+      "summary": "MARVEL reached criticality on December 17. Startup testing continues, with full-power operation planned for late 2027.",
+      "what_changed": "First sustained chain reaction marks a new reactor testing milestone.",
+      "significance": "Advances a physical resource identified for validating nuclear digital twins with real-world data.",
+      "affiliation_evidence": "INL's February 17 Genesis/NVIDIA announcement explicitly names MARVEL as a planned data-validation resource for Prometheus. The December release attributes reactor funding to DOE's Microreactor Program. This confirms a documented Genesis connection, not Genesis funding for the reactor or completed AI validation.",
+      "evidence_urls": [
+        "https://inl.gov/news-release/a-new-reactor-comes-to-life-the-energy-departments-microreactor-marvel-achieves-criticality-at-inl/",
+        "https://inl.gov/news-release/idaho-national-laboratory-to-accelerate-nuclear-energy-deployment-with-nvidia-ai-through-the-genesis-mission/"
+      ],
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-19T12:01:03Z",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "National challenges"
+      ],
+      "deduplication_note": "Absent from 106 feed records and 117 review candidates; new milestone distinct from earlier Prometheus plans."
+    },
     {
       "id": "amd-ornl-lux-formal-opening-2026-12-18",
       "title": "Powered by AMD, the Lux Supercomputer Accelerates US Science and Sovereign AI",
