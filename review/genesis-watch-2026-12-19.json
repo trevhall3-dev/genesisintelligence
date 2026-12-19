@@ -1,0 +1,109 @@
+{
+  "run_date": "2026-12-19",
+  "qualifying_findings": [
+    {
+      "id": "inl-marvel-criticality-2026-12-18",
+      "record_path": "dist/news-archive.json",
+      "classification": "confirmed Genesis",
+      "editorial_status": "approved"
+    },
+    {
+      "id": "pnnl-geode-hanford-data-2026-12-17",
+      "record_path": "review/science-discoveries.json",
+      "classification": "Genesis link not confirmed",
+      "editorial_status": "pending source verification and approval",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED"
+    }
+  ],
+  "feed_additions": 1,
+  "review_additions": 1,
+  "comparison_counts": {
+    "archive_before": 106,
+    "archive_after": 107,
+    "review_before": 117,
+    "review_after": 118,
+    "projects": 297
+  },
+  "verified_writes": [
+    {
+      "path": "dist/news-archive.json",
+      "commit": "f9a431a542d8e89f7c5ae5755d1f72cde272e93c",
+      "readback": true,
+      "existing_records_unchanged": true,
+      "count": 107
+    },
+    {
+      "path": "review/science-discoveries.json",
+      "commit": "c059d5ab849d84632af1ab486f603f2fd4105ce5",
+      "readback": true,
+      "existing_records_unchanged": true,
+      "count": 118
+    }
+  ],
+  "affiliation_evidence": {
+    "marvel": [
+      "https://inl.gov/news-release/a-new-reactor-comes-to-life-the-energy-departments-microreactor-marvel-achieves-criticality-at-inl/",
+      "https://inl.gov/news-release/idaho-national-laboratory-to-accelerate-nuclear-energy-deployment-with-nvidia-ai-through-the-genesis-mission/"
+    ],
+    "geode": [
+      "https://www.pnnl.gov/publications/bringing-decades-data-hanford-sites-toughest-cleanup-questions",
+      "https://www.pnnl.gov/news",
+      "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+    ],
+    "geode_limitation": "Full article inaccessible; official index verifies date, title, institutional participation and synopsis. Exact-name and Genesis searches and registry review found no documented connection. Publication held for further verification."
+  },
+  "already_handled": [
+    {
+      "id": "amd-ornl-lux-formal-opening-2026-12-18",
+      "decision": "Already added by earlier scan; no repeat alert or date bump."
+    },
+    {
+      "id": "emsl-autonomous-analysis-m2pc-integration-2026-12-17",
+      "decision": "Prior run addition retained unchanged."
+    },
+    {
+      "id": "bnl-microsoft-ai-hackathon-2026-12-17",
+      "decision": "Already in feed; no repeated addition."
+    }
+  ],
+  "reviewed_not_selected": [
+    {
+      "url": "https://www.anl.gov/cels/article/argonne-at-ces-2027",
+      "classification": "confirmed Genesis",
+      "decision": "Compared with official DOE CES schedule already represented in feed. Selected session descriptions reproduce the schedule's substantive content; no distinct result or perspective identified.",
+      "comparison_url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-ces-2027"
+    },
+    {
+      "url": "https://newscenter.lbl.gov/2026/12/17/berkeley-labs-big-science-stories-of-2026/",
+      "classification": "confirmed Genesis",
+      "decision": "Prior-run materiality decision retained; broad recap without a new qualifying development."
+    }
+  ],
+  "date_verification": {
+    "top": "inl-marvel-criticality-2026-12-18",
+    "added": "2026-12-19",
+    "source": "2026-12-18",
+    "stitch": [
+      {
+        "added": "2026-11-10",
+        "source": "2026-11-04"
+      }
+    ],
+    "timezoneBoundary": "2026-12-18",
+    "legacy_missing_added_at": 33,
+    "repository_code": "Actual news date functions executed against updated archive; descending added-at order and America/New_York calendar display verified in code. Source publication date remains separate.",
+    "live_dashboard": "Not verified; /api/news retrieval inaccessible. No live deployment or database write claimed.",
+    "refresh_import_dedup_end_to_end": "Not exercised this run; prior records retained byte-equivalent JSON values."
+  },
+  "labels": {
+    "confirmed": "Empty visible label.",
+    "unconfirmed": "New review record follows exact monitor label. Existing renderer uses RELATED SCIENCE & SI under separate redesign instructions; divergence remains unchanged."
+  },
+  "coverage": "Recent official searches across DOE and national laboratories; current archive/review/project registry comparisons; INL current milestone and earlier Genesis partnership documentation; PNNL index; Argonne/DOE CES comparison.",
+  "limitations": [
+    "Search coverage not exhaustive.",
+    "GEODE full-source technical verification pending.",
+    "AIGM Lite approval preserved.",
+    "Repository writes verified independently of inaccessible live dashboard."
+  ]
+}
