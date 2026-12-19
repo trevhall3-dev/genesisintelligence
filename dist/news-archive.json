@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T05:27:26.328112+00:00",
-  "count": 105,
+  "updated_at": "2026-12-19T10:57:38Z",
+  "count": 106,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,56 @@
     }
   ],
   "items": [
+    {
+      "id": "amd-ornl-lux-formal-opening-2026-12-18",
+      "title": "Powered by AMD, the Lux Supercomputer Accelerates US Science and Sovereign AI",
+      "source": "AMD Newsroom",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Partnerships",
+        "National challenges"
+      ],
+      "url": "https://newsroom.amd.com/news/powered-by-amd-the-lux-supercomputer-accelerates-us-science-and-sovereign-ai/",
+      "original_url": "https://newsroom.amd.com/news/powered-by-amd-the-lux-supercomputer-accelerates-us-science-and-sovereign-ai/",
+      "official_source": "https://newsroom.amd.com/news/powered-by-amd-the-lux-supercomputer-accelerates-us-science-and-sovereign-ai/",
+      "source_published_at": "2026-12-18",
+      "event_date": "2026-12-18",
+      "date": "2026-12-19",
+      "gih_added_date": "2026-12-19",
+      "gih_added_at": "2026-12-19T10:57:38Z",
+      "date_basis": "First repository addition; America/New_York. Source date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-19T10:57:38Z",
+      "kind": "discovery",
+      "project_ids": [],
+      "project": "Lux SI + HPC supercomputer",
+      "participants": [
+        "AMD",
+        "HPE",
+        "Oak Ridge National Laboratory",
+        "U.S. Department of Energy"
+      ],
+      "source_method": "editorially-verified-primary-source",
+      "content_type": "infrastructure milestone",
+      "summary": "DOE, ORNL, AMD and HPE marked the formal opening of Lux on December 18. AMD reports that initial Genesis allocations target fusion plant design, materials and manufacturing research, and regional water-resource prediction. This ceremony is a deployment milestone, not the first availability of the system or evidence of completed scientific results.",
+      "what_changed": "Formal opening ceremony and updated partner account of deployment and supported workloads.",
+      "affiliation_evidence": "AMD and ORNL explicitly identify Lux as dedicated computing infrastructure supporting the Genesis Mission.",
+      "evidence_urls": [
+        "https://newsroom.amd.com/news/powered-by-amd-the-lux-supercomputer-accelerates-us-science-and-sovereign-ai/",
+        "https://newsroom.amd.com/news/lux-supercomputer-opens-livestream-replay/",
+        "https://www.olcf.ornl.gov/2026/11/16/lux-genesis-mission/"
+      ],
+      "editorial_note": "Distinguish December 18 formal opening from November 16 public announcement of scientific-user availability; AMD reports access began in October. Repository publication only; live deployment requires separate verification.",
+      "deduplication_note": "Distinct from existing November 16 TOP500/user-access record. Excludes secondary reports of the same December ceremony."
+    },
     {
       "id": "emsl-autonomous-analysis-m2pc-integration-2026-12-17",
       "title": "EMSL Connects Super Intelligence and Autonomous Systems to Advance Science",
