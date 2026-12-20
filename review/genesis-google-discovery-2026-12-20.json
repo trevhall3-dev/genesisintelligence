@@ -1,0 +1,91 @@
+{
+  "run_date": "2026-12-20",
+  "feed_additions": 0,
+  "review_additions": 2,
+  "archive_count": 107,
+  "findings": [
+    {
+      "gih_added_at": "2026-12-20T11:04:25Z",
+      "gih_added_date": "2026-12-20",
+      "date": "2026-12-20",
+      "date_basis": "First repository editorial review entry; original source publication date retained separately. Public feed addition date to be assigned if approved.",
+      "group": "Industry",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "Genesis-related",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "RELATED SCIENCE & SI",
+      "editorial_status": "held for review",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "decision": "Review",
+      "id": "anthropic-claude-conjectures-2026-12-17",
+      "title": "Introducing Claude Conjectures",
+      "source": "Anthropic",
+      "source_published_at": "2026-12-17",
+      "source_updated_at": "2026-12-18",
+      "url": "https://www.anthropic.com/conjectures",
+      "official_source": "https://www.anthropic.com/conjectures",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "Data",
+        "Partnerships"
+      ],
+      "summary": "Anthropic released a curated public catalog of several hundred biological research conjectures generated through AI-assisted analysis of public genomic data, and announced up to $100 million in grants to support experimental follow-up. The company reports preliminary supporting evidence for four conjectures; the catalog is not a collection of experimentally confirmed discoveries.",
+      "affiliation_evidence": "Anthropic is a confirmed Genesis Mission Consortium member, but the conjectures program is not identified as Genesis-funded or part of the mission.",
+      "evidence_urls": [
+        "https://www.anthropic.com/conjectures",
+        "https://genesismissionconsortium.org/our-members",
+        "https://www.anthropic.com/news/genesis-mission-partnership"
+      ],
+      "editorial_note": "Separate corporate initiative; relevant to scientific hypothesis generation, evidence evaluation and validation. Do not attribute the grant funding to DOE or Genesis.",
+      "deduplication_note": "Absent from the 107-record archive, 118-candidate science queue and December 15–19 laboratory review reports; original company announcement selected over news coverage."
+    },
+    {
+      "gih_added_at": "2026-12-20T11:04:25Z",
+      "gih_added_date": "2026-12-20",
+      "date": "2026-12-20",
+      "date_basis": "First repository editorial review entry; original source publication date retained separately. Public feed addition date to be assigned if approved.",
+      "group": "Industry",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "Genesis-related",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "RELATED SCIENCE & SI",
+      "editorial_status": "held for review",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "decision": "Review",
+      "id": "anthropic-arm-model-hardware-standard-2026-12-16",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "source": "Anthropic",
+      "source_published_at": "2026-12-16",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "official_source": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Partnerships"
+      ],
+      "summary": "Anthropic, Arm and HHMI Janelia Research Campus report extending a common interface for AI-controlled physical instruments to networked equipment and constrained embedded devices. The standard remains in research preview, with open-source release being prepared; several hardware and cloud providers are working on integrations.",
+      "affiliation_evidence": "Anthropic is a Genesis consortium member; the Model Hardware Standard announcement does not establish Genesis funding, deployment, or adoption.",
+      "evidence_urls": [
+        "https://www.anthropic.com/news/model-hardware-standard-arm",
+        "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
+        "https://genesismissionconsortium.org/our-members"
+      ],
+      "editorial_note": "Distinct update to the August research preview; potentially relevant to laboratory interoperability, not evidence of DOE adoption.",
+      "deduplication_note": "Absent from the 107-record archive, 118-candidate science queue and December 15–19 laboratory review reports; Arm corroborating release consolidated into one record."
+    }
+  ],
+  "limitations": [
+    "Private D1 queue and live website not independently verified.",
+    "No confirmed new Genesis item met publication threshold. Related items saved for editorial approval, not published."
+  ]
+}
