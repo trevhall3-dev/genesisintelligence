@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T20:16:31.226302+00:00",
-  "count": 107,
+  "updated_at": "2026-12-20T22:56:51Z",
+  "count": 108,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -171,6 +171,54 @@
         "National challenges"
       ],
       "deduplication_note": "Absent from 106 feed records and 117 review candidates; new milestone distinct from earlier Prometheus plans."
+    },
+    {
+      "gih_added_at": "2026-12-19T12:01:03Z",
+      "gih_added_date": "2026-12-19",
+      "date": "2026-12-19",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve through refresh, import, deduplication and review promotion. Source date retained separately.",
+      "group": "Labs",
+      "kind": "discovery",
+      "project_ids": [],
+      "source_method": "editorially-verified-primary-source",
+      "id": "pnnl-geode-hanford-data-2026-12-17",
+      "title": "Bringing Decades of Data to the Hanford Site’s Toughest Cleanup Questions",
+      "source": "Pacific Northwest National Laboratory",
+      "url": "https://www.pnnl.gov/publications/bringing-decades-data-hanford-sites-toughest-cleanup-questions",
+      "official_source": "https://www.pnnl.gov/publications/bringing-decades-data-hanford-sites-toughest-cleanup-questions",
+      "source_published_at": "2026-12-17",
+      "source_date_basis": "Full official article explicitly dated December 17, 2026.",
+      "project": "Geological and Environmental Operations Data Explorer (GEODE)",
+      "participants": [
+        "PNNL / Rebecka Iveson and Anurag Acharya",
+        "Deep Vadose Zone program and Hanford remediation contractors",
+        "DOE Office of Nuclear Restoration and Revitalization"
+      ],
+      "summary": "PNNL’s GEODE prototype helps Hanford cleanup specialists search 350 documents and visualize groundwater data from 900 wells. The team is still validating the results. The prototype has no live connection to Hanford monitoring systems.",
+      "what_changed": "December 17 report describes an internal prototype covering 350 documents and 900 groundwater wells; validation continues.",
+      "significance": "Could reduce evidence-gathering time for remediation specialists. It is not connected to live Hanford monitoring systems.",
+      "affiliation_evidence": "The report identifies Deep Vadose Zone development and Nuclear Restoration and Revitalization funding, without assigning GEODE to Genesis. PNNL separately documents co-lead Acharya's participation in Genesis's cleanup AI roadmap team. Shared personnel and cleanup objectives do not establish project affiliation; no explicit GEODE linkage found.",
+      "evidence_urls": [
+        "https://www.pnnl.gov/publications/bringing-decades-data-hanford-sites-toughest-cleanup-questions",
+        "https://www.pnnl.gov/news",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list",
+        "https://www.pnnl.gov/people/anurag-acharya",
+        "https://www.pnnl.gov/news-media/pnnl-scientists-leverage-ai-optimize-glass-formulas-liquid-radioactive-waste"
+      ],
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "RELATED SCIENCE & SI",
+      "editorial_status": "published",
+      "review_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "category": "Data",
+      "categories": [
+        "Data",
+        "AI models"
+      ],
+      "verification_note": "PNNL article verified and publication approved December 20 as related science.",
+      "feed_published_at": "2026-12-20T22:56:51Z"
     },
     {
       "id": "amd-ornl-lux-formal-opening-2026-12-18",
