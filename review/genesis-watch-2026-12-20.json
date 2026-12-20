@@ -1,0 +1,80 @@
+{
+  "run_date": "2026-12-20",
+  "qualifying_new_findings": [],
+  "feed_additions": 0,
+  "review_additions": 0,
+  "comparison_counts": {
+    "archive": 107,
+    "review": 118
+  },
+  "review_updates": [
+    {
+      "id": "pnnl-geode-hanford-data-2026-12-17",
+      "change": "Full official source now accessible; added participant/program evidence and prototype limitations. Source-verification hold resolved; publication approval still pending.",
+      "classification": "Genesis link not confirmed",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "source_published_at": "2026-12-17",
+      "gih_added_at": "2026-12-19T12:01:03Z",
+      "evidence_urls": [
+        "https://www.pnnl.gov/publications/bringing-decades-data-hanford-sites-toughest-cleanup-questions",
+        "https://www.pnnl.gov/news",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list",
+        "https://www.pnnl.gov/people/anurag-acharya",
+        "https://www.pnnl.gov/news-media/pnnl-scientists-leverage-ai-optimize-glass-formulas-liquid-radioactive-waste"
+      ]
+    }
+  ],
+  "verified_writes": [
+    {
+      "path": "review/science-discoveries.json",
+      "commit": "341030f86b65430b8167743dbdf3265e94e87fc1",
+      "readback_verified": true,
+      "all_dates_preserved": true,
+      "count": 118
+    }
+  ],
+  "already_handled": [
+    {
+      "url": "https://inl.gov/news-release/a-new-reactor-comes-to-life-the-energy-departments-microreactor-marvel-achieves-criticality-at-inl/",
+      "classification": "confirmed Genesis",
+      "decision": "Existing MARVEL milestone; no re-add or date bump."
+    },
+    {
+      "url": "https://www.anl.gov/cels/article/argonne-at-ces-2027",
+      "classification": "confirmed Genesis",
+      "decision": "Prior comparison found reproduced DOE schedule content; no new substantive update identified."
+    },
+    {
+      "url": "https://hoodline.com/2026/12/oak-ridge-lab-debuts-lux-supercomputer-nation-s-first-genesis-mission-machine/",
+      "classification": "confirmed Genesis",
+      "decision": "Secondary reprise of recorded Lux coverage; no new qualifying scientific milestone. Conflicting secondary ceremony dating not used to overwrite official-source record."
+    }
+  ],
+  "date_verification": {
+    "top": "inl-marvel-criticality-2026-12-18",
+    "added": "2026-12-19",
+    "source": "2026-12-18",
+    "stitch": [
+      {
+        "added": "2026-11-10",
+        "source": "2026-11-04"
+      }
+    ],
+    "timezoneBoundary": "2026-12-19",
+    "legacy_missing_added_at": 33,
+    "repository_code": "News sorting and America/New_York date functions executed against current feed; separate source publication display retained.",
+    "live_dashboard": "Unverified: /api/news retrieval inaccessible.",
+    "refresh_import_dedup_end_to_end": "Not exercised. This review edit preserved all existing date fields."
+  },
+  "labels": {
+    "confirmed": "No visible label.",
+    "unconfirmed": "Review record uses exact requested label. Existing site renderer's RELATED SCIENCE & SI remains a known divergence under separate redesign instructions."
+  },
+  "coverage": "Recent official-domain searches across DOE and national laboratories, exact-date cross-checks, current archive/review comparisons and prior audit. GEODE full article and associated organizational/Genesis personnel records reviewed; personnel overlap alone not accepted as affiliation.",
+  "limitations": [
+    "Coverage not exhaustive.",
+    "No live deployment or database update verified.",
+    "AIGM Lite approval retained.",
+    "No new article alert; existing GEODE review enriched without republishing."
+  ]
+}
