@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:56:51Z",
+  "updated_at": "2026-12-21T12:04:39Z",
   "policy": "Preprints are unreviewed discovery leads, not verified Genesis projects. Confirm source, date, affiliation and relevance before approval; never publish automatically.",
   "queries": [
     "finding root causes",
@@ -12,6 +12,54 @@
     "recentering microelectronics america"
   ],
   "candidates": [
+    {
+      "id": "conductor-aqt-autonomous-calibration-2026-12-17",
+      "title": "Conductor reports automated AI-assisted calibration at Berkeley Lab’s quantum testbed",
+      "source": "Conductor Quantum",
+      "author": "Joyce Christiansen-Salameh",
+      "url": "https://blog.conductorquantum.com/p/conductor-automates-calibration-of",
+      "official_source": "https://blog.conductorquantum.com/p/conductor-automates-calibration-of",
+      "source_published_at": "2026-12-17",
+      "gih_added_at": "2026-12-21T12:04:39Z",
+      "gih_added_date": "2026-12-21",
+      "date": "2026-12-21",
+      "date_basis": "Actual first repository addition to review; America/New_York. Preserve through refresh, import, deduplication and feed promotion.",
+      "project": "Conductor calibration software; AQT IQM Garnet",
+      "participants": [
+        "Conductor Quantum",
+        "Lawrence Berkeley National Laboratory / Advanced Quantum Testbed",
+        "IQM (processor supplier)"
+      ],
+      "summary": "Conductor reports three months of nightly calibration on AQT’s 20-qubit Garnet processor, estimating more than 500 engineering hours saved.",
+      "what_changed": "December 17 technical report documents sustained operation, AI-assisted routine development and recovery from analysis failures.",
+      "significance": "Reduces repetitive experimental setup and supports scientific hardware diagnostics. Savings are the vendor’s estimate, not independently verified.",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending approval",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "group": "Labs",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models"
+      ],
+      "kind": "discovery",
+      "project_ids": [],
+      "source_method": "editorially-verified-participant-primary-source",
+      "affiliation_evidence": "AQT identifies ASCR support. A separate Berkeley Lab/NVIDIA QubiC integration report mentions alignment with Genesis goals, but does not assign Conductor’s calibration deployment to that project. Shared QubiC hardware and lab participation are insufficient. Targeted official searches, Berkeley’s partner-project list and the 297-project registry yielded no explicit linkage.",
+      "evidence_urls": [
+        "https://blog.conductorquantum.com/p/conductor-automates-calibration-of",
+        "https://aqt.lbl.gov/",
+        "https://www.lbl.gov/genesis-mission/partner-projects/",
+        "https://amcr.lbl.gov/news/berkeley-lab-and-nvidia-collaboration-accelerates-u-s-leadership-in-hybrid-quantum-classical-computing/",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "editorial_note": "Primary participant account; no independent laboratory performance benchmark verified. Do not repeat secondary coverage’s claim of four minutes for the whole single-qubit tune-up: primary source says per single-qubit.",
+      "deduplication_note": "Absent from 108 feed records and 118 review candidates; secondary reprises not added."
+    },
     {
       "gih_added_at": "2026-12-19T12:01:03Z",
       "gih_added_date": "2026-12-19",
