@@ -1,0 +1,96 @@
+{
+  "run_date": "2026-12-21",
+  "qualifying_findings": [
+    {
+      "id": "conductor-aqt-autonomous-calibration-2026-12-17",
+      "record_path": "review/science-discoveries.json",
+      "classification": "Genesis link not confirmed",
+      "editorial_status": "pending approval",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "source_published_at": "2026-12-17",
+      "gih_added_at": "2026-12-21T12:04:39Z",
+      "evidence_urls": [
+        "https://blog.conductorquantum.com/p/conductor-automates-calibration-of",
+        "https://aqt.lbl.gov/",
+        "https://www.lbl.gov/genesis-mission/partner-projects/",
+        "https://amcr.lbl.gov/news/berkeley-lab-and-nvidia-collaboration-accelerates-u-s-leadership-in-hybrid-quantum-classical-computing/",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ]
+    }
+  ],
+  "feed_additions": 0,
+  "review_additions": 1,
+  "comparison_counts": {
+    "archive": 108,
+    "review_before": 118,
+    "review_after": 119,
+    "projects": 297
+  },
+  "verified_writes": [
+    {
+      "path": "review/science-discoveries.json",
+      "commit": "4753e38b9ab900ba7cc10d2321827d087787ee04",
+      "readback_verified": true,
+      "existing_records_unchanged": true
+    }
+  ],
+  "already_handled": [
+    {
+      "id": "pnnl-geode-hanford-data-2026-12-17",
+      "decision": "User-approved item now in feed and review marked published. Original added timestamp preserved on promotion; no repeat approval request."
+    },
+    {
+      "id": "inl-marvel-criticality-2026-12-18",
+      "decision": "Existing official milestone retained; secondary recaps not re-added."
+    },
+    {
+      "id": "amd-ornl-lux-formal-opening-2026-12-18",
+      "decision": "Existing milestone retained; secondary reprises add no verified new official development."
+    },
+    {
+      "url": "https://www.energy.gov/undersecretaryforscience/articles/under-secretary-gils-letter-community-one-year",
+      "decision": "Already in feed; author-page appearance is not a new publication."
+    }
+  ],
+  "reviewed_not_selected": [
+    {
+      "url": "https://www.anl.gov/argonne-scientific-publications/pub/205059",
+      "classification": "irrelevant",
+      "decision": "Retrieved abstract describes conventional electrocatalysis and DFT; no qualifying AI/SI or project-specific Genesis connection established."
+    }
+  ],
+  "date_verification": {
+    "top": "inl-marvel-criticality-2026-12-18",
+    "added": "2026-12-19",
+    "source": "2026-12-18",
+    "stitch": [
+      {
+        "added": "2026-11-10",
+        "source": "2026-11-04"
+      }
+    ],
+    "geode": [
+      {
+        "added": "2026-12-19",
+        "added_at": "2026-12-19T12:01:03Z",
+        "source": "2026-12-17"
+      }
+    ],
+    "timezoneBoundary": "2026-12-20",
+    "legacy_missing_added_at": 33,
+    "repository_code": "Executed date functions against current feed: added-at ordering and America/New_York added-date formatting; separate source-date display retained.",
+    "live_dashboard": "Unverified; /api/news retrieval inaccessible.",
+    "refresh_import_dedup_end_to_end": "Not exercised; all existing queue records preserved unchanged. GEODE promotion retained prior timestamp."
+  },
+  "labels": {
+    "new_review": "GENESIS LINK NOT CONFIRMED",
+    "existing_renderer": "RELATED SCIENCE & SI under separate user redesign; known divergence left unchanged."
+  },
+  "coverage": "Fresh official-domain searches across DOE and national laboratories; exact-date secondary discovery; primary participant report; AQT organizational funding, Berkeley Genesis partner list, QubiC collaboration evidence and registry checks.",
+  "limitations": [
+    "Coverage not exhaustive.",
+    "Vendor performance estimates not independently validated.",
+    "Repository write verified; no live-site or database write claimed.",
+    "AIGM Lite approval retained."
+  ]
+}
