@@ -1,0 +1,86 @@
+{
+  "run_date": "2026-12-21",
+  "feed_additions": 0,
+  "review_additions": 2,
+  "archive_count": 108,
+  "findings": [
+    {
+      "gih_added_date": "2026-12-21",
+      "date": "2026-12-21",
+      "date_basis": "First repository editorial review entry; original publication date retained separately. Public feed date assigned only if approved.",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "Genesis-related",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "RELATED SCIENCE & SI",
+      "editorial_status": "held for review",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "decision": "Review",
+      "source_published_at": "2026-12-18",
+      "deduplication_note": "No matching title or topic in the current 108-record archive or accessible recent Google discovery review records; full private queue not verified.",
+      "group": "Universities",
+      "id": "lightcone-astra-v01-2026-12-18",
+      "title": "ASTRA v0.1: An Open Substrate for AI-Assisted Science",
+      "source": "Lightcone Research",
+      "url": "https://www.lightconeresearch.org/blog/astra-v0-1",
+      "official_source": "https://www.lightconeresearch.org/blog/astra-v0-1",
+      "category": "Data",
+      "categories": [
+        "Data",
+        "Infrastructure",
+        "AI models"
+      ],
+      "summary": "Lightcone Research released the first stable version of ASTRA, an openly licensed specification for connecting computational findings with their underlying code, data and analytical decisions. The project, stewarded through UC Berkeley and CNRS, demonstrates an audit trail reconstructed for an AI-assisted astronomical discovery.",
+      "affiliation_evidence": "The primary release and UC Berkeley announcement do not establish Genesis funding or formal adoption; the standard is relevant to scientific data provenance and interoperability.",
+      "evidence_urls": [
+        "https://www.lightconeresearch.org/blog/astra-v0-1",
+        "https://bids.berkeley.edu/news/announcing-release-astra-v01-lightcone-research",
+        "https://github.com/astra-project/astra-spec"
+      ],
+      "editorial_note": "Potential relevance to scientific research provenance and reproducibility, not evidence of American Science Cloud adoption."
+    },
+    {
+      "gih_added_date": "2026-12-21",
+      "date": "2026-12-21",
+      "date_basis": "First repository editorial review entry; original publication date retained separately. Public feed date assigned only if approved.",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "Genesis-related",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "RELATED SCIENCE & SI",
+      "editorial_status": "held for review",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "decision": "Review",
+      "source_published_at": "2026-12-18",
+      "deduplication_note": "No matching title or topic in the current 108-record archive or accessible recent Google discovery review records; full private queue not verified.",
+      "group": "Industry",
+      "id": "openai-human-oversight-agent-research-2026-12-18",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "official_source": "https://openai.com/index/human-oversight-of-ai-research/",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "Data"
+      ],
+      "summary": "OpenAI reports that Codex research-design decisions increased sixteenfold from April to November 2026 in its internal workflows. In a survey of 94 researchers, respondents attempting questions about their most consequential agent decisions answered 51 percent correctly, versus a 33 percent random baseline. These internal findings highlight oversight challenges but do not measure performance among DOE researchers.",
+      "affiliation_evidence": "OpenAI separately commits Codex access to approximately 2,000 Genesis researchers; the oversight study itself is internal and not identified as a Genesis project.",
+      "evidence_urls": [
+        "https://openai.com/index/human-oversight-of-ai-research/",
+        "https://openai.com/index/advancing-the-next-era-of-national-science/"
+      ],
+      "editorial_note": "Relevant to scientific accountability and agent oversight; avoid generalizing internal results to Genesis research."
+    }
+  ],
+  "limitations": [
+    "Screened 108 repository archive items and accessible recent Google discovery review records; full private review queue not independently verified.",
+    "No new confirmed Genesis milestone met the publication threshold. Related items held for editorial approval, not published."
+  ]
+}
