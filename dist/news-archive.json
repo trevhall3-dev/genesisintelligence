@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T11:02:11Z",
-  "count": 110,
+  "updated_at": "2026-12-22T12:08:18Z",
+  "count": 112,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,98 @@
     }
   ],
   "items": [
+    {
+      "gih_added_at": "2026-12-22T12:08:18Z",
+      "gih_added_date": "2026-12-22",
+      "date": "2026-12-22",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve on refresh, import, deduplication and promotion. Source publication date retained separately.",
+      "source_published_at": "2026-12-21",
+      "group": "Labs",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-22T12:08:18Z",
+      "id": "alcf-science-year-review-2026-12-21",
+      "title": "ALCF supercomputers power scientific breakthroughs in 2026",
+      "source": "Argonne Leadership Computing Facility",
+      "url": "https://www.alcf.anl.gov/news/alcf-supercomputers-power-scientific-breakthroughs-2026",
+      "official_source": "https://www.alcf.anl.gov/news/alcf-supercomputers-power-scientific-breakthroughs-2026",
+      "project": "ALCF Inference Service; APS–ALCF integration; DIII-D–ALCF collaboration / American Science Cloud",
+      "project_ids": [],
+      "participants": [
+        "Argonne National Laboratory / ALCF and APS",
+        "DIII-D National Fusion Facility",
+        "ALCF research community"
+      ],
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Data"
+      ],
+      "summary": "ALCF’s year-end review connects inference infrastructure, experimental workflows and AI-enabled research across its computing portfolio.",
+      "what_changed": "New cross-project retrospective, not a new award or newly completed milestone.",
+      "significance": "Shows how integrated computing supports experimental feedback and scientific AI.",
+      "affiliation_evidence": "The review explicitly connects the Inference Service, APS–ALCF integration and DIII-D collaboration to Genesis and American Science Cloud. ALCF’s mission page and original collaboration reports corroborate these connections; this does not classify every featured study as Genesis.",
+      "evidence_urls": [
+        "https://www.alcf.anl.gov/news/alcf-supercomputers-power-scientific-breakthroughs-2026",
+        "https://www.alcf.anl.gov/genesis-mission",
+        "https://www.alcf.anl.gov/news/data-analysis-speed-light-source-experiments",
+        "https://www.alcf.anl.gov/news/using-ai-and-supercomputers-streamline-fusion-experiments"
+      ],
+      "deduplication_note": "Distinct year-end synthesis; retained alongside individual project reports and existing Tara/Minerva coverage."
+    },
+    {
+      "gih_added_at": "2026-12-22T12:08:18Z",
+      "gih_added_date": "2026-12-22",
+      "date": "2026-12-22",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve on refresh, import, deduplication and promotion. Source publication date retained separately.",
+      "source_published_at": "2026-12-21",
+      "group": "Labs",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-22T12:08:18Z",
+      "id": "bnl-top-achievements-genesis-grid-2026-12-21",
+      "title": "Brookhaven Lab's Top 10 Achievements of 2026",
+      "source": "Brookhaven National Laboratory",
+      "url": "https://www.bnl.gov/newsroom/news.php?a=123342",
+      "official_source": "https://www.bnl.gov/newsroom/news.php?a=123342",
+      "project": "GridFM 2.0; broader laboratory year-end retrospective",
+      "project_ids": [
+        "genesis-b7df38817da4ca196ab0"
+      ],
+      "participants": [
+        "Brookhaven National Laboratory",
+        "GridFM collaboration",
+        "PPPL, DIII-D and Great Sky (separate chip research)"
+      ],
+      "category": "National challenges",
+      "categories": [
+        "National challenges",
+        "AI models"
+      ],
+      "summary": "Brookhaven includes Genesis GridFM 2.0 and fusion-plasma AI chips among its selected annual achievements.",
+      "what_changed": "New laboratory-wide retrospective; the grid award and chip demonstration were announced earlier.",
+      "significance": "Places grid modeling and AI hardware in the laboratory’s broader scientific portfolio.",
+      "affiliation_evidence": "The retrospective explicitly identifies GridFM 2.0 as Genesis; the original September 1 project announcement independently confirms that affiliation. This evidence does not establish Genesis affiliation for the separate chip work or all ten achievements.",
+      "evidence_urls": [
+        "https://www.bnl.gov/newsroom/news.php?a=123342",
+        "https://www.bnl.gov/newsroom/news.php?a=123136",
+        "https://www.bnl.gov/newsroom/news.php?a=123222."
+      ],
+      "deduplication_note": "Distinct laboratory editorial selection, not substantially identical to existing DOE GridFM or Stony Brook reporting. No new 2027 chip milestone claimed."
+    },
     {
       "date": "2026-12-22",
       "gih_added_date": "2026-12-22",
