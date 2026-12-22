@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T17:58:41.549729+00:00",
-  "count": 108,
+  "updated_at": "2026-12-22T11:02:11Z",
+  "count": 110,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,94 @@
     }
   ],
   "items": [
+    {
+      "date": "2026-12-22",
+      "gih_added_date": "2026-12-22",
+      "gih_added_at": "2026-12-22T11:02:11Z",
+      "date_basis": "First repository addition; America/New_York. Source date retained separately.",
+      "source_published_at": "2026-12-21",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-22T11:02:11Z",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "id": "pnnl-acmas-autonomous-instrument-control-2026-12-21",
+      "title": "The Linchpin: How PNNL Researchers Connected Autonomous Agents to Exquisitely Complex Scientific Instruments",
+      "source": "Pacific Northwest National Laboratory",
+      "author": "Karyn Hede",
+      "group": "Labs",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "National challenges"
+      ],
+      "url": "https://www.pnnl.gov/news-media/linchpin-how-pnnl-researchers-connected-autonomous-agents-exquisitely-complex-scientific",
+      "official_source": "https://www.pnnl.gov/news-media/linchpin-how-pnnl-researchers-connected-autonomous-agents-exquisitely-complex-scientific",
+      "original_url": "https://www.pnnl.gov/news-media/linchpin-how-pnnl-researchers-connected-autonomous-agents-exquisitely-complex-scientific",
+      "project": "Autonomous Characterization of Materials Across Scales (ACMAS)",
+      "project_ids": [],
+      "participants": [
+        "Pacific Northwest National Laboratory",
+        "Sandia National Laboratories"
+      ],
+      "summary": "PNNL reports that its Genesis-funded ACMAS team demonstrated autonomous operation of a scanning electron microscope. An earlier PNNL-funded atom-probe proof of concept completed an analysis campaign estimated to require months of manual work in under 24 hours; that precursor informed the Genesis controller. Work continues on verification of instrument actions and extension to additional platforms.",
+      "what_changed": "New laboratory account of demonstrated microscope control and the technical precursor to ACMAS.",
+      "significance": "Supports integration of legacy scientific equipment into autonomous research workflows.",
+      "affiliation_evidence": "PNNL explicitly identifies ACMAS as funded by DOE Genesis Mission and attributes the scanning electron microscope demonstration to the team; the earlier atom-probe demonstration began as a separately funded PNNL effort.",
+      "evidence_urls": [
+        "https://www.pnnl.gov/news-media/linchpin-how-pnnl-researchers-connected-autonomous-agents-exquisitely-complex-scientific"
+      ],
+      "deduplication_note": "Distinct from the December 17 EMSL autonomous platform overview; Newswise republication excluded."
+    },
+    {
+      "date": "2026-12-22",
+      "gih_added_date": "2026-12-22",
+      "gih_added_at": "2026-12-22T11:02:11Z",
+      "date_basis": "First repository addition; America/New_York. Source date retained separately.",
+      "source_published_at": "2026-12-21",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-22T11:02:11Z",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "id": "georgia-tech-genesis-proposal-coordination-2026-12-21",
+      "title": "Behind Georgia Tech's Genesis Mission Effort",
+      "source": "Georgia Tech Research News Center",
+      "group": "Universities",
+      "category": "Partnerships",
+      "categories": [
+        "Partnerships",
+        "National challenges"
+      ],
+      "url": "https://news.research.gatech.edu/2026/12/21/behind-georgia-techs-genesis-mission-effort",
+      "official_source": "https://news.research.gatech.edu/2026/12/21/behind-georgia-techs-genesis-mission-effort",
+      "original_url": "https://news.research.gatech.edu/2026/12/21/behind-georgia-techs-genesis-mission-effort",
+      "project": "Georgia Tech Genesis proposal coordination",
+      "project_ids": [
+        "genesis-db97932667b4c02280a3",
+        "genesis-a7fffc13d95548e19519"
+      ],
+      "participants": [
+        "Georgia Institute of Technology"
+      ],
+      "summary": "Georgia Tech describes its internal selection process for the March Genesis solicitation: 184 notices of intent, 120 preliminary proposals and 240 reviews, with the review and selection process completed in just over two weeks. The institute reports that its researchers were selected to lead two projects and contribute to five others. This is newly reported implementation context, not a new award announcement.",
+      "what_changed": "December 21 interview provides quantitative evidence of university proposal coordination and selection workload.",
+      "significance": "Documents institutional processes for responding to accelerated Genesis solicitation timelines.",
+      "affiliation_evidence": "Georgia Tech's official article explicitly describes the DOE Genesis solicitation and resulting project participation; the two lead projects appear in the project registry.",
+      "evidence_urls": [
+        "https://news.research.gatech.edu/2026/12/21/behind-georgia-techs-genesis-mission-effort"
+      ],
+      "deduplication_note": "Distinct from previously announced awards; focuses on original administrative reporting."
+    },
     {
       "gih_added_at": "2026-12-19T12:01:03Z",
       "gih_added_date": "2026-12-19",
