@@ -1,0 +1,168 @@
+{
+  "run_date": "2026-12-22",
+  "timezone": "America/New_York",
+  "qualifying_findings": [
+    {
+      "id": "alcf-science-year-review-2026-12-21",
+      "record_path": "dist/news-archive.json",
+      "classification": "confirmed Genesis",
+      "editorial_status": "approved",
+      "suggested_visible_label": "",
+      "source_published_at": "2026-12-21",
+      "gih_added_at": "2026-12-22T12:08:18Z",
+      "evidence_urls": [
+        "https://www.alcf.anl.gov/news/alcf-supercomputers-power-scientific-breakthroughs-2026",
+        "https://www.alcf.anl.gov/genesis-mission",
+        "https://www.alcf.anl.gov/news/data-analysis-speed-light-source-experiments",
+        "https://www.alcf.anl.gov/news/using-ai-and-supercomputers-streamline-fusion-experiments"
+      ]
+    },
+    {
+      "id": "bnl-top-achievements-genesis-grid-2026-12-21",
+      "record_path": "dist/news-archive.json",
+      "classification": "confirmed Genesis",
+      "editorial_status": "approved",
+      "suggested_visible_label": "",
+      "source_published_at": "2026-12-21",
+      "gih_added_at": "2026-12-22T12:08:18Z",
+      "evidence_urls": [
+        "https://www.bnl.gov/newsroom/news.php?a=123342",
+        "https://www.bnl.gov/newsroom/news.php?a=123136",
+        "https://www.bnl.gov/newsroom/news.php?a=123222."
+      ]
+    },
+    {
+      "id": "anl-fabrica-agentic-translation-2026-12-21",
+      "record_path": "review/science-discoveries.json",
+      "classification": "Genesis link not confirmed",
+      "editorial_status": "pending approval",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "source_published_at": "2026-12-21",
+      "gih_added_at": "2026-12-22T12:08:31Z",
+      "evidence_urls": [
+        "https://www.alcf.anl.gov/news/argonne-collaboration-earns-distinguished-paper-recognition-sc26-agenticai4hpc-workshop",
+        "https://arxiv.org/html/2608.25124v1",
+        "https://www.anl.gov/genesis-mission/projects/ai4hpc-an-iterative-framework-for-aiassisted-scientific-software-development-and-optimization",
+        "https://thelechen.github.io/news/",
+        "https://www.alcf.anl.gov/genesis-mission"
+      ]
+    }
+  ],
+  "feed_additions": 2,
+  "review_additions": 1,
+  "comparison_counts": {
+    "archive_before": 110,
+    "archive_after": 112,
+    "review_before": 119,
+    "review_after": 120,
+    "projects": 297
+  },
+  "verified_writes": [
+    {
+      "path": "dist/news-archive.json",
+      "commit": "efd8832250e3d43f4f2c193d11322573b33b257d",
+      "readback_verified": true,
+      "existing_records_unchanged": true
+    },
+    {
+      "path": "review/science-discoveries.json",
+      "commit": "b22610668206f8869694c0803fe961ab8e933be4",
+      "readback_verified": true,
+      "existing_records_unchanged": true
+    }
+  ],
+  "already_handled": [
+    {
+      "id": "pnnl-acmas-autonomous-instrument-control-2026-12-21",
+      "decision": "Already in feed from earlier scan; official source independently checked. No repeat addition."
+    },
+    {
+      "id": "georgia-tech-genesis-proposal-coordination-2026-12-21",
+      "decision": "Already in current repository; retained unchanged."
+    },
+    {
+      "id": "pnnl-geode-hanford-data-2026-12-17",
+      "decision": "Approved publication and original first-added timestamp retained; no new approval requested."
+    },
+    {
+      "title": "Sandia AIGM Lite",
+      "decision": "Existing editorial approval preserved; no repeat request."
+    }
+  ],
+  "reviewed_not_selected": [
+    {
+      "url": "https://www.ornl.gov/news/eight-decades-of-discovery-how-physics-helped-shape-oak-ridge-national-laboratory/",
+      "classification": "irrelevant",
+      "decision": "Historical physics retrospective without a new qualifying Genesis or material AI/SI development identified."
+    },
+    {
+      "url": "https://jobs.ornl.gov/job/Oak-Ridge-Postdoc-AI-Assisted-Multimodal-Neutron-Characterization-of-Irradiated-Structural-Materials-TN-37830/1460299600/",
+      "classification": "irrelevant",
+      "decision": "Recruitment listing, not a material research or project announcement."
+    },
+    {
+      "url": "https://www.pppl.gov/news/2026/research-liquid-metal-walls-fusion-systems-wins-2026-kaul-foundation-prize",
+      "classification": "irrelevant",
+      "decision": "Conventional fusion research recognition; no qualifying AI/SI or project-specific Genesis connection established."
+    }
+  ],
+  "editorial_decisions": {
+    "retrospectives": "Retained as distinct official editorial syntheses, not suppressed for covering existing topics. Records clearly state no new award/milestone; Genesis attribution limited to documented named projects.",
+    "fabrica": "Official lab report and full paper checked. Confirmed AI4HPC overlap examined; shared personnel, topic and facility are insufficient. Conference abstract has differing evaluation counts; December report and matching full-paper counts retained separately from older abstract."
+  },
+  "date_verification": {
+    "top": [
+      {
+        "id": "alcf-science-year-review-2026-12-21",
+        "added_at": "2026-12-22T12:08:18Z",
+        "added": "2026-12-22",
+        "source": "2026-12-21"
+      },
+      {
+        "id": "bnl-top-achievements-genesis-grid-2026-12-21",
+        "added_at": "2026-12-22T12:08:18Z",
+        "added": "2026-12-22",
+        "source": "2026-12-21"
+      },
+      {
+        "id": "pnnl-acmas-autonomous-instrument-control-2026-12-21",
+        "added_at": "2026-12-22T11:02:11Z",
+        "added": "2026-12-22",
+        "source": "2026-12-21"
+      },
+      {
+        "id": "georgia-tech-genesis-proposal-coordination-2026-12-21",
+        "added_at": "2026-12-22T11:02:11Z",
+        "added": "2026-12-22",
+        "source": "2026-12-21"
+      }
+    ],
+    "stitch": [
+      {
+        "id": "llnl-stitch-maggie-atmospheric-emulators-2026-11-04",
+        "added_at": "2026-11-10T13:37:21Z",
+        "added": "2026-11-10",
+        "source": "2026-11-04"
+      }
+    ],
+    "timezoneBoundary": "2026-12-21",
+    "legacy_missing_added_at": 33,
+    "existing_feed_records_unchanged": true,
+    "existing_review_records_unchanged": true,
+    "repository_code": "Executed current newsAddedDate/newsDate helpers and descending timestamp comparator. America/New_York boundary and provenance fields checked. Renderer distinguishes Added to Genesis Intel from Published.",
+    "live_dashboard": "Unverified: https://genesisintelhub.com/api/news inaccessible.",
+    "refresh_import_dedup_end_to_end": "Not exercised; prior records preserved byte-equivalent as JSON objects. Legacy missing timestamps remain unresolved, not fabricated."
+  },
+  "labels": {
+    "new_review": "GENESIS LINK NOT CONFIRMED",
+    "confirmed": "",
+    "existing_renderer": "RELATED SCIENCE & SI under separate approved redesign; differs from exact label requested for new unconfirmed records. Existing renderer unchanged."
+  },
+  "coverage": "Official DOE and national-laboratory freshness searches, primary article retrieval, project records and registry comparison, full-paper affiliation check, prior daily audit and existing repository comparison.",
+  "limitations": [
+    "Search coverage is not exhaustive.",
+    "Repository writes verified; live deployment and database writes not verified.",
+    "33 legacy feed records lack added-at timestamps.",
+    "Source publication dates remain distinct from first repository addition."
+  ]
+}
