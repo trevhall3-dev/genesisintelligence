@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T00:43:40.264468+00:00",
-  "count": 112,
+  "updated_at": "2026-12-23T10:58:08Z",
+  "count": 115,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,139 @@
     }
   ],
   "items": [
+    {
+      "gih_added_at": "2026-12-23T10:58:08Z",
+      "gih_added_date": "2026-12-23",
+      "date": "2026-12-23",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve on refresh, import, deduplication and promotion. Source publication or update date retained separately.",
+      "source_published_at": "2026-12-22",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-23T10:58:08Z",
+      "project_ids": [],
+      "group": "DOE",
+      "id": "doe-materials-challenge-update-2026-12-22",
+      "title": "Designing Materials with Predictable Functionality",
+      "source": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/designing-materials-predictable-functionality",
+      "project": "MALA; URSA; agentic fuel-cell catalyst synthesis",
+      "participants": [
+        "Sandia National Laboratories",
+        "CASUS",
+        "Los Alamos National Laboratory",
+        "National Laboratory of the Rockies",
+        "Washington University in St. Louis",
+        "Georgia Tech"
+      ],
+      "category": "National challenges",
+      "categories": [
+        "National challenges",
+        "AI models",
+        "Infrastructure"
+      ],
+      "summary": "DOE's December 22 challenge-page update identifies the established MALA materials-modeling framework for future inclusion in the Genesis platform and reports that Los Alamos's URSA scientific agent has already been adapted to the platform. It also describes a Genesis awardee's goal of increasing fuel-cell catalyst current density reproducibly by 30% over nine months.",
+      "what_changed": "Dated official challenge-page update, not a new award or a claim that the catalyst target has been reached.",
+      "significance": "Clarifies planned and reported platform integration of scientific software and a measurable project target.",
+      "affiliation_evidence": "DOE distinguishes aligned lab actions from RFA awardees; it explicitly states planned MALA inclusion and reported URSA adaptation. The source date is the page's last-updated date, not original publication.",
+      "deduplication_note": "No matching URL, title or named capability in the 112-record archive.",
+      "official_source": "https://www.energy.gov/undersecretaryforscience/genesis-mission/designing-materials-predictable-functionality",
+      "evidence_urls": [
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/designing-materials-predictable-functionality"
+      ]
+    },
+    {
+      "gih_added_at": "2026-12-23T10:58:08Z",
+      "gih_added_date": "2026-12-23",
+      "date": "2026-12-23",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve on refresh, import, deduplication and promotion. Source publication or update date retained separately.",
+      "source_published_at": "2026-12-22",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-23T10:58:08Z",
+      "project_ids": [],
+      "group": "DOE",
+      "id": "doe-critical-minerals-challenge-update-2026-12-22",
+      "title": "Securing America’s Critical Minerals Supply",
+      "source": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/securing-americas-critical-minerals-supply",
+      "project": "GeoFinderAI; aligned lab actions FORESIGHT, biomolecule capture and selective precipitation",
+      "participants": [
+        "Idaho National Laboratory",
+        "Boise State University",
+        "University of Idaho",
+        "Mississippi State University",
+        "Brookhaven National Laboratory",
+        "Pacific Northwest National Laboratory"
+      ],
+      "category": "National challenges",
+      "categories": [
+        "National challenges",
+        "AI models",
+        "Data"
+      ],
+      "summary": "DOE's December 22 challenge-page update describes a Genesis-funded GeoFinderAI framework combining multiple geological and chemical data sources to guide mineral exploration, with demonstrations planned in Idaho. The page separately highlights aligned lab work on supply-chain analysis, rare-earth-binding biomolecules and automated mineral recovery.",
+      "what_changed": "Dated official challenge-page update documenting project scope and planned demonstrations, not a new award or completed field trial.",
+      "significance": "Provides concrete research directions for domestic critical mineral exploration and recovery.",
+      "affiliation_evidence": "DOE lists GeoFinderAI under Genesis RFA awardees and labels the other examples aligned national-lab actions, not necessarily RFA-funded. Source date is page last-updated date.",
+      "deduplication_note": "No matching URL, title or named GeoFinderAI capability in the 112-record archive.",
+      "official_source": "https://www.energy.gov/undersecretaryforscience/genesis-mission/securing-americas-critical-minerals-supply",
+      "evidence_urls": [
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/securing-americas-critical-minerals-supply"
+      ]
+    },
+    {
+      "gih_added_at": "2026-12-23T10:58:08Z",
+      "gih_added_date": "2026-12-23",
+      "date": "2026-12-23",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve on refresh, import, deduplication and promotion. Source publication or update date retained separately.",
+      "source_published_at": "2026-12-22",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-23T10:58:08Z",
+      "project_ids": [],
+      "group": "Labs",
+      "id": "argonne-genesis-trust-fabric-2026-12-22",
+      "title": "Building trust in SI-Driven science: Keynote examines the Genesis Mission",
+      "source": "Argonne National Laboratory",
+      "url": "https://www.anl.gov/mcs/article/building-trust-in-sidriven-science-keynote-examines-the-genesis-mission",
+      "project": "Genesis scientific verification and accountability",
+      "participants": [
+        "Argonne National Laboratory",
+        "IEEE Women in Engineering International Leadership Summit"
+      ],
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "Data"
+      ],
+      "summary": "Argonne reports on Amal Gueroudji's September 2026 IEEE keynote addressing Genesis scientific verification. She advocates checking AI-generated conclusions against their evidence throughout research workflows rather than relying on provenance checks alone.",
+      "what_changed": "New December 22 reporting of a September keynote; not a newly deployed verification system.",
+      "significance": "Identifies evidence validation and uncertainty assessment as important considerations for trustworthy scientific agents.",
+      "affiliation_evidence": "The original Argonne article explicitly addresses DOE Genesis Mission; no specific Genesis-funded verification project or implementation is claimed.",
+      "deduplication_note": "No matching URL, title or speaker in the 112-record archive.",
+      "official_source": "https://www.anl.gov/mcs/article/building-trust-in-sidriven-science-keynote-examines-the-genesis-mission",
+      "evidence_urls": [
+        "https://www.anl.gov/mcs/article/building-trust-in-sidriven-science-keynote-examines-the-genesis-mission"
+      ]
+    },
     {
       "gih_added_at": "2026-12-22T12:08:18Z",
       "gih_added_date": "2026-12-22",
