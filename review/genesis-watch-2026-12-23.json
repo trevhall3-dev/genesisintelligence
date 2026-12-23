@@ -1,0 +1,120 @@
+{
+  "run_date": "2026-12-23",
+  "qualifying_findings": [
+    {
+      "id": "anl-fedqueue-cross-facility-training-2026-12-22",
+      "title": "Reducing queue delays across high-performance computing facilities",
+      "source": "Argonne National Laboratory",
+      "author": "Gail Pieper",
+      "url": "https://www.anl.gov/mcs/article/reducing-queue-delays-across-highperformance-computing-facilities",
+      "official_source": "https://www.anl.gov/mcs/article/reducing-queue-delays-across-highperformance-computing-facilities",
+      "source_published_at": "2026-12-22",
+      "gih_added_at": "2026-12-23T12:01:27Z",
+      "gih_added_date": "2026-12-23",
+      "date": "2026-12-23",
+      "date_basis": "Actual first repository addition to review; America/New_York. Preserve on refresh, import, deduplication and promotion.",
+      "project": "FedQueue; APPFL-based cross-facility training",
+      "participants": [
+        "Argonne National Laboratory: Yijiang Li, Zilinghan Li, Krishnan Raghavan, Ravi Madduri, Kibaek Kim",
+        "ALCF (Aurora and Polaris), OLCF (Frontier), NERSC (Perlmutter)"
+      ],
+      "summary": "Argonne reports a scheduler-aware approach to federated AI training across four supercomputers.",
+      "what_changed": "New December 22 laboratory account of previously published ICML research. Reports approximately 20% better global test loss and, separately, up to 60% less time to target accuracy in controlled queue simulations.",
+      "significance": "Could make collaborative scientific model training more efficient without centralizing source datasets. Simulated time savings are not a measured 60% production speedup.",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending approval",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "group": "Labs",
+      "kind": "discovery",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "Infrastructure"
+      ],
+      "project_ids": [],
+      "source_method": "editorially-verified-primary-source",
+      "affiliation_evidence": "FedQueue's paper documents implementation in APPFL. APPFL documentation lists an American Science Cloud paper, and conference search results describe a proposed AmSC integration; an author also associates FedQueue with Genesis. However, the primary AmSC full text was inaccessible and its conference page returned an older placeholder. The official FedQueue report does not assign this study to Genesis. Retained as a plausible documented lead, not a verified project affiliation; shared personnel and HPC facilities are insufficient.",
+      "evidence_urls": [
+        "https://www.anl.gov/mcs/article/reducing-queue-delays-across-highperformance-computing-facilities",
+        "https://proceedings.mlr.press/v306/li26ae.html",
+        "https://arxiv.org/html/2605.02125v1",
+        "https://appfl.ai/en/stable/publication/index.html",
+        "https://www.escience-conference.org/2026/invited",
+        "https://arxiv.org/abs/2609.02238"
+      ],
+      "editorial_note": "Use December report and final proceedings for the 60% simulated-time result; older arXiv v1 reports about 34%. Do not merge versions. No new award or production AmSC deployment claimed.",
+      "deduplication_note": "Absent from 115 feed records and 122 review candidates; distinct official account of earlier paper."
+    }
+  ],
+  "feed_additions": 0,
+  "review_additions": 1,
+  "comparison_counts": {
+    "feed": 115,
+    "review_before": 122,
+    "review_after": 123,
+    "projects": 297
+  },
+  "verified_writes": [
+    {
+      "path": "review/science-discoveries.json",
+      "commit": "0f11ba15bd657ac2090ffd31f13062e955dd7380",
+      "readback_verified": true
+    }
+  ],
+  "already_handled": [
+    "doe-critical-minerals-challenge-update-2026-12-22",
+    "doe-materials-challenge-update-2026-12-22",
+    "argonne-genesis-trust-fabric-2026-12-22",
+    "pnnl-acmas-autonomous-instrument-control-2026-12-21",
+    "anl-fabrica-agentic-translation-2026-12-21"
+  ],
+  "reviewed_not_selected": [
+    {
+      "url": "https://www.ornl.gov/news/rapid-automated-cooling-system-speeds-neutron-experiments/",
+      "classification": "irrelevant",
+      "decision": "December 16 engineering automation/BES-SBIR report resurfaced December 22; no AI/SI research or specific Genesis connection established."
+    },
+    {
+      "url": "https://science.osti.gov/funding-opportunities",
+      "classification": "irrelevant",
+      "decision": "General Early Career Research Program call, not a specific Genesis or material AI research result."
+    }
+  ],
+  "date_verification": {
+    "review_readback_verified": true,
+    "existing_queue_records_unchanged": true,
+    "new_item": {
+      "added_at": "2026-12-23T12:01:27Z",
+      "added": "2026-12-23",
+      "source": "2026-12-22"
+    },
+    "top": "doe-critical-minerals-challenge-update-2026-12-22",
+    "timezone_boundary": "2026-12-22",
+    "stitch": [
+      {
+        "added": "2026-11-10",
+        "source": "2026-11-04"
+      }
+    ],
+    "legacy_missing_added_at": 33,
+    "repository_code": "Current date helpers executed with current records. Main feed comparator sorts by added timestamp; America/New_York formatting and separate Published display confirmed in code.",
+    "live_dashboard": "Unverified; /api/news inaccessible.",
+    "refresh_import_dedup_end_to_end": "Not exercised. Existing review records unchanged; no news archive edits or timestamp bumps."
+  },
+  "source_limitations": [
+    "DOE materials search index dated December 22 while direct retrieval returned cached November 16 version. Existing December 23 repository entry retained; no duplicate or date overwrite.",
+    "AmSC paper and conference retrieval inconsistent; FedQueue retained pending affiliation verification.",
+    "Search coverage not exhaustive."
+  ],
+  "labels": {
+    "new_review": "GENESIS LINK NOT CONFIRMED",
+    "existing_renderer": "RELATED SCIENCE & SI under separately approved redesign; known divergence, unchanged."
+  },
+  "approval_preservation": "AIGM Lite approval preserved; no re-request.",
+  "coverage": "Fresh official-domain searches across DOE and national laboratories; detailed Argonne report and final proceedings verification, APPFL documentation, possible AmSC project connection, 297-project registry and existing feed/review comparison.",
+  "publication_status": "Only approval queue and audit written. No live-site or database update claimed."
+}
