@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T11:30:19.060352+00:00",
-  "count": 115,
+  "updated_at": "2026-12-23T15:44:50.704Z",
+  "count": 116,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,29 @@
     }
   ],
   "items": [
+    {
+      "id": "weekly-genesis-intelligence-issue-007-2026-12-20",
+      "title": "Weekly Genesis Intelligence Briefing — Issue 007 (December 14–20, 2026)",
+      "summary": "Inside the Genesis Laboratories. Berkeley Lab tests more than 1,000 samples, Brookhaven retrieves experimental records, Oak Ridge opens Lux and Idaho reaches a MARVEL milestone.",
+      "source": "Genesis Intel",
+      "url": "https://genesisintelhub.com/briefings/2026-12-20.html",
+      "source_published_at": "2026-12-23",
+      "gih_added_at": "2026-12-23T15:44:50.704Z",
+      "gih_added_date": "2026-12-23",
+      "date": "2026-12-23",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "kind": "weekly-briefing",
+      "source_method": "editorial-synthesis-of-linked-original-sources",
+      "classification": "Independent editorial briefing",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "briefing_issue": "007",
+      "briefing_period": "December 14–20, 2026",
+      "briefing_teaser": "Inside the Genesis Laboratories. Berkeley Lab tests more than 1,000 samples, Brookhaven retrieves experimental records, Oak Ridge opens Lux and Idaho reaches a MARVEL milestone.",
+      "briefing_path": "/briefings/2026-12-20"
+    },
     {
       "gih_added_at": "2026-12-23T10:58:08Z",
       "gih_added_date": "2026-12-23",
