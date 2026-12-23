@@ -1,0 +1,86 @@
+{
+  "run_date": "2026-12-23",
+  "feed_additions": 3,
+  "review_additions": 2,
+  "archive_count": 115,
+  "archive_commit": "ebbc4f4e45c3f509b0eccf49b97b3dc72f2d189f",
+  "findings": [
+    {
+      "gih_added_date": "2026-12-23",
+      "date": "2026-12-23",
+      "date_basis": "First repository editorial review entry; original publication date retained separately. Public feed date assigned only if approved.",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "Genesis-related",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "RELATED SCIENCE & SI",
+      "editorial_status": "held for review",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "decision": "Review",
+      "deduplication_note": "No matching title or topic in the pre-run 112-item archive or accessible recent Google discovery review records. Full private queue not verified.",
+      "group": "Industry",
+      "id": "openai-gpt-ada-physics-2026-12-21",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "OpenAI",
+      "source_published_at": "2026-12-21",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "National challenges"
+      ],
+      "summary": "OpenAI describes two physics preprints in which researchers used GPT-Ada to develop a simpler accelerating-universe model in M-theory and a proof of principle for real-time lattice formulations of the Standard Model. The work is preliminary and does not constitute experimental validation or a completed full Standard Model simulation.",
+      "affiliation_evidence": "OpenAI separately supports Genesis, but this announcement identifies the Voyager program and does not identify either study as Genesis-funded or part of a Genesis collaboration.",
+      "editorial_note": "Relevant to the national challenge of unifying physics from quarks to the cosmos; do not infer formal project affiliation.",
+      "official_source": "https://openai.com/index/gpt-ada-physics/",
+      "evidence_urls": [
+        "https://openai.com/index/gpt-ada-physics/",
+        "https://openai.com/index/advancing-the-next-era-of-national-science/"
+      ]
+    },
+    {
+      "gih_added_date": "2026-12-23",
+      "date": "2026-12-23",
+      "date_basis": "First repository editorial review entry; original publication date retained separately. Public feed date assigned only if approved.",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "Genesis-related",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "RELATED SCIENCE & SI",
+      "editorial_status": "held for review",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "decision": "Review",
+      "deduplication_note": "No matching title or topic in the pre-run 112-item archive or accessible recent Google discovery review records. Full private queue not verified.",
+      "group": "Labs",
+      "id": "argonne-fedqueue-2026-12-22",
+      "title": "Reducing queue delays across high-performance computing facilities",
+      "source": "Argonne National Laboratory",
+      "source_published_at": "2026-12-22",
+      "url": "https://www.anl.gov/mcs/article/reducing-queue-delays-across-highperformance-computing-facilities",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "Data"
+      ],
+      "summary": "Argonne reports FedQUEUE, a method for coordinating federated AI training across four DOE supercomputers despite variable scheduling delays and without exchanging local datasets. Researchers report a 20% improvement in global test loss over baselines and a 60% time reduction in controlled simulations, not a demonstrated production-wide speedup.",
+      "affiliation_evidence": "The article identifies DOE user facilities but does not identify Genesis funding, deployment or formal adoption.",
+      "editorial_note": "Potential relevance to distributed scientific model training; no claim of American Science Cloud integration.",
+      "official_source": "https://www.anl.gov/mcs/article/reducing-queue-delays-across-highperformance-computing-facilities",
+      "evidence_urls": [
+        "https://www.anl.gov/mcs/article/reducing-queue-delays-across-highperformance-computing-facilities",
+        "https://proceedings.mlr.press/v306/li26ae.html"
+      ]
+    }
+  ],
+  "limitations": [
+    "Screened 112 pre-run archive items and accessible recent Google discovery review records; private D1 queue not independently verified.",
+    "Two related items held for approval; not published."
+  ]
+}
