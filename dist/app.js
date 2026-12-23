@@ -235,13 +235,28 @@ function showGenesisAbout(){
   $("dialogBody").innerHTML=`
     <div class="about-genesis-mark" aria-hidden="true"><span class="orbit"><img src="/genesis-orbits.png" alt=""></span><img class="wordmark" src="/genesis-wordmark.png" alt=""></div>
     <h2>About Genesis Intel (SI)</h2>
+    <button class="dna-preview" aria-haspopup="dialog" aria-label="Enlarge The DNA of Genesis Intel (SI)">
+      <img src="/genesis-dna-si.png" width="1024" height="1536" alt="">
+      Click to enlarge
+    </button>
     <p>Genesis Intel is an independent scientific intelligence platform designed to save time, connect information, and provide perspective on the rapidly evolving landscape of scientific discovery.</p>
     <p>While anchored in the Genesis Mission, its coverage extends to significant advancements in artificial intelligence, superintelligence, quantum computing, and emerging technologies that are transforming scientific research and decision-making.</p>
     <p>Through curated news, project tracking, and the Weekly Genesis Intelligence Briefing, Genesis Intel helps readers see the bigger picture without having to navigate hundreds of individual sources. Our purpose is not simply to collect information, but to connect the dots and make it meaningful.</p>
     <p>Announced project funding does not necessarily reflect money awarded or paid. Research tags are provisional classifications developed by Genesis Intel. News links open original publisher pages in new tabs.</p>`;
   $("dialog").showModal();
+  $("dialogBody").querySelector(".dna-preview").onclick = () => {
+    $("dnaZoom").setAttribute("aria-pressed", "false");
+    $("dnaZoom").textContent = "Zoom in";
+    $("dnaViewer").showModal();
+    $("dnaViewer").querySelector(".dna-scroll").scrollTo(0, 0);
+  };
   playDialogLogo("genesis-intel");
 }
+$("dnaZoom").onclick = () => {
+  const zoom = $("dnaZoom").getAttribute("aria-pressed") !== "true";
+  $("dnaZoom").setAttribute("aria-pressed", String(zoom));
+  $("dnaZoom").textContent = zoom ? "Zoom out" : "Zoom in";
+};
 $("about").onclick=showGenesisAbout;
 $("genesisLogo").onclick=showGenesisAbout;
 $("officeLogo").onclick=()=>{

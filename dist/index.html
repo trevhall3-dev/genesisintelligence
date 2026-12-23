@@ -23,4 +23,14 @@
 <article class="panel rail-card"><h2><i data-lucide="radio-tower"></i> SOURCE MONITOR <span id="sourceState" class="live-indicator">Checking</span></h2><details class="source-disclosure"><summary>Show monitored sources</summary><div id="sourceMonitor" class="monitor"><div class="monitor-row">Checking publisher-direct sources…</div></div></details></article>
 <article class="panel rail-card"><h2><i data-lucide="activity"></i> COLLECTION HEALTH</h2><div id="collectorHealth" class="collector-health"><p>Checking project database and news archive…</p></div></article>
 </aside></main><footer>GENESIS INTEL • AN INDEPENDENT PUBLIC-SOURCE RESEARCH SITE • NOT AFFILIATED WITH OR ENDORSED BY THE U.S. DEPARTMENT OF ENERGY • <a href="/privacy.html">PRIVACY</a></footer>
-<dialog id="dialog"><button class="close" id="close">Close ✕</button><div id="dialogBody"></div></dialog><script src="/app.js" defer></script><script src="/visitor-intelligence.js" defer></script></body></html>
+<dialog id="dialog"><button class="close" id="close">Close ✕</button><div id="dialogBody"></div></dialog>
+<dialog id="dnaViewer" aria-label="The DNA of Genesis Intel (SI)">
+  <form method="dialog">
+    <button type="button" id="dnaZoom" aria-pressed="false">Zoom in</button>
+    <a href="/genesis-dna-si.png" target="_blank" rel="noopener">Full image ↗</a>
+    <button autofocus>Close ✕</button>
+  </form>
+  <div class="dna-scroll" tabindex="0" aria-label="Scrollable infographic">
+    <img loading="lazy" src="/genesis-dna-si.png" width="1024" height="1536" alt="The DNA of Genesis Intel (SI). Python collectors gather DOE, lab and partner news. Records are formatted, indexed, tagged, reviewed and synchronized with Cloudflare D1 for search, project tracking, challenges and weekly briefings.">
+  </div>
+</dialog><script src="/app.js" defer></script><script src="/visitor-intelligence.js" defer></script></body></html>
