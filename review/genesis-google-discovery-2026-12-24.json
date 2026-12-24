@@ -1,0 +1,85 @@
+{
+  "run_date": "2026-12-24",
+  "feed_additions": 0,
+  "review_additions": 2,
+  "archive_count": 116,
+  "findings": [
+    {
+      "gih_added_date": "2026-12-24",
+      "date": "2026-12-24",
+      "date_basis": "First repository editorial review entry; original publication date retained separately. Public feed date assigned only if approved.",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "Genesis-related",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "RELATED SCIENCE & SI",
+      "editorial_status": "held for review",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "decision": "Review",
+      "deduplication_note": "No matching title or topic in the 116-item archive or accessible recent Google discovery review records; private D1 queue not verified.",
+      "group": "Industry",
+      "id": "mistral-discovery-2026-12-22",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "source": "Mistral AI",
+      "source_published_at": "2026-12-22",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "Partnerships",
+        "Data"
+      ],
+      "summary": "Mistral AI announced a dedicated scientific research team developing open AI models, datasets and computational tools with research institutions and industrial partners. Its announcement describes quantum-materials simulation research, an open mathematics dataset being developed with CNRS and INRIA, and a statement of intent with CERN for a particle-physics model.",
+      "affiliation_evidence": "The company announcement does not identify DOE Genesis funding, adoption or a formal Genesis collaboration; independent searches did not establish such a connection.",
+      "editorial_note": "International scientific AI ecosystem intelligence; not a new DOE partnership or a completed CERN model.",
+      "official_source": "https://mistral.ai/news/mistral-discovery/",
+      "evidence_urls": [
+        "https://mistral.ai/news/mistral-discovery/"
+      ]
+    },
+    {
+      "gih_added_date": "2026-12-24",
+      "date": "2026-12-24",
+      "date_basis": "First repository editorial review entry; original publication date retained separately. Public feed date assigned only if approved.",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "classification": "Genesis-related",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "RELATED SCIENCE & SI",
+      "editorial_status": "held for review",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "decision": "Review",
+      "deduplication_note": "No matching title or topic in the 116-item archive or accessible recent Google discovery review records; private D1 queue not verified.",
+      "group": "Universities",
+      "id": "mit-electrolyzer-degradation-ai-2026-12-22",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "source": "MIT News",
+      "source_published_at": "2026-12-22",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "National challenges",
+        "Data"
+      ],
+      "summary": "MIT and Georgia Tech researchers developed a physics-informed model and offline reinforcement-learning approach to optimize water-electrolyzer operation under variable electricity prices. In 200-hour experiments, the learned operating schedule reduced the increase in cell voltage by approximately 60% compared with a cost-only strategy, with comparable estimated hydrogen production.",
+      "affiliation_evidence": "The paper acknowledges Korean research funding, a DTRA university research alliance and NSF support; neither the MIT article nor the journal funding statement identifies Genesis funding.",
+      "editorial_note": "Related to AI-enabled energy and materials research; the measured result is reduced voltage degradation over 200 hours, not a demonstrated 60% increase in commercial equipment lifetime.",
+      "official_source": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "evidence_urls": [
+        "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+        "https://www.nature.com/articles/s44286-026-00478-w"
+      ]
+    }
+  ],
+  "limitations": [
+    "Screened existing 116-item archive and accessible recent Google discovery review records. Private D1 queue not independently verified.",
+    "Both related items held for approval; not published. No new confirmed Genesis milestone qualified."
+  ]
+}
