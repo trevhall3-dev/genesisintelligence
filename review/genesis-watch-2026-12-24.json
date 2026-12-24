@@ -1,0 +1,123 @@
+{
+  "run_date": "2026-12-24",
+  "qualifying_findings": [
+    {
+      "id": "argonne-national-impact-year-review-2026-12-23",
+      "title": "Argonne in 2026: Turning powerful ideas into national impact",
+      "source": "Argonne National Laboratory",
+      "author": "Amber Rose",
+      "url": "https://www.anl.gov/article/argonne-in-2026-turning-powerful-ideas-into-national-impact",
+      "official_source": "https://www.anl.gov/article/argonne-in-2026-turning-powerful-ideas-into-national-impact",
+      "source_published_at": "2026-12-23",
+      "gih_added_at": "2026-12-24T12:03:38Z",
+      "gih_added_date": "2026-12-24",
+      "date": "2026-12-24",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve through refresh, import and deduplication. Source date retained separately.",
+      "project": "Argonne year-end portfolio review; ALCF Inference Service and Genesis awards",
+      "participants": [
+        "Argonne National Laboratory",
+        "Argonne Leadership Computing Facility",
+        "Argonne Genesis project collaborators"
+      ],
+      "summary": "Argonne’s year-end feature places scientific AI, autonomous laboratories and computing infrastructure alongside its wider energy, materials and technology portfolio.",
+      "what_changed": "New laboratory-wide retrospective with a dedicated SI section; no new award or deployment is announced.",
+      "significance": "Provides a broader institutional perspective than the existing ALCF computing review and individual project reports.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-24T12:03:38Z",
+      "group": "Labs",
+      "kind": "discovery",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "Infrastructure",
+        "National challenges"
+      ],
+      "project_ids": [],
+      "source_method": "editorially-verified-primary-source",
+      "affiliation_evidence": "The feature's linked SI section explicitly connects the Inference Service and named awards to Genesis. Original November 18 infrastructure and October 8 award announcements independently corroborate those connections. This does not classify every featured research activity as Genesis.",
+      "evidence_urls": [
+        "https://www.anl.gov/article/argonne-in-2026-turning-powerful-ideas-into-national-impact",
+        "https://www.anl.gov/super-intelligence-that-turns-ideas-into-discovery",
+        "https://www.anl.gov/article/argonne-expands-scientific-computing-resources-for-does-genesis-mission",
+        "https://www.anl.gov/article/argonne-to-advance-scientific-discovery-with-new-genesis-mission-awards"
+      ],
+      "deduplication_note": "Absent from 116 feed records and 123 review candidates. Distinct laboratory-wide editorial perspective retained alongside December 21 ALCF retrospective. Linked thematic sections treated as components of this feature, not duplicate standalone entries."
+    }
+  ],
+  "feed_additions": 1,
+  "review_additions": 0,
+  "comparison_counts": {
+    "feed_before": 116,
+    "feed_after": 117,
+    "review": 123
+  },
+  "verified_writes": [
+    {
+      "path": "dist/news-archive.json",
+      "commit": "1ad19e1b989eaa64a7c990d379a04a39f5ca09d9",
+      "readback_verified": true,
+      "existing_records_unchanged": true
+    }
+  ],
+  "already_handled": [
+    {
+      "id": "doe-materials-challenge-update-2026-12-22",
+      "decision": "Existing update; no new substantive change found."
+    },
+    {
+      "id": "doe-critical-minerals-challenge-update-2026-12-22",
+      "decision": "Existing update retained."
+    },
+    {
+      "id": "anl-fedqueue-cross-facility-training-2026-12-22",
+      "decision": "Prior review record retained without a repeat addition or approval request."
+    }
+  ],
+  "reviewed_not_selected": [
+    {
+      "url": "https://www.nlr.gov/computational-science/genesis-mission",
+      "classification": "confirmed Genesis",
+      "decision": "Standing mission/project page; no verified new publication or substantive change identified."
+    },
+    {
+      "url": "https://www.anl.gov/microelectronics-for-a-faster-more-energyefficient-digital-future",
+      "classification": "Genesis link not confirmed",
+      "decision": "Linked thematic section of newly retained Argonne feature; not separately added or assigned Genesis affiliation."
+    }
+  ],
+  "date_verification": {
+    "readback_verified": true,
+    "existing_records_unchanged": true,
+    "top": "argonne-national-impact-year-review-2026-12-23",
+    "added": "2026-12-24",
+    "source": "2026-12-23",
+    "timezone_boundary": "2026-12-23",
+    "stitch": [
+      {
+        "added": "2026-11-10",
+        "source": "2026-11-04"
+      }
+    ],
+    "legacy_missing_added_at": 33,
+    "repository_code": "Executed current added-date helpers and descending main-feed comparator; separate Published display confirmed.",
+    "live_dashboard": "Unverified; https://genesisintelhub.com/api/news inaccessible.",
+    "refresh_import_dedup_end_to_end": "Not exercised. All pre-existing feed records preserved unchanged."
+  },
+  "labels": {
+    "new_confirmed": "",
+    "unconfirmed_required": "GENESIS LINK NOT CONFIRMED",
+    "existing_renderer": "RELATED SCIENCE & SI under separate approved redesign; known divergence remains unchanged."
+  },
+  "coverage": "Fresh official-domain searches across DOE and national laboratories, exact-date discovery, primary-source feature and linked sections, independent original infrastructure and award reports, current repository and prior audit comparison.",
+  "limitations": [
+    "Coverage not exhaustive.",
+    "33 legacy feed records still lack added-at timestamps.",
+    "Repository write verified; live deployment/database writes not verified."
+  ],
+  "approval_preservation": "AIGM Lite existing approval retained; no request repeated."
+}
