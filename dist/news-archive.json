@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:16:41.914838+00:00",
+  "updated_at": "2026-12-24T00:30:04.694476+00:00",
   "count": 116,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -83,10 +83,9 @@
     {
       "name": "Pacific Northwest National Laboratory",
       "group": "Labs",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "endpoint": "https://www.pnnl.gov/news",
-      "method": "html"
+      "error": "403 Client Error: Forbidden for url: https://www.pnnl.gov/news"
     },
     {
       "name": "Sandia National Laboratories",
