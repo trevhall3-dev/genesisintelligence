@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T11:41:05.014793+00:00",
-  "count": 116,
+  "updated_at": "2026-12-24T12:03:38Z",
+  "count": 117,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,53 @@
     }
   ],
   "items": [
+    {
+      "id": "argonne-national-impact-year-review-2026-12-23",
+      "title": "Argonne in 2026: Turning powerful ideas into national impact",
+      "source": "Argonne National Laboratory",
+      "author": "Amber Rose",
+      "url": "https://www.anl.gov/article/argonne-in-2026-turning-powerful-ideas-into-national-impact",
+      "official_source": "https://www.anl.gov/article/argonne-in-2026-turning-powerful-ideas-into-national-impact",
+      "source_published_at": "2026-12-23",
+      "gih_added_at": "2026-12-24T12:03:38Z",
+      "gih_added_date": "2026-12-24",
+      "date": "2026-12-24",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve through refresh, import and deduplication. Source date retained separately.",
+      "project": "Argonne year-end portfolio review; ALCF Inference Service and Genesis awards",
+      "participants": [
+        "Argonne National Laboratory",
+        "Argonne Leadership Computing Facility",
+        "Argonne Genesis project collaborators"
+      ],
+      "summary": "Argonne’s year-end feature places scientific AI, autonomous laboratories and computing infrastructure alongside its wider energy, materials and technology portfolio.",
+      "what_changed": "New laboratory-wide retrospective with a dedicated SI section; no new award or deployment is announced.",
+      "significance": "Provides a broader institutional perspective than the existing ALCF computing review and individual project reports.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-24T12:03:38Z",
+      "group": "Labs",
+      "kind": "discovery",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "Infrastructure",
+        "National challenges"
+      ],
+      "project_ids": [],
+      "source_method": "editorially-verified-primary-source",
+      "affiliation_evidence": "The feature's linked SI section explicitly connects the Inference Service and named awards to Genesis. Original November 18 infrastructure and October 8 award announcements independently corroborate those connections. This does not classify every featured research activity as Genesis.",
+      "evidence_urls": [
+        "https://www.anl.gov/article/argonne-in-2026-turning-powerful-ideas-into-national-impact",
+        "https://www.anl.gov/super-intelligence-that-turns-ideas-into-discovery",
+        "https://www.anl.gov/article/argonne-expands-scientific-computing-resources-for-does-genesis-mission",
+        "https://www.anl.gov/article/argonne-to-advance-scientific-discovery-with-new-genesis-mission-awards"
+      ],
+      "deduplication_note": "Absent from 116 feed records and 123 review candidates. Distinct laboratory-wide editorial perspective retained alongside December 21 ALCF retrospective. Linked thematic sections treated as components of this feature, not duplicate standalone entries."
+    },
     {
       "id": "weekly-genesis-intelligence-issue-007-2026-12-20",
       "title": "Weekly Genesis Intelligence Briefing — Issue 007 (December 14–20, 2026)",
