@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T10:58:29Z",
-  "count": 118,
+  "updated_at": "2026-12-25T12:07:51Z",
+  "count": 119,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,54 @@
     }
   ],
   "items": [
+    {
+      "id": "doe-genesis-ces-january9-sessions-2026-12-24",
+      "title": "DOE adds January 9 Genesis sessions to CES program",
+      "source": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-ces-2027",
+      "official_source": "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-ces-2027",
+      "date": "2026-12-25",
+      "gih_added_date": "2026-12-25",
+      "gih_added_at": "2026-12-25T12:07:51Z",
+      "date_basis": "Actual first repository addition; America/New_York. Immutable through refresh, import, deduplication and edits.",
+      "source_published_at": null,
+      "source_updated_at": "2026-12-24",
+      "source_date_basis": "Official page last updated December 24, 2026. Original publication date unverified; earlier archive entry recorded the December 15 page-update date.",
+      "project": "Genesis Mission CES 2027 program; subsurface decision support and American Science Cloud materials discovery",
+      "participants": [
+        "U.S. Department of Energy",
+        "Kristie McLin",
+        "Ozgur Ozan Kilic",
+        "Sairam Sri Vatsavai"
+      ],
+      "summary": "DOE now schedules January 9 subsurface-energy office hours with Kristie McLin at 9:30–10:00 a.m. PT and an American Science Cloud materials demo with Ozgur Ozan Kilic and Sairam Sri Vatsavai at 10:15–10:45 a.m. PT.",
+      "what_changed": "Two final-day sessions replace the previously pending January 9 schedule.",
+      "significance": "Adds concrete opportunities to meet project experts and see planned scientific-intelligence demonstrations.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-25T12:07:51Z",
+      "group": "DOE",
+      "kind": "discovery",
+      "category": "Partnerships",
+      "categories": [
+        "Partnerships",
+        "AI models",
+        "Infrastructure"
+      ],
+      "project_ids": [],
+      "source_method": "editorially-verified-primary-source",
+      "affiliation_evidence": "DOE's official Genesis event program explicitly identifies the subsurface platform as developed under Genesis and connects the materials demonstration to Genesis and the American Science Cloud.",
+      "evidence_urls": [
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-ces-2027"
+      ],
+      "related_item_id": "doe-genesis-ces-2027-2026-12-15",
+      "deduplication_note": "Substantive schedule update on the same official URL; earlier December 16 archive addition retained unchanged.",
+      "editorial_note": "Future sessions at LVCC North Hall booth 14706; schedule subject to change. No completed demonstration or research outcome is claimed."
+    },
     {
       "id": "northeastern-clara-phase-ii-implementation-2026-12-23",
       "title": "CLARA: Agentic AI for the Advanced Rare Isotope Separator",
