@@ -9,6 +9,7 @@ const newsAddedDate=item=>{
  return Number.isFinite(timestamp)?new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(timestamp)):item.gih_added_date||"";
 };
 const newsDate=item=>item.gih_added_at||item.gih_added_date||item.date||item.selection_date||"";
+const newsDateDetail=item=>[newsAddedDate(item)?"Added to Genesis Intel "+dateLabel(newsAddedDate(item)):dateLabel(item.date),item.source_published_at?"Published "+dateLabel(item.source_published_at):"",item.source_updated_at?"Source updated "+dateLabel(item.source_updated_at):""].filter(Boolean).join(" · ");
 const isNewNewsItem=item=>{
  const timestamp=Date.parse(item.gih_added_at||"");
  if(!Number.isFinite(timestamp))return false;
@@ -108,7 +109,7 @@ function render(){
    '<span class="article-glyph"><i data-lucide="'+(challenge?"target":project?"files":source?"link":"newspaper")+'"></i></span>'+
    '<span class="headline">'+safe(item.title)+'</span><i data-lucide="external-link" class="item-arrow"></i></a>';
   const sourceName=challenge?item.group:project?(item.institution||"Lead institution not listed"):source?item.source||"Official source":item.source||filterType(item);
-  const detail=challenge?"Official DOE challenge · not a project award":project?([item.principal_investigator?"PI: "+item.principal_investigator:"",item.source_phase||"DOE project selection"].filter(Boolean).join(" · ")):source?"Official Genesis reference":newsAddedDate(item)?"Added to Genesis Intel "+dateLabel(newsAddedDate(item))+" · Published "+dateLabel(item.source_published_at):dateLabel(item.date);
+  const detail=challenge?"Official DOE challenge · not a project award":project?([item.principal_investigator?"PI: "+item.principal_investigator:"",item.source_phase||"DOE project selection"].filter(Boolean).join(" · ")):source?"Official Genesis reference":newsDateDetail(item);
   const tags=project?'<span class="record-tag">'+safe((item.categories||[item.category]).filter(t=>areas.includes(t)).slice(0,2).map(t=>areaLabels[t]).join(" · "))+'</span>':"";
   const labels=[item.classification,item.suggested_visible_label].map(v=>String(v||"").trim().toUpperCase());
   const related=labels.some(v=>["GENESIS LINK NOT CONFIRMED","NOT GENESIS","NO GENESIS LINK","RELATED SCIENCE & SI"].includes(v));
