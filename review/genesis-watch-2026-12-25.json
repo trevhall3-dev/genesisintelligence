@@ -1,0 +1,137 @@
+{
+  "run_date": "2026-12-25",
+  "qualifying_findings": [
+    {
+      "id": "doe-genesis-ces-january9-sessions-2026-12-24",
+      "title": "DOE adds January 9 Genesis sessions to CES program",
+      "source": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-ces-2027",
+      "official_source": "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-ces-2027",
+      "date": "2026-12-25",
+      "gih_added_date": "2026-12-25",
+      "gih_added_at": "2026-12-25T12:07:51Z",
+      "date_basis": "Actual first repository addition; America/New_York. Immutable through refresh, import, deduplication and edits.",
+      "source_published_at": null,
+      "source_updated_at": "2026-12-24",
+      "source_date_basis": "Official page last updated December 24, 2026. Original publication date unverified; earlier archive entry recorded the December 15 page-update date.",
+      "project": "Genesis Mission CES 2027 program; subsurface decision support and American Science Cloud materials discovery",
+      "participants": [
+        "U.S. Department of Energy",
+        "Kristie McLin",
+        "Ozgur Ozan Kilic",
+        "Sairam Sri Vatsavai"
+      ],
+      "summary": "DOE now schedules January 9 subsurface-energy office hours with Kristie McLin at 9:30–10:00 a.m. PT and an American Science Cloud materials demo with Ozgur Ozan Kilic and Sairam Sri Vatsavai at 10:15–10:45 a.m. PT.",
+      "what_changed": "Two final-day sessions replace the previously pending January 9 schedule.",
+      "significance": "Adds concrete opportunities to meet project experts and see planned scientific-intelligence demonstrations.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-25T12:07:51Z",
+      "group": "DOE",
+      "kind": "discovery",
+      "category": "Partnerships",
+      "categories": [
+        "Partnerships",
+        "AI models",
+        "Infrastructure"
+      ],
+      "project_ids": [],
+      "source_method": "editorially-verified-primary-source",
+      "affiliation_evidence": "DOE's official Genesis event program explicitly identifies the subsurface platform as developed under Genesis and connects the materials demonstration to Genesis and the American Science Cloud.",
+      "evidence_urls": [
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-ces-2027"
+      ],
+      "related_item_id": "doe-genesis-ces-2027-2026-12-15",
+      "deduplication_note": "Substantive schedule update on the same official URL; earlier December 16 archive addition retained unchanged.",
+      "editorial_note": "Future sessions at LVCC North Hall booth 14706; schedule subject to change. No completed demonstration or research outcome is claimed."
+    }
+  ],
+  "feed_additions": 1,
+  "review_additions": 0,
+  "comparison_counts": {
+    "feed_before": 118,
+    "feed_after": 119,
+    "review": 127
+  },
+  "verified_writes": [
+    {
+      "path": "dist/news-archive.json",
+      "commit": "061d71f037d92340f6f73149200df10ac7aa5604",
+      "readback_verified": true,
+      "existing_records_unchanged": true
+    },
+    {
+      "path": "dist/app.js",
+      "commit": "4df02a1318b5815859d2ee1b2e97f0f5189f4030",
+      "readback_verified": true,
+      "change": "Date captions show source_updated_at as Source updated and source_published_at as Published; omit unknown publication dates."
+    }
+  ],
+  "already_handled": [
+    {
+      "id": "doe-genesis-ces-2027-2026-12-15",
+      "decision": "Original schedule retained unchanged alongside substantively different January 9 update."
+    },
+    {
+      "id": "doe-materials-challenge-update-2026-12-22",
+      "decision": "Latest page repeats previously captured MALA, URSA and NLR fuel-cell details; no addition or added-date change."
+    },
+    {
+      "id": "northeastern-clara-phase-ii-implementation-2026-12-23",
+      "decision": "Already present from earlier collector addition; no duplicate."
+    },
+    {
+      "id": "anl-fedqueue-cross-facility-training-2026-12-22",
+      "decision": "Existing approval queue retained; no repeated approval request."
+    }
+  ],
+  "reviewed_not_selected": [
+    {
+      "project": "Q-IRIS",
+      "url": "https://techxplore.com/news/2026-12-software-quantum-classical-tasks-workflow.html",
+      "classification": "Genesis link not confirmed",
+      "decision": "Hybrid quantum/classical workflow lead; no verified material AI/SI contribution or project-specific Genesis linkage established in this run. Not queued as a qualifying finding.",
+      "verification_limit": "Candidate ORNL article URL inaccessible through retrieval; secondary reporting alone not used to establish Genesis affiliation."
+    }
+  ],
+  "date_verification": {
+    "readback_verified": true,
+    "existing_records_unchanged": true,
+    "top": "doe-genesis-ces-january9-sessions-2026-12-24",
+    "added": "2026-12-25",
+    "source_updated_at": "2026-12-24",
+    "original_source_publication_date": "Unverified; stored null rather than inventing a publication date.",
+    "checks": {
+      "boundary": "2026-12-24",
+      "update": "Added to Genesis Intel Dec 25, 2026 · Source updated Dec 24, 2026",
+      "published": "Added to Genesis Intel Dec 25, 2026 · Published Nov 4, 2026"
+    },
+    "stitch": [
+      {
+        "added": "2026-11-10",
+        "source": "2026-11-04"
+      }
+    ],
+    "legacy_missing_added_at": 33,
+    "repository_code": "Syntax checked current full app; executed actual date helpers, source captions and descending main-feed comparator.",
+    "live_dashboard": "Unverified; https://genesisintelhub.com/api/news inaccessible in this run.",
+    "refresh_import_dedup_end_to_end": "Not exercised. All pre-existing feed records preserved unchanged."
+  },
+  "labels": {
+    "new_confirmed": "",
+    "unconfirmed_required": "GENESIS LINK NOT CONFIRMED",
+    "existing_renderer": "RELATED SCIENCE & SI under separate approved redesign; known divergence from monitoring instruction remains unchanged."
+  },
+  "coverage": "Official DOE and national-laboratory searches, current mission/challenge/event pages, prior audit, 118 existing archive records and 127 review candidates. Coverage is not exhaustive.",
+  "limitations": [
+    "Live website deployment and database writes not verified.",
+    "33 legacy feed records lack added-at timestamps.",
+    "Current renderer's unconfirmed label still differs from required exact wording.",
+    "Refresh/import/dedup timestamp preservation not verified end to end."
+  ],
+  "approval_preservation": "Sandia AIGM Lite approval retained without another request."
+}
