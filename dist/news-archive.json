@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T06:32:51.796321+00:00",
-  "count": 117,
+  "updated_at": "2026-12-25T10:58:29Z",
+  "count": 118,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,56 @@
     }
   ],
   "items": [
+    {
+      "id": "northeastern-clara-phase-ii-implementation-2026-12-23",
+      "title": "CLARA: Agentic AI for the Advanced Rare Isotope Separator",
+      "source": "Northeastern University — Neural Dynamics Group",
+      "url": "https://neuraldynamics.lab.ai.northeastern.edu/blog-clara-genesis-2026",
+      "official_source": "https://neuraldynamics.lab.ai.northeastern.edu/blog-clara-genesis-2026",
+      "original_url": "https://neuraldynamics.lab.ai.northeastern.edu/blog-clara-genesis-2026",
+      "source_published_at": "2026-12-23",
+      "gih_added_at": "2026-12-25T10:58:29Z",
+      "gih_added_date": "2026-12-25",
+      "date": "2026-12-25",
+      "date_basis": "First repository addition; America/New_York. Original source date retained separately.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-25T10:58:29Z",
+      "group": "Partners",
+      "kind": "discovery",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models",
+        "National challenges",
+        "Partnerships"
+      ],
+      "project": "Agentic Assistance for ARIS Operations at FRIB (CLARA, Phase II)",
+      "project_ids": [
+        "genesis-40c416d9e853ee142e56"
+      ],
+      "participants": [
+        "Northeastern University",
+        "Michigan State University — Facility for Rare Isotope Beams",
+        "Gravitate AI"
+      ],
+      "summary": "Northeastern’s Neural Dynamics Group details its three-year Genesis Phase II project to develop AI-assisted experiment planning, beam tuning and monitoring at the Facility for Rare Isotope Beams. The project targets approximately 500 additional research beam-hours annually, with human approval retained for equipment adjustments. The schedule calls for an initial supervised tuning trial by October 2027 and routine assisted use by October 2029; these are objectives, not achieved results.",
+      "what_changed": "New December 23 technical account provides implementation milestones and performance targets for an award first announced October 8.",
+      "significance": "Illustrates how scientific AI could recover research time at major user facilities while preserving operator oversight.",
+      "source_method": "editorially-verified-primary-source",
+      "affiliation_evidence": "DOE's October 8 Phase II award announcement names Northeastern's FRIB separator project; Northeastern's December 4 university article and December 23 research-group account independently confirm the project and collaboration. The latter was available in the indexed primary-source text; direct page opening failed.",
+      "evidence_urls": [
+        "https://neuraldynamics.lab.ai.northeastern.edu/blog-clara-genesis-2026",
+        "https://neuraldynamics.lab.ai.northeastern.edu/",
+        "https://news.northeastern.edu/2026/12/04/ai-research-assistant-rare-isotopes/",
+        "https://www.energy.gov/articles/energy-department-announces-new-genesis-mission-awards-advance-super-intelligence-science"
+      ],
+      "deduplication_note": "December 4 university coverage used as corroboration rather than a separate record. No matching CLARA news item in the current archive or checked review files. Distinct implementation details beyond the October award announcement."
+    },
     {
       "id": "argonne-national-impact-year-review-2026-12-23",
       "title": "Argonne in 2026: Turning powerful ideas into national impact",
