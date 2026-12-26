@@ -319,17 +319,22 @@ def earliest_queued_addition(items):
 def merge(channel,found,source_status):
     old=json.loads(ARCHIVE.read_text(encoding="utf-8")) if ARCHIVE.exists() else {"items":[]}
     records={}
+    url_keys={}
     for d in old.get("items",[]):
         u=d.get("url","")
         if not u.startswith("https://") or urlparse(u).hostname in ("news.google.com","www.google.com"):continue
-        records[normurl(u)]=d
+        key=(normurl(u),d.get("id") or "")
+        records[key]=d
+        url_keys[normurl(u)]=key
     added_at=datetime.now(timezone.utc)
     queued=queued_additions()
     for d in found:
-        key=normurl(d["url"])
+        url=normurl(d["url"])
+        exact_key=(url,d.get("id") or "")
+        key=exact_key if exact_key in records else url_keys.get(url,exact_key)
         previous=records.get(key)
         incoming_published_at=d.get("source_published_at") or d.get("date") or "unknown"
-        queued_matches=queued.get(key,[])
+        queued_matches=queued.get(url,[])
         if not previous and queued_matches:
             queued_item=earliest_queued_addition(queued_matches)
             if queued_item is None:
@@ -354,7 +359,10 @@ def merge(channel,found,source_status):
                 if field in previous:
                     d[field]=previous[field]
             prior_published_at=previous.get("source_published_at")
-            d["source_published_at"]=prior_published_at if prior_published_at and prior_published_at!="unknown" else incoming_published_at
+            if "source_published_at" in previous and (previous.get("classification") or previous.get("editorial_status")):
+                d["source_published_at"]=prior_published_at
+            else:
+                d["source_published_at"]=prior_published_at if prior_published_at and prior_published_at!="unknown" else incoming_published_at
             if previous.get("gih_added_at"):
                 instant=datetime.fromisoformat(previous["gih_added_at"].replace("Z","+00:00"))
                 d["gih_added_date"]=instant.astimezone(ZoneInfo("America/New_York")).date().isoformat()
@@ -367,6 +375,7 @@ def merge(channel,found,source_status):
             d["date"]=d["gih_added_date"]
             d["date_basis"]="Actual first repository addition; America/New_York. Source publication date retained separately."
         records[key]=d
+        url_keys[url]=key
     rows=sorted(records.values(),key=lambda x:(x.get("gih_added_at") or x.get("gih_added_date") or x.get("date") or "",x.get("title") or ""),reverse=True)[:4000]
     for item in rows:item["group"]=publisher_group(item.get("url",""),item.get("group","Partners"))
     old_states={(("DOE Genesis Mission News" if x["name"]=="DOE Genesis Mission" else x["name"])):{**x,"name":("DOE Genesis Mission News" if x["name"]=="DOE Genesis Mission" else x["name"])} for x in old.get("sources",[])}
