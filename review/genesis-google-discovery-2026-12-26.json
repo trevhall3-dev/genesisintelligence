@@ -1,0 +1,90 @@
+{
+  "run_date": "2026-12-26",
+  "feed_additions": 0,
+  "review_additions": 2,
+  "archive_count": 118,
+  "findings": [
+    {
+      "gih_added_date": "2026-12-26",
+      "date": "2026-12-26",
+      "date_basis": "First repository editorial review entry; public feed date assigned only if approved.",
+      "kind": "discovery",
+      "editorial_status": "held for review",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "decision": "Review",
+      "deduplication_note": "No matching topic in current 118-record archive, science-discoveries review file, or 16 accessible recent watch and Google discovery review files; private D1 queue not verified.",
+      "id": "kratsios-american-optimist-2026-12-24",
+      "title": "Ep 175: WH Science & Technology Director Michael Kratsios on His Four-Point Plan for a New Golden Age of Science",
+      "source": "Joe Lonsdale: American Optimist",
+      "source_published_at": "2026-12-24",
+      "url": "https://podcasts.apple.com/us/podcast/ep-175-wh-science-technology-director-michael-kratsios/id1573141757?i=1000809281257",
+      "official_source": "https://www.youtube.com/watch?v=Sx8r3skCBV8",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "group": "Government / Industry media",
+      "category": "Partnerships",
+      "categories": [
+        "Partnerships",
+        "Infrastructure",
+        "National challenges"
+      ],
+      "source_method": "publisher episode listing and corroborating transcripts",
+      "summary": "White House OSTP Director Michael Kratsios discusses Genesis within a wider plan to reform federal research funding and prepare researchers for scientific AI. He describes efforts to secure congressional appropriations and reiterates the previously announced $2.4 billion industry commitment of compute, scientific models and other tools. The interview is new policy commentary, not an appropriation or new award announcement.",
+      "affiliation_evidence": "The interview explicitly names Genesis; October 8 White House remarks independently corroborate the $2.4 billion commitment. Two automated transcripts disagree on whether the reallocated funding figure was $1 billion or $5 billion, and the original audio/video could not be directly verified.",
+      "editorial_note": "Hold pending direct audio or official budget confirmation. Omit disputed reallocation amount from any published summary. The $2.4 billion pledge is not newly announced or necessarily cash funding.",
+      "evidence_urls": [
+        "https://blog.joelonsdale.com/podcast",
+        "https://bringnoise.com/s/joe-lonsdale-american-optimist/e/joe-lonsdale-american-optimist-55/transcript",
+        "https://ceointerviews.ai/interview/3595422/",
+        "https://www.whitehouse.gov/remarks/2026/10/remarks-by-director-michael-kratsios-at-the-science-a-new-golden-age-summit/",
+        "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/kratsios-wants-to-rewrite-how-science-gets-funded"
+      ]
+    },
+    {
+      "gih_added_date": "2026-12-26",
+      "date": "2026-12-26",
+      "date_basis": "First repository editorial review entry; public feed date assigned only if approved.",
+      "kind": "discovery",
+      "editorial_status": "held for review",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "decision": "Review",
+      "deduplication_note": "No matching topic in current 118-record archive, science-discoveries review file, or 16 accessible recent watch and Google discovery review files; private D1 queue not verified.",
+      "id": "uw-pnnl-protein-scaffolds-mineralization-2026-12-24",
+      "title": "Protein scaffolds herald new era of materials engineering",
+      "source": "UW Medicine / Institute for Protein Design / PNNL",
+      "source_published_at": "2026-12-24",
+      "url": "https://newsroom.uw.edu/news-releases/protein-scaffolds-herald-new-era-of-materials-engineering/",
+      "official_source": "https://newsroom.uw.edu/news-releases/protein-scaffolds-herald-new-era-of-materials-engineering/",
+      "classification": "Genesis-related",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "RELATED SCIENCE & SI",
+      "group": "Universities",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "National challenges",
+        "Partnerships"
+      ],
+      "source_method": "editorially-verified-primary-source",
+      "summary": "University of Washington Institute for Protein Design and PNNL researchers report two Science studies demonstrating designed protein scaffolds that control the location and shape of mineral growth. Laboratory results include bone-like hydroxyapatite as well as zinc oxide and hematite, with potential relevance to materials engineering and semiconductor manufacturing.",
+      "affiliation_evidence": "The joint university/lab release identifies DOE Basic Energy Sciences Energy Frontier Research Center and other funding, but no Genesis award or adoption. One accessible Science article identifies RFdiffusion2 scripts and DOE EFRC support; the second paper's full funding statement could not be retrieved.",
+      "editorial_note": "Related scientific AI and materials engineering, not a confirmed Genesis project. Experimental material growth is not commercial manufacturing or clinical validation.",
+      "evidence_urls": [
+        "https://www.science.org/doi/10.1126/science.aef2946",
+        "https://www.science.org/doi/10.1126/science.aef4193",
+        "https://www.geekwire.com/2026/nobel-winning-uw-lab-designs-proteins-that-could-help-repair-bones-and-make-computer-chips/"
+      ]
+    }
+  ],
+  "limitations": [
+    "Original interview audio/video and second Science paper full text could not be retrieved; disputed funding figure withheld.",
+    "Private D1 review queue not independently verified. No public feed changes."
+  ]
+}
