@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:07:01Z",
+  "updated_at": "2026-12-26T14:58:05.453219+00:00",
   "count": 119,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -74,10 +74,9 @@
     {
       "name": "Oak Ridge National Laboratory",
       "group": "Labs",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "endpoint": "https://www.ornl.gov/news",
-      "method": "html"
+      "error": "403 Client Error: Forbidden for url: https://www.ornl.gov/news"
     },
     {
       "name": "Pacific Northwest National Laboratory",
