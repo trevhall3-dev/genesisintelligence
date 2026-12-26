@@ -1,0 +1,85 @@
+{
+  "run_date": "2026-12-26",
+  "qualifying_findings": [],
+  "new_feed_additions": 0,
+  "review_additions": 0,
+  "restored_existing_records": 1,
+  "comparison_counts": {
+    "feed_before": 118,
+    "feed_after": 119,
+    "review_candidates": 127
+  },
+  "reviewed": [
+    {
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-ces-2027",
+      "classification": "confirmed Genesis",
+      "decision": "December 24 schedule update already reported December 25. No further substantive update identified."
+    },
+    {
+      "url": "https://www.emsl.pnnl.gov/news/emsl-connects-super-intelligence-and-autonomous-systems-advance-science",
+      "decision": "December 17 report already captured as emsl-autonomous-analysis-m2pc-integration-2026-12-17; no duplicate."
+    },
+    {
+      "url": "https://inl.gov/super-intelligence/prometheus/",
+      "classification": "confirmed Genesis",
+      "affiliation_evidence": "Official INL project page explicitly identifies Prometheus as Genesis Phase II, evolved from ModCon.",
+      "decision": "Standing undated project reference. Deployment targets are prospective; no newly dated announcement or verified change established."
+    },
+    {
+      "url": "https://www.ornl.gov/news/lux-sihpc-supercomputer-debuts-in-the-top500-advances-genesis-mission-goals/",
+      "classification": "confirmed Genesis",
+      "decision": "Existing November deployment coverage; December 18 formal opening also already captured. No new official milestone identified."
+    },
+    {
+      "url": "https://techxplore.com/news/2026-12-software-quantum-classical-tasks-workflow.html",
+      "classification": "Genesis link not confirmed",
+      "decision": "Previously investigated Q-IRIS lead. No new official AI/SI relevance or Genesis evidence established; not queued."
+    },
+    {
+      "url": "https://www.energy.gov/science/articles/energy-department-announces-925-million-funding-opportunity-early-career",
+      "classification": "irrelevant",
+      "decision": "General early-career funding announcement; search result establishes no specific Genesis or material AI/SI development. Not selected."
+    }
+  ],
+  "repair": {
+    "problem": "Collector keyed existing archive by normalized URL, dropping substantive editorial updates sharing a URL.",
+    "evidence_commit": "3ae8138ed39388f722c18ce8f110abce0045fd92",
+    "restored_id": "doe-genesis-ces-january9-sessions-2026-12-24",
+    "preserved_gih_added_at": "2026-12-25T12:07:51Z",
+    "fix": "Retain existing records by URL plus record ID; match recurring scraped links to an existing URL record without duplicating them. Preserve explicit unknown publication dates on reviewed records.",
+    "tests": "Python syntax and isolated actual merge tests passed: distinct same-URL stories, no-news refresh, timestamp preservation across all records, exact-ID refresh with unknown publication date, URL-only refresh without duplicates. Network dependencies omitted from isolated test; full network collection not executed."
+  },
+  "verified_writes": [
+    {
+      "path": "scripts/collect_genesis_news.py",
+      "commit": "0b81fea2907d352159d2a819d7a4b7284a4e21c6",
+      "readback_verified": true
+    },
+    {
+      "path": "dist/news-archive.json",
+      "commit": "6b9a5c8558c777517c60971e8cefbac3bfdef450",
+      "readback_verified": true,
+      "preexisting_records_unchanged": true
+    }
+  ],
+  "date_verification": {
+    "top": "doe-genesis-ces-january9-sessions-2026-12-24",
+    "caption": "Added to Genesis Intel Dec 25, 2026 · Source updated Dec 24, 2026",
+    "boundary": "2026-12-25",
+    "stitch": [
+      {
+        "added": "2026-11-10",
+        "source": "2026-11-04"
+      }
+    ],
+    "legacy_missing_added_at": 33
+  },
+  "coverage": "Fresh search across official DOE and all national laboratory domain groups; primary-source follow-up, current archive/review queue, prior run audit and collector history. Not exhaustive.",
+  "limitations": [
+    "Live https://genesisintelhub.com/api/news inaccessible; dashboard and database deployment not verified.",
+    "33 legacy records lack immutable added timestamps.",
+    "Database import/dedup behavior not tested end to end.",
+    "Existing renderer says RELATED SCIENCE & SI under separate redesign; task requires GENESIS LINK NOT CONFIRMED. No new unconfirmed publication made."
+  ],
+  "approval_preservation": "AIGM Lite approval and pending queue unchanged; no repeat approval request."
+}
