@@ -1,0 +1,83 @@
+{
+  "run_date": "2026-12-27",
+  "qualifying_findings": [],
+  "feed_additions": 0,
+  "review_additions": 0,
+  "feed_writes": 0,
+  "comparison_counts": {
+    "feed": 119,
+    "review_candidates": 127
+  },
+  "reviewed": [
+    {
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-ces-2027",
+      "classification": "confirmed Genesis",
+      "affiliation_evidence": "DOE official Genesis program explicitly identifies mission activities.",
+      "source_updated_at": "2026-12-24",
+      "decision": "January 9 schedule unchanged from previously retained update; both distinct CES articles remain present."
+    },
+    {
+      "url": "https://www.anl.gov/super-intelligence-that-turns-ideas-into-discovery",
+      "classification": "confirmed Genesis",
+      "affiliation_evidence": "Official section explicitly connects inference infrastructure and awards to Genesis.",
+      "decision": "December 26 social-summary lead repeats the SI section already included in the December 23 Argonne year-end feature, added December 24. No new substantive content established; no duplicate."
+    },
+    {
+      "url": "https://www.anl.gov/microelectronics-for-a-faster-more-energyefficient-digital-future",
+      "classification": "Genesis link not confirmed",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "decision": "Same thematic year-end section already screened December 24. No new report or documented project-specific Genesis affiliation established; not separately queued."
+    },
+    {
+      "url": "https://jobs.ornl.gov/job/Oak-Ridge-Senior-HPC-Storage-Engineer-TN-37830/1424820200/",
+      "classification": "irrelevant",
+      "decision": "Routine vacancy lead; not a material scientific announcement."
+    },
+    {
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/listings/genesis-mission-news",
+      "classification": "confirmed Genesis",
+      "decision": "Official listing reviewed; no new qualifying entry identified."
+    }
+  ],
+  "date_verification": {
+    "count": 119,
+    "queue": 127,
+    "ces": [
+      {
+        "id": "doe-genesis-ces-january9-sessions-2026-12-24",
+        "added_at": "2026-12-25T12:07:51Z",
+        "caption": "Added to Genesis Intel Dec 25, 2026 · Source updated Dec 24, 2026"
+      },
+      {
+        "id": "doe-genesis-ces-2027-2026-12-15",
+        "added_at": "2026-12-16T11:01:14Z",
+        "caption": "Added to Genesis Intel Dec 16, 2026 · Published Dec 15, 2026"
+      }
+    ],
+    "stitch": [
+      {
+        "added": "2026-11-10",
+        "source": "2026-11-04"
+      }
+    ],
+    "top": "doe-genesis-ces-january9-sessions-2026-12-24",
+    "missing_added_at": 33,
+    "boundary": "2026-12-26",
+    "descending_comparator_present": true,
+    "label_divergence": true
+  },
+  "refresh_preservation": {
+    "compared_records": 119,
+    "missing_or_changed_added_dates": [],
+    "collector_fix_present": true
+  },
+  "coverage": "Two search engines; recent/date-specific DOE and 17 national laboratory domain queries; official DOE listing and CES program, Argonne SI and microelectronics sections, current repository archive/review queue and prior audit. Search coverage is not exhaustive.",
+  "limitations": [
+    "Live dashboard/API inaccessible through retrieval; actual browser rendering and D1 database behavior not verified.",
+    "33 legacy records lack added-at timestamps.",
+    "Existing unconfirmed renderer still uses RELATED SCIENCE & SI; required monitoring label is GENESIS LINK NOT CONFIRMED. No new unconfirmed publication made.",
+    "Legacy original CES record has December 15 in source_published_at although its source_date_basis identifies a page-update date; provenance cleanup remains outstanding."
+  ],
+  "approval_preservation": "AIGM Lite approval and existing pending records retained; no approval requests repeated.",
+  "repository_changes": "Audit only; no article timestamps bumped and no news/feed/database writes performed."
+}
