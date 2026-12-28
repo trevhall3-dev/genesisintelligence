@@ -1,0 +1,79 @@
+{
+  "run_date": "2026-12-28",
+  "qualifying_findings": [],
+  "feed_additions": 0,
+  "review_additions": 0,
+  "feed_writes": 0,
+  "comparison_counts": {
+    "feed": 119,
+    "review_candidates": 127
+  },
+  "reviewed": [
+    {
+      "url": "https://news.fnal.gov/2026/12/si-powered-platform-turbocharges-physics-data-processing-with-inference-as-a-service/",
+      "classification": "confirmed Genesis",
+      "affiliation_evidence": "Official Fermilab report explicitly describes the demonstrated workflow using American Science Cloud within Genesis.",
+      "decision": "Already retained as fnal-amsc-iaas-physics-2026-12-09. No substantive new update established; no duplicate."
+    },
+    {
+      "url": "https://lcls.slac.stanford.edu/proposals/review-process/use-of-ai-guidelines",
+      "classification": "Genesis link not confirmed",
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "affiliation_evidence": "Official guidelines do not identify a Genesis connection. Targeted search returned general SLAC mission participation, which does not establish policy-specific affiliation.",
+      "evidence_urls": [
+        "https://lcls.slac.stanford.edu/proposals/review-process/use-of-ai-guidelines",
+        "https://isdci.slac.stanford.edu/genesis"
+      ],
+      "source_published_at": null,
+      "decision": "Administrative reviewer-use guidance, not a material research result or verified new Genesis milestone. Page provides no verified publication date; search freshness not treated as publication evidence. Not selected for approval queue."
+    },
+    {
+      "url": "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+      "classification": "confirmed Genesis",
+      "decision": "December 2 funding announcement already retained as doe-gmp-rd-applications-open-2026-12-02; no new announcement identified."
+    },
+    {
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/listings/genesis-mission-news",
+      "classification": "confirmed Genesis",
+      "decision": "Official listing checked; no new qualifying entry identified."
+    }
+  ],
+  "date_verification": {
+    "feed_count": 119,
+    "review_count": 127,
+    "top": "doe-genesis-ces-january9-sessions-2026-12-24",
+    "caption": "Added to Genesis Intel Dec 25, 2026 · Source updated Dec 24, 2026",
+    "ces": [
+      {
+        "id": "doe-genesis-ces-january9-sessions-2026-12-24",
+        "added_at": "2026-12-25T12:07:51Z"
+      },
+      {
+        "id": "doe-genesis-ces-2027-2026-12-15",
+        "added_at": "2026-12-16T11:01:14Z"
+      }
+    ],
+    "stitch": [
+      {
+        "added": "2026-11-10",
+        "source": "2026-11-04"
+      }
+    ],
+    "legacy_missing_added_at": 33,
+    "boundary": "2026-12-27",
+    "comparator_present": true
+  },
+  "refresh_preservation": {
+    "compared_records": 119,
+    "missing_or_changed_added_dates": []
+  },
+  "coverage": "Fresh official-domain queries covering DOE and 17 national laboratories, supplemental date-specific second-engine searches, primary Fermilab/LCLS documents and DOE news listing; current archive, review queue and prior audit comparison. Coverage is not exhaustive.",
+  "limitations": [
+    "Live https://genesisintelhub.com/api/news inaccessible; actual dashboard rendering and D1 database behavior remain unverified.",
+    "33 legacy records lack added-at timestamps.",
+    "Existing unconfirmed renderer says RELATED SCIENCE & SI rather than required GENESIS LINK NOT CONFIRMED; no new unconfirmed publication made.",
+    "Legacy original CES record uses a source-update date in source_published_at; previously recorded provenance cleanup remains outstanding."
+  ],
+  "approval_preservation": "Existing AIGM Lite approval and all pending records retained without repeated requests.",
+  "repository_changes": "Audit only. No feed, queue, timestamp or website/database changes."
+}
