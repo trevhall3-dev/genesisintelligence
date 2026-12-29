@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:01:57Z",
+  "updated_at": "2026-12-29T12:35:56.178301+00:00",
   "count": 122,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -204,31 +204,31 @@
       ],
       "source_method": "editorially-verified-primary-source",
       "decision": "Add",
-      "id": "doe-fusion-challenge-smart-ai-update-2026-12-28",
-      "title": "Accelerating Delivery of Fusion Energy",
-      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/accelerating-delivery-fusion-energy",
-      "project": "SMART-AI for Scale-Up and Material Reliability Translation of Advanced Structural Alloys for Fusion Applications",
+      "id": "doe-accelerators-challenge-ai4gyrotron-update-2026-12-28",
+      "title": "Enhancing Particle Accelerators for Discovery",
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/enhancing-particle-accelerators-discovery",
+      "project": "AI-4-Gyrotron: accelerating ECH technology delivery for nuclear fusion",
       "project_ids": [
-        "genesis-05b060e3444b74cf8ffe"
+        "genesis-60bbd2502b9861322e5f"
       ],
       "participants": [
-        "Oak Ridge National Laboratory",
-        "Argonne National Laboratory",
-        "University of Tennessee, Knoxville",
-        "University of Wisconsin–Madison"
+        "Princeton Plasma Physics Laboratory",
+        "Brookhaven National Laboratory",
+        "Sophelio LLC",
+        "Rice University",
+        "Naval Research Laboratory"
       ],
-      "summary": "DOE's December 28 challenge-page update details Oak Ridge's SMART-AI project for accelerating the qualification of fusion structural alloys using experimental data, computational models and microstructure information. The Phase I prototype will test whether AI can identify promising material states more effectively than random selection, with prediction of creep beyond 10,000 hours among its intended capabilities. These are research objectives, not completed qualification results.",
-      "what_changed": "New-to-archive dated DOE profile specifies a Phase I comparison benchmark and long-duration prediction objective; exact date these details were inserted is unverified.",
-      "significance": "Provides testable objectives for evaluating AI-assisted fusion materials development.",
-      "affiliation_evidence": "DOE lists SMART-AI under Genesis RFA project features; official project registry and ORNL project page corroborate the selection and scope.",
+      "summary": "DOE's December 28 challenge-page update profiles PPPL's AI-4-Gyrotron project, which plans to use DIII-D operating data to develop digital twins and AI-assisted operation of high-power plasma-heating devices. DOE describes a future need for 250–350 GHz gyrotrons compared with today's 170 GHz systems and outlines anomaly detection, forecasting and operating adjustment goals. No completed gyrotron result is claimed; previously reported accelerator AI progress is background.",
+      "what_changed": "New-to-archive dated DOE profile supplies DIII-D data source and frequency context for an existing award. Exact date these details were inserted is unverified.",
+      "significance": "Clarifies technical scope and data basis of a selected fusion heating project.",
+      "affiliation_evidence": "DOE lists AI-4-Gyrotron as a Genesis RFA awardee; PPPL award page and official project registry corroborate selection and participants.",
       "evidence_urls": [
-        "https://www.energy.gov/undersecretaryforscience/genesis-mission/accelerating-delivery-fusion-energy",
-        "https://www.ornl.gov/project/ai-next-generation-fusion-materials-development",
-        "https://impact.ornl.gov/en/projects/smart-ai-for-scale-up-and-material-reliability-translation-of-adv-2/"
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/enhancing-particle-accelerators-discovery",
+        "https://www.pppl.gov/genesis-mission-awards"
       ],
-      "deduplication_note": "No matching project title or challenge URL in 119 archive records and checked recent review files. Earlier project descriptions are corroboration, not a new award.",
-      "official_source": "https://www.energy.gov/undersecretaryforscience/genesis-mission/accelerating-delivery-fusion-energy",
-      "original_url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/accelerating-delivery-fusion-energy"
+      "deduplication_note": "No matching project title or challenge URL in archive and checked recent review files; earlier award and MOAT/Osprey coverage not duplicated.",
+      "official_source": "https://www.energy.gov/undersecretaryforscience/genesis-mission/enhancing-particle-accelerators-discovery",
+      "original_url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/enhancing-particle-accelerators-discovery"
     },
     {
       "source": "U.S. Department of Energy",
@@ -256,31 +256,31 @@
       ],
       "source_method": "editorially-verified-primary-source",
       "decision": "Add",
-      "id": "doe-accelerators-challenge-ai4gyrotron-update-2026-12-28",
-      "title": "Enhancing Particle Accelerators for Discovery",
-      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/enhancing-particle-accelerators-discovery",
-      "project": "AI-4-Gyrotron: accelerating ECH technology delivery for nuclear fusion",
+      "id": "doe-fusion-challenge-smart-ai-update-2026-12-28",
+      "title": "Accelerating Delivery of Fusion Energy",
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/accelerating-delivery-fusion-energy",
+      "project": "SMART-AI for Scale-Up and Material Reliability Translation of Advanced Structural Alloys for Fusion Applications",
       "project_ids": [
-        "genesis-60bbd2502b9861322e5f"
+        "genesis-05b060e3444b74cf8ffe"
       ],
       "participants": [
-        "Princeton Plasma Physics Laboratory",
-        "Brookhaven National Laboratory",
-        "Sophelio LLC",
-        "Rice University",
-        "Naval Research Laboratory"
+        "Oak Ridge National Laboratory",
+        "Argonne National Laboratory",
+        "University of Tennessee, Knoxville",
+        "University of Wisconsin–Madison"
       ],
-      "summary": "DOE's December 28 challenge-page update profiles PPPL's AI-4-Gyrotron project, which plans to use DIII-D operating data to develop digital twins and AI-assisted operation of high-power plasma-heating devices. DOE describes a future need for 250–350 GHz gyrotrons compared with today's 170 GHz systems and outlines anomaly detection, forecasting and operating adjustment goals. No completed gyrotron result is claimed; previously reported accelerator AI progress is background.",
-      "what_changed": "New-to-archive dated DOE profile supplies DIII-D data source and frequency context for an existing award. Exact date these details were inserted is unverified.",
-      "significance": "Clarifies technical scope and data basis of a selected fusion heating project.",
-      "affiliation_evidence": "DOE lists AI-4-Gyrotron as a Genesis RFA awardee; PPPL award page and official project registry corroborate selection and participants.",
+      "summary": "DOE's December 28 challenge-page update details Oak Ridge's SMART-AI project for accelerating the qualification of fusion structural alloys using experimental data, computational models and microstructure information. The Phase I prototype will test whether AI can identify promising material states more effectively than random selection, with prediction of creep beyond 10,000 hours among its intended capabilities. These are research objectives, not completed qualification results.",
+      "what_changed": "New-to-archive dated DOE profile specifies a Phase I comparison benchmark and long-duration prediction objective; exact date these details were inserted is unverified.",
+      "significance": "Provides testable objectives for evaluating AI-assisted fusion materials development.",
+      "affiliation_evidence": "DOE lists SMART-AI under Genesis RFA project features; official project registry and ORNL project page corroborate the selection and scope.",
       "evidence_urls": [
-        "https://www.energy.gov/undersecretaryforscience/genesis-mission/enhancing-particle-accelerators-discovery",
-        "https://www.pppl.gov/genesis-mission-awards"
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/accelerating-delivery-fusion-energy",
+        "https://www.ornl.gov/project/ai-next-generation-fusion-materials-development",
+        "https://impact.ornl.gov/en/projects/smart-ai-for-scale-up-and-material-reliability-translation-of-adv-2/"
       ],
-      "deduplication_note": "No matching project title or challenge URL in archive and checked recent review files; earlier award and MOAT/Osprey coverage not duplicated.",
-      "official_source": "https://www.energy.gov/undersecretaryforscience/genesis-mission/enhancing-particle-accelerators-discovery",
-      "original_url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/enhancing-particle-accelerators-discovery"
+      "deduplication_note": "No matching project title or challenge URL in 119 archive records and checked recent review files. Earlier project descriptions are corroboration, not a new award.",
+      "official_source": "https://www.energy.gov/undersecretaryforscience/genesis-mission/accelerating-delivery-fusion-energy",
+      "original_url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/accelerating-delivery-fusion-energy"
     },
     {
       "id": "doe-genesis-ces-january9-sessions-2026-12-24",
