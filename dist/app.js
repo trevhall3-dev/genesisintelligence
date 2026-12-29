@@ -16,6 +16,12 @@ const isNewNewsItem=item=>{
  const age=Date.now()-timestamp;
  return age>=0&&age<48*60*60*1000;
 };
+// Keep the same one-sentence copy before and after the news feed loads.
+const archiveSummaries=new Map(
+ Array.from(document.querySelectorAll("#weeklyBriefings a[data-archive-summary], #weeklyBriefings .brief-archive a"),link=>[
+  link.pathname.replace(/\.html$/,""),link.dataset.archiveSummary||link.querySelector("p")?.textContent
+ ])
+);
 function renderWeeklyBriefings(){
  const target=$("weeklyBriefings");
  if(!target)return;
@@ -28,7 +34,10 @@ function renderWeeklyBriefings(){
   const issue=String(item.briefing_issue||(match?match[1]:"")).padStart(3,"0");
   const coverage=item.briefing_period||("Week of "+dateLabel(item.date));
   const teaser=item.briefing_teaser||item.summary||item.title||"Read the weekly intelligence briefing.";
-  return '<a class="weekly-issue" href="'+safeUrl(item.briefing_path||item.url)+'"'+(index===0?' aria-current="true"':'')+'><strong>Issue '+safe(issue)+' · '+safe(coverage)+'</strong>'+(index===0?'<p>'+safe(teaser)+'</p>':'')+'</a>';
+  const href=safeUrl(item.briefing_path||item.url);
+  const path=new URL(href,location.origin).pathname.replace(/\.html$/,"");
+  const summary=index===0?teaser:item.briefing_archive_summary||archiveSummaries.get(path)||teaser;
+  return '<a class="weekly-issue" href="'+href+'"'+(index===0?' aria-current="true"':'')+'><strong>Issue '+safe(issue)+' · '+safe(coverage)+'</strong><p>'+safe(summary)+'</p></a>';
  });
  target.innerHTML=links[0]+(links.length>1?'<details class="brief-archive"><summary>Previous briefs</summary>'+links.slice(1).join("")+'</details>':'');
 }
