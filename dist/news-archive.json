@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T12:35:56.178301+00:00",
-  "count": 122,
+  "updated_at": "2026-12-29T13:13:36.510Z",
+  "count": 123,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,29 @@
     }
   ],
   "items": [
+    {
+      "id": "weekly-genesis-intelligence-issue-008-2026-12-27",
+      "title": "Weekly Genesis Intelligence Briefing — Issue 008 (December 21–27, 2026)",
+      "summary": "Putting Super Intelligence to Work. PNNL automates a microscope, CLARA aims to free up research time, Idaho maps critical minerals and Los Alamos brings URSA to Genesis.",
+      "source": "Genesis Intel",
+      "url": "https://genesisintelhub.com/briefings/2026-12-27.html",
+      "source_published_at": "2026-12-29",
+      "gih_added_at": "2026-12-29T13:13:36.510Z",
+      "gih_added_date": "2026-12-29",
+      "date": "2026-12-29",
+      "group": "Partners",
+      "category": "Infrastructure",
+      "kind": "weekly-briefing",
+      "source_method": "editorial-synthesis-of-linked-original-sources",
+      "classification": "Independent editorial briefing",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "briefing_issue": "008",
+      "briefing_period": "December 21–27, 2026",
+      "briefing_teaser": "Putting Super Intelligence to Work. PNNL automates a microscope, CLARA aims to free up research time, Idaho maps critical minerals and Los Alamos brings URSA to Genesis.",
+      "briefing_path": "/briefings/2026-12-27"
+    },
     {
       "id": "doe-orbit-water-energy-profile-2026-12-28",
       "title": "DOE profiles ORNL’s ORBIT water-forecasting platform for Genesis",
