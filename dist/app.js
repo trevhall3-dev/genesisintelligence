@@ -22,14 +22,15 @@ function renderWeeklyBriefings(){
  // Every issue is selected from the approved Genesis News archive.
  const entries=state.news.filter(i=>i.kind==="briefing"||i.kind==="weekly-briefing"||i.briefing_issue)
    .sort((a,b)=>String(b.date||b.gih_added_date||"").localeCompare(String(a.date||a.gih_added_date||"")));
- if(!entries.length)return; // Preserve the static two-issue fallback if loading fails.
- target.innerHTML=entries.map((item,index)=>{
+ if(!entries.length)return; // Keep the static list if loading fails.
+ const links=entries.map((item,index)=>{
   const match=String(item.title||"").match(/Issue\s+(\d+)/i);
   const issue=String(item.briefing_issue||(match?match[1]:"")).padStart(3,"0");
   const coverage=item.briefing_period||("Week of "+dateLabel(item.date));
   const teaser=item.briefing_teaser||item.summary||item.title||"Read the weekly intelligence briefing.";
-  return '<a class="weekly-issue" href="'+safeUrl(item.briefing_path||item.url)+'"'+(index===0?' aria-current="true"':'')+'><strong>Issue '+safe(issue)+' · '+safe(coverage)+'</strong><p>'+safe(teaser)+'</p></a>';
- }).join("");
+  return '<a class="weekly-issue" href="'+safeUrl(item.briefing_path||item.url)+'"'+(index===0?' aria-current="true"':'')+'><strong>Issue '+safe(issue)+' · '+safe(coverage)+'</strong>'+(index===0?'<p>'+safe(teaser)+'</p>':'')+'</a>';
+ });
+ target.innerHTML=links[0]+(links.length>1?'<details class="brief-archive"><summary>Previous briefs</summary>'+links.slice(1).join("")+'</details>':'');
 }
 function applyEditorialNewsOrder(items){
  const ordered=[...items];
@@ -273,3 +274,27 @@ $("officeLogo").onclick=()=>{
 $("close").onclick=()=>$("dialog").close();
 render();renderSources();renderHealth();fetchAll();
 
+function setupTextSize(){
+ const down=$("smallerText"),up=$("largerText");
+ if(!down?.parentElement || !up)return;
+ const key="genesis.textSize";
+ let size=100;
+ try{
+  const saved=Number(localStorage.getItem(key));
+  if(saved>=80 && saved<=150 && saved%10===0)size=saved;
+ }catch{}
+ function applySize(delta){
+  size=Math.min(150,Math.max(80,size+delta));
+  document.documentElement.style.fontSize=size+"%";
+  down.disabled=size===80;
+  up.disabled=size===150;
+  if(delta){
+   try{localStorage.setItem(key,String(size))}catch{}
+  }
+ }
+ down.onclick=()=>applySize(-10);
+ up.onclick=()=>applySize(10);
+ applySize(0);
+ down.parentElement.hidden=false;
+}
+setupTextSize();
