@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T11:04:00Z",
-  "count": 121,
+  "updated_at": "2026-12-29T12:01:57Z",
+  "count": 122,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,57 @@
     }
   ],
   "items": [
+    {
+      "id": "doe-orbit-water-energy-profile-2026-12-28",
+      "title": "DOE profiles ORNL’s ORBIT water-forecasting platform for Genesis",
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/predicting-us-water-energy",
+      "official_source": "https://www.energy.gov/undersecretaryforscience/genesis-mission/predicting-us-water-energy",
+      "source": "U.S. Department of Energy",
+      "source_published_at": null,
+      "source_updated_at": "2026-12-28",
+      "source_date_basis": "DOE page last-updated date; original DOE publication date unverified. Corroborating ORNL article published April 22, 2026.",
+      "supporting_sources": [
+        {
+          "url": "https://www.ornl.gov/news/real-time-ai-based-water-intelligence-us-energy-systems/",
+          "source_published_at": "2026-04-22"
+        }
+      ],
+      "gih_added_at": "2026-12-29T12:01:57Z",
+      "gih_added_date": "2026-12-29",
+      "date": "2026-12-29",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve through refresh, imports and deduplication.",
+      "project": "ORBIT; Predicting U.S. Water for Energy",
+      "participants": [
+        "Oak Ridge National Laboratory",
+        "U.S. Department of Energy"
+      ],
+      "summary": "DOE profiles ORNL’s ORBIT platform for converting global weather forecasts into detailed water and environmental predictions, with applications in hydropower, flood response and grid reliability.",
+      "what_changed": "Newly identified coverage for GIH on DOE’s December 28 updated challenge page. ORNL described the underlying platform in April; a new deployment or benchmark is not established.",
+      "significance": "Connects scientific AI forecasting to operational water and energy planning.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-29T12:01:57Z",
+      "group": "DOE",
+      "kind": "discovery",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "National challenges"
+      ],
+      "project_ids": [],
+      "source_method": "editorially-verified-primary-source",
+      "affiliation_evidence": "DOE explicitly profiles ORBIT under Aligned Actions on its Genesis water-for-energy challenge page. ORNL’s April report names the same platform and challenge, corroborating identity independently of laboratory membership.",
+      "evidence_urls": [
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/predicting-us-water-energy",
+        "https://www.ornl.gov/news/real-time-ai-based-water-intelligence-us-energy-systems/"
+      ],
+      "deduplication_note": "Absent from 121 feed records and 127 review candidates; unrelated arXiv IT-operations benchmark named Orbit is not this platform.",
+      "editorial_note": "First GIH coverage of an established capability, not a newly announced research result. Source speed/accuracy claims lack benchmark methodology on these short pages and are not presented as independently validated results."
+    },
     {
       "source": "U.S. Department of Energy",
       "source_published_at": null,
