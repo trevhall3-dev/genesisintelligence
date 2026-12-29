@@ -1,0 +1,134 @@
+{
+  "run_date": "2026-12-29",
+  "qualifying_findings": [
+    {
+      "id": "doe-orbit-water-energy-profile-2026-12-28",
+      "title": "DOE profiles ORNL’s ORBIT water-forecasting platform for Genesis",
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/predicting-us-water-energy",
+      "official_source": "https://www.energy.gov/undersecretaryforscience/genesis-mission/predicting-us-water-energy",
+      "source": "U.S. Department of Energy",
+      "source_published_at": null,
+      "source_updated_at": "2026-12-28",
+      "source_date_basis": "DOE page last-updated date; original DOE publication date unverified. Corroborating ORNL article published April 22, 2026.",
+      "supporting_sources": [
+        {
+          "url": "https://www.ornl.gov/news/real-time-ai-based-water-intelligence-us-energy-systems/",
+          "source_published_at": "2026-04-22"
+        }
+      ],
+      "gih_added_at": "2026-12-29T12:01:57Z",
+      "gih_added_date": "2026-12-29",
+      "date": "2026-12-29",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve through refresh, imports and deduplication.",
+      "project": "ORBIT; Predicting U.S. Water for Energy",
+      "participants": [
+        "Oak Ridge National Laboratory",
+        "U.S. Department of Energy"
+      ],
+      "summary": "DOE profiles ORNL’s ORBIT platform for converting global weather forecasts into detailed water and environmental predictions, with applications in hydropower, flood response and grid reliability.",
+      "what_changed": "Newly identified coverage for GIH on DOE’s December 28 updated challenge page. ORNL described the underlying platform in April; a new deployment or benchmark is not established.",
+      "significance": "Connects scientific AI forecasting to operational water and energy planning.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-29T12:01:57Z",
+      "group": "DOE",
+      "kind": "discovery",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "National challenges"
+      ],
+      "project_ids": [],
+      "source_method": "editorially-verified-primary-source",
+      "affiliation_evidence": "DOE explicitly profiles ORBIT under Aligned Actions on its Genesis water-for-energy challenge page. ORNL’s April report names the same platform and challenge, corroborating identity independently of laboratory membership.",
+      "evidence_urls": [
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/predicting-us-water-energy",
+        "https://www.ornl.gov/news/real-time-ai-based-water-intelligence-us-energy-systems/"
+      ],
+      "deduplication_note": "Absent from 121 feed records and 127 review candidates; unrelated arXiv IT-operations benchmark named Orbit is not this platform.",
+      "editorial_note": "First GIH coverage of an established capability, not a newly announced research result. Source speed/accuracy claims lack benchmark methodology on these short pages and are not presented as independently validated results."
+    }
+  ],
+  "feed_additions": 1,
+  "review_additions": 0,
+  "comparison_counts": {
+    "feed_before": 121,
+    "feed_after": 122,
+    "review": 127
+  },
+  "verified_writes": [
+    {
+      "path": "dist/news-archive.json",
+      "commit": "3b261937496a96ad3b9754efefb60efa28c622b4",
+      "readback_verified": true
+    }
+  ],
+  "already_handled": [
+    {
+      "id": "doe-fusion-challenge-smart-ai-update-2026-12-28",
+      "decision": "Already added by earlier collector today; no duplicate."
+    },
+    {
+      "id": "doe-accelerators-challenge-ai4gyrotron-update-2026-12-28",
+      "decision": "Already added by earlier collector today; no duplicate."
+    }
+  ],
+  "reviewed_not_selected": [
+    {
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/unifying-physics-quarks-cosmos",
+      "classification": "confirmed Genesis",
+      "decision": "Current HAIDIS/TREASURE text also appears in indexed version marked November 16; no demonstrated substantive December 28 change."
+    },
+    {
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/scaling-biotechnology-revolution",
+      "classification": "confirmed Genesis",
+      "decision": "BacterAI description also appears in older indexed DOE content and autonomous-labs challenge; updated date alone not treated as new research."
+    },
+    {
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/delivering-nuclear-energy-faster-safer-cheaper",
+      "classification": "confirmed Genesis",
+      "decision": "Prometheus description repeats prior observed challenge/INL content; no fresh milestone established."
+    },
+    {
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/securing-americas-critical-minerals-supply",
+      "classification": "confirmed Genesis",
+      "decision": "GeoFinderAI and aligned laboratory descriptions repeat previously captured December 22 coverage."
+    },
+    {
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/reenvisioning-advanced-manufacturing-and-industrial",
+      "classification": "confirmed Genesis",
+      "decision": "COMB FLOW AI also described in previously observed autonomous-labs challenge. No independently established substantive change."
+    },
+    {
+      "url": "https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-AI-for-Lab-Operations-TN-37830/1446358200/",
+      "classification": "irrelevant",
+      "decision": "Routine vacancy; not a material research announcement."
+    }
+  ],
+  "date_verification": {
+    "top": "doe-orbit-water-energy-profile-2026-12-28",
+    "caption": "Added to Genesis Intel Dec 29, 2026 · Source updated Dec 28, 2026",
+    "boundary": "2026-12-28",
+    "stitch": [
+      {
+        "added": "2026-11-10",
+        "source": "2026-11-04"
+      }
+    ],
+    "legacy_missing_added_at": 33,
+    "existing_records_unchanged": true,
+    "live_dashboard": "Unverified; API inaccessible."
+  },
+  "coverage": "Recent official DOE and 17 laboratory domain searches; seven updated DOE challenge pages; independent ORNL production-site source for ORBIT; current feed and review queue comparison. Not exhaustive.",
+  "limitations": [
+    "Live website and database writes/deployment not verified.",
+    "33 legacy records lack added-at timestamps.",
+    "Existing renderer uses RELATED SCIENCE & SI rather than required GENESIS LINK NOT CONFIRMED. No new unconfirmed publication made.",
+    "Legacy original CES source-date provenance cleanup remains outstanding."
+  ],
+  "approval_preservation": "AIGM Lite approval unchanged; no repeat request."
+}
