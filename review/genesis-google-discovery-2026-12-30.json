@@ -1,0 +1,53 @@
+{
+  "run_date": "2026-12-30",
+  "feed_additions": 0,
+  "review_additions": 1,
+  "archive_count": 123,
+  "findings": [
+    {
+      "id": "south-korea-k-moonshot-ai-scientist-roadmap-2026-12-30",
+      "title": "Government to Develop Autonomous AI Scientist by 2035",
+      "source": "Chosun Ilbo",
+      "url": "https://www.chosun.com/english/industry-en/2026/12/30/HFRAN4CYFVFSNIUGY5ZWMZ4P7A/",
+      "original_url": "https://www.chosun.com/english/industry-en/2026/12/30/HFRAN4CYFVFSNIUGY5ZWMZ4P7A/",
+      "official_source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796076&pWiseMinistry=ministryNews&repCode=A00033&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+      "source_published_at": "2026-12-30",
+      "date": "2026-12-30",
+      "gih_added_date": "2026-12-30",
+      "date_basis": "Editorial review entry only; assign actual site-added date upon approved publication.",
+      "classification": "Genesis-related",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "RELATED SCIENCE & SI",
+      "group": "International",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "Infrastructure",
+        "National challenges"
+      ],
+      "kind": "discovery",
+      "decision": "Review",
+      "editorial_status": "held for review",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "source_method": "original publisher indexed article, official government press release index and independent corroboration",
+      "summary": "South Korea's Ministry of Science and ICT reportedly approved a K-Moonshot roadmap for autonomous scientific AI on December 30, targeting a shared science AI lab service in 2027, human-AI research collaboration by 2029, supervised autonomous experimentation by 2032 and end-to-end autonomous research under human responsibility by 2035. Initial demonstration areas include materials and chemistry, protein design, computational science and major research facilities. These are planned milestones, not achieved capabilities.",
+      "affiliation_evidence": "Separate South Korean national initiative; Newsis explicitly references the U.S. Genesis Mission as international context, but no DOE award, integration or formal partnership is established.",
+      "significance": "Comparable national scientific AI platform strategy and staged autonomy objectives.",
+      "editorial_note": "Official ministry release index confirms a roadmap document is listed, but direct retrieval of the release and detailed roadmap failed. Dates and objectives are corroborated by multiple independent outlets; hold for review, not publication.",
+      "deduplication_note": "No K-Moonshot match in 123 archive entries, 128 science-discovery review candidates or accessible December 25–29 review reports; consolidate all same-event coverage into one record.",
+      "evidence_urls": [
+        "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796076&pWiseMinistry=ministryNews&repCode=A00033&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+        "https://mbiz.heraldcorp.com/article/10984374",
+        "https://mobile.newsis.com/view/NISX20261230_0003929172",
+        "https://www.yna.co.kr/amp/view/AKR20261230115000017"
+      ]
+    }
+  ],
+  "limitations": [
+    "Primary ministry release and English article direct retrieval failed; indexed publisher text and multiple independent reports available.",
+    "Private D1 queue and live site not verified. No public archive changes."
+  ]
+}
