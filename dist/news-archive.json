@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T07:11:57.205859+00:00",
-  "count": 123,
+  "updated_at": "2026-12-30T12:03:56Z",
+  "count": 124,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,53 @@
     }
   ],
   "items": [
+    {
+      "gih_added_at": "2026-12-30T12:03:56Z",
+      "gih_added_date": "2026-12-30",
+      "date": "2026-12-30",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve on refresh, import, deduplication and queue promotion.",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "project_ids": [],
+      "id": "srnl-genesis-cleanup-projects-2026-11-21",
+      "title": "SRNL details Genesis projects for nuclear-waste treatment",
+      "url": "https://www.srnl.gov/matter_magazine/srnl-leans-into-genesis-mission/",
+      "official_source": "https://www.srnl.gov/matter_magazine/srnl-leans-into-genesis-mission/",
+      "source": "Savannah River National Laboratory",
+      "source_published_at": "2026-11-21",
+      "project": "VITA-SCALE; SCOPE; WASTECHAT; fusion lifecycle engineering",
+      "participants": [
+        "Savannah River National Laboratory",
+        "Oak Ridge National Laboratory",
+        "Pacific Northwest National Laboratory",
+        "NVIDIA",
+        "PrimaLabs",
+        "Vanderbilt University"
+      ],
+      "summary": "SRNL outlines VITA-SCALE’s modeling of full-scale waste vitrification, SCOPE’s prediction of liquid-waste treatment behavior, and contributions to WASTECHAT and fusion lifecycle engineering.",
+      "what_changed": "Previously uncollected November 21 laboratory feature adds project-lead and partner details to GIH; no new December award is claimed.",
+      "significance": "Shows how Genesis scientific models may reduce cleanup process risk and improve waste-treatment planning.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-30T12:03:56Z",
+      "group": "Labs",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "National challenges"
+      ],
+      "affiliation_evidence": "SRNL explicitly identifies these as funded Genesis projects. The existing official-roster registry separately identifies VITA-SCALE/Nathan Morgan, SCOPE/Thomas Danielson and PNNL-led WASTECHAT.",
+      "evidence_urls": [
+        "https://www.srnl.gov/matter_magazine/srnl-leans-into-genesis-mission/",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "deduplication_note": "No matching article/project coverage found in 123 feed records and 128 review candidates; retained as first GIH coverage of this official feature.",
+      "editorial_note": "Savings and operational benefits are projections, not demonstrated savings; no numerical savings claim reproduced."
+    },
     {
       "id": "weekly-genesis-intelligence-issue-008-2026-12-27",
       "title": "Weekly Genesis Intelligence Briefing — Issue 008 (December 21–27, 2026)",
