@@ -1,0 +1,154 @@
+{
+  "run_date": "2026-12-30",
+  "qualifying_findings": [
+    {
+      "gih_added_at": "2026-12-30T12:03:56Z",
+      "gih_added_date": "2026-12-30",
+      "date": "2026-12-30",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve on refresh, import, deduplication and queue promotion.",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "project_ids": [],
+      "id": "srnl-genesis-cleanup-projects-2026-11-21",
+      "title": "SRNL details Genesis projects for nuclear-waste treatment",
+      "url": "https://www.srnl.gov/matter_magazine/srnl-leans-into-genesis-mission/",
+      "official_source": "https://www.srnl.gov/matter_magazine/srnl-leans-into-genesis-mission/",
+      "source": "Savannah River National Laboratory",
+      "source_published_at": "2026-11-21",
+      "project": "VITA-SCALE; SCOPE; WASTECHAT; fusion lifecycle engineering",
+      "participants": [
+        "Savannah River National Laboratory",
+        "Oak Ridge National Laboratory",
+        "Pacific Northwest National Laboratory",
+        "NVIDIA",
+        "PrimaLabs",
+        "Vanderbilt University"
+      ],
+      "summary": "SRNL outlines VITA-SCALE’s modeling of full-scale waste vitrification, SCOPE’s prediction of liquid-waste treatment behavior, and contributions to WASTECHAT and fusion lifecycle engineering.",
+      "what_changed": "Previously uncollected November 21 laboratory feature adds project-lead and partner details to GIH; no new December award is claimed.",
+      "significance": "Shows how Genesis scientific models may reduce cleanup process risk and improve waste-treatment planning.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-30T12:03:56Z",
+      "group": "Labs",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "National challenges"
+      ],
+      "affiliation_evidence": "SRNL explicitly identifies these as funded Genesis projects. The existing official-roster registry separately identifies VITA-SCALE/Nathan Morgan, SCOPE/Thomas Danielson and PNNL-led WASTECHAT.",
+      "evidence_urls": [
+        "https://www.srnl.gov/matter_magazine/srnl-leans-into-genesis-mission/",
+        "https://www.energy.gov/documents/genesis-mission-rfa-awards-list"
+      ],
+      "deduplication_note": "No matching article/project coverage found in 123 feed records and 128 review candidates; retained as first GIH coverage of this official feature.",
+      "editorial_note": "Savings and operational benefits are projections, not demonstrated savings; no numerical savings claim reproduced."
+    },
+    {
+      "gih_added_at": "2026-12-30T12:03:56Z",
+      "gih_added_date": "2026-12-30",
+      "date": "2026-12-30",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve on refresh, import, deduplication and queue promotion.",
+      "kind": "discovery",
+      "source_method": "editorially-verified-primary-source",
+      "project_ids": [],
+      "id": "mitre-ornl-jicsa-launch-2026-10-22",
+      "title": "MITRE and ORNL launch joint computational and scientific-intelligence institute",
+      "url": "https://www.mitre.org/news-insights/news-release/mitre-oak-ridge-national-laboratory-accelerate-advanced-computation",
+      "official_source": "https://www.mitre.org/news-insights/news-release/mitre-oak-ridge-national-laboratory-accelerate-advanced-computation",
+      "source": "MITRE",
+      "source_published_at": "2026-10-22",
+      "project": "Joint Institute for Computational and Super Intelligence Advantage (JICSA)",
+      "participants": [
+        "MITRE",
+        "Oak Ridge National Laboratory"
+      ],
+      "summary": "The partners announce an institute for evaluating and deploying advanced computing, scientific-intelligence and quantum technologies, drawing on the Federal AI Sandbox and ORNL’s Lux system.",
+      "what_changed": "October launch newly identified through MITRE’s December 29 retrospective; no new launch or research result claimed.",
+      "significance": "Creates a joint laboratory partnership for benchmarking, assurance and transfer of advanced computing capabilities.",
+      "classification": "Genesis link not confirmed",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "GENESIS LINK NOT CONFIRMED",
+      "editorial_status": "pending user approval",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "group": "Partners",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "AI models"
+      ],
+      "affiliation_evidence": "The launch documents planned use of Lux, verified Genesis infrastructure, but does not establish that JICSA itself is a Genesis project. Targeted official DOE, ORNL and MITRE searches found no project-specific designation.",
+      "evidence_urls": [
+        "https://www.mitre.org/news-insights/news-release/mitre-oak-ridge-national-laboratory-accelerate-advanced-computation",
+        "https://www.mitre.org/news-insights/mitre-360/mitre-360-december-2026"
+      ],
+      "editorial_note": "Queue only. Use of Genesis infrastructure does not establish formal initiative affiliation."
+    }
+  ],
+  "feed_additions": 1,
+  "review_additions": 1,
+  "comparison_counts": {
+    "feed_before": 123,
+    "feed_after": 124,
+    "review_before": 128,
+    "review_after": 129
+  },
+  "verified_writes": [
+    {
+      "path": "dist/news-archive.json",
+      "commit": "84f357420468aa8dcfc7ee13efa0472569bdff2f",
+      "readback_verified": true
+    },
+    {
+      "path": "review/science-discoveries.json",
+      "commit": "81de64d98c30a91a4c630e577a2f4d235e536fe2",
+      "readback_verified": true
+    }
+  ],
+  "reviewed_not_selected": [
+    {
+      "url": "https://www.bnl.gov/newsroom/news.php?a=223321",
+      "classification": "irrelevant",
+      "decision": "December 28 C2QA retrospective concerns quantum hardware, networking and workforce. No project-specific Genesis affiliation or material new AI/SI result established; generic Brookhaven participation not used as evidence."
+    },
+    {
+      "url": "https://www.pppl.gov/news/2026/fusion-researchers-get-new-computing-platform-their-own",
+      "classification": "confirmed Genesis",
+      "decision": "Already retained as pppl-stellar-si-opening-2026-12-11; no new substantive change established."
+    },
+    {
+      "url": "https://www.mitre.org/news-insights/mitre-360/mitre-360-december-2026",
+      "classification": "Genesis link not confirmed",
+      "decision": "Institute mention repeats launch; original substantive launch queued, broad newsletter not separately added."
+    }
+  ],
+  "date_verification": {
+    "top": "srnl-genesis-cleanup-projects-2026-11-21",
+    "caption": "Added to Genesis Intel Dec 30, 2026 · Published Nov 21, 2026",
+    "boundary": "2026-12-29",
+    "stitch": [
+      {
+        "added": "2026-11-10",
+        "source": "2026-11-04"
+      }
+    ],
+    "legacy_missing_added_at": 33,
+    "existing_records_unchanged": true,
+    "live_dashboard": "Unverified; API inaccessible."
+  },
+  "coverage": "Recent official DOE and all 17 laboratory domain-group searches, supplemental searches, primary BNL/PPPL/SRNL/MITRE sources, official-roster-backed project records, current feed and review queue. Not exhaustive.",
+  "limitations": [
+    "Repository feed/queue writes verified; live website/database deployment not verified.",
+    "33 legacy records lack added-at timestamps.",
+    "Existing renderer uses RELATED SCIENCE & SI; task requires GENESIS LINK NOT CONFIRMED. New pending record stores exact required label and remains unpublished.",
+    "Legacy original CES provenance issue remains outstanding."
+  ],
+  "approval_preservation": "Sandia AIGM Lite remains approved; no repeat approval request.",
+  "backfill_disclosure": "Both selected articles predate this run. Their original publication dates are retained and no new December award or launch is claimed."
+}
