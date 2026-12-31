@@ -1,0 +1,106 @@
+{
+  "run_date": "2026-12-31",
+  "qualifying_findings": [
+    {
+      "id": "doe-prometheus-nuclear-profile-2026-12-28",
+      "title": "DOE profiles Prometheus goals for AI-assisted reactor deployment",
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/delivering-nuclear-energy-faster-safer-cheaper",
+      "official_source": "https://www.energy.gov/undersecretaryforscience/genesis-mission/delivering-nuclear-energy-faster-safer-cheaper",
+      "source": "U.S. Department of Energy",
+      "source_published_at": null,
+      "source_updated_at": "2026-12-28",
+      "source_date_basis": "DOE page last-updated date; original publication date and date of individual revisions unverified.",
+      "gih_added_at": "2026-12-31T12:04:49Z",
+      "gih_added_date": "2026-12-31",
+      "date": "2026-12-31",
+      "date_basis": "Actual first repository addition, America/New_York; immutable through refresh, imports, deduplication and edits.",
+      "project": "Prometheus: AI-Assisted Power Plant Design & Autonomous Operations",
+      "participants": [
+        "Idaho National Laboratory",
+        "Oak Ridge National Laboratory",
+        "Argonne National Laboratory",
+        "Sandia National Laboratories",
+        "North Carolina State University",
+        "Pennsylvania State University",
+        "University of Tennessee, Knoxville",
+        "University of Texas at Austin",
+        "AI for Nuclear Energy Consortium"
+      ],
+      "summary": "DOE profiles Prometheus’s use of AI agents and validated nuclear simulations across reactor development. The program targets tenfold faster design and licensing workflows and threefold faster manufacturing; these are goals, not demonstrated results.",
+      "what_changed": "New-to-GIH DOE project profile, last updated December 28, adds workflow and performance-target detail beyond existing Arco infrastructure and MARVEL milestone coverage. No new award or achieved acceleration claimed.",
+      "significance": "Clarifies how the Genesis nuclear challenge plans to connect scientific AI to reactor design, licensing and deployment.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-31T12:04:49Z",
+      "group": "DOE",
+      "kind": "discovery",
+      "category": "National challenges",
+      "categories": [
+        "National challenges",
+        "AI models"
+      ],
+      "project_ids": [],
+      "source_method": "editorially-verified-primary-source",
+      "affiliation_evidence": "DOE explicitly lists Prometheus under aligned Genesis actions on its nuclear challenge page. INL's dedicated Prometheus page independently identifies it as an effort within the DOE Genesis Mission and documents its participants.",
+      "evidence_urls": [
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/delivering-nuclear-energy-faster-safer-cheaper",
+        "https://inl.gov/super-intelligence/prometheus/"
+      ],
+      "deduplication_note": "Compared with 124 feed records and 130 review candidates. Existing Arco and MARVEL reports mention Prometheus but cover distinct infrastructure milestones; retained unchanged."
+    }
+  ],
+  "feed_additions": 1,
+  "review_additions": 0,
+  "comparison_counts": {
+    "feed_before": 124,
+    "feed_after": 125,
+    "review_candidates": 130
+  },
+  "verified_writes": [
+    {
+      "path": "dist/news-archive.json",
+      "commit": "5fe8f6dd0a13be27798ae3997a9f4987a573a87e",
+      "readback_verified": true
+    }
+  ],
+  "date_verification": {
+    "existing_records_unchanged": true,
+    "caption": "Added to Genesis Intel Dec 31, 2026 · Source updated Dec 28, 2026",
+    "top": "doe-prometheus-nuclear-profile-2026-12-28",
+    "midnight_boundary": "2026-12-30",
+    "stitch": [],
+    "legacy_missing_added_at": 33,
+    "renderer_sha": "f6c6a668cd3399be59d3d709190a2ff5906452d4",
+    "live_dashboard": "API inaccessible; runtime rendering and database deployment unverified."
+  },
+  "coverage": "Fresh DOE and all 17 laboratory domain-group searches using two search engines; official DOE and INL project documents; current archive, review queue and previous run audit. Search coverage is not exhaustive.",
+  "reviewed_not_selected": [
+    {
+      "url": "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform",
+      "classification": "confirmed Genesis",
+      "decision": "Already in feed as doe-gmp-rd-applications-open-2026-12-02; no substantive new update established."
+    },
+    {
+      "url": "https://www.energy.gov/undersecretaryforscience/articles/under-secretary-gils-letter-community-one-year",
+      "classification": "confirmed Genesis",
+      "decision": "Already retained; recrawl not a new article."
+    },
+    {
+      "url": "https://www.ornl.gov/education-workforce/",
+      "classification": "irrelevant",
+      "decision": "General workforce landing page; no new qualifying AI/SI research or Genesis announcement established."
+    }
+  ],
+  "limitations": [
+    "Live site and D1 update not verified; only repository write and current renderer date helpers verified.",
+    "33 legacy items lack first-added timestamps; no dates invented.",
+    "Renderer still maps unconfirmed items to RELATED SCIENCE & SI, differing from requested exact label; no UI changes made in this run.",
+    "Several collector sources report HTTP 403/404; supplemental official-domain web searches used."
+  ],
+  "approval_preservation": "AIGM Lite approval and JICSA pending status unchanged. Review queue not modified.",
+  "backfill_disclosure": "New-to-feed project profile; DOE source updated December 28, original publication date unverified. GIH added December 31."
+}
