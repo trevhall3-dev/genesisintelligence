@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T06:48:45.388484+00:00",
-  "count": 124,
+  "updated_at": "2026-12-31T12:04:49Z",
+  "count": 125,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
     {
@@ -127,6 +127,57 @@
     }
   ],
   "items": [
+    {
+      "id": "doe-prometheus-nuclear-profile-2026-12-28",
+      "title": "DOE profiles Prometheus goals for AI-assisted reactor deployment",
+      "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/delivering-nuclear-energy-faster-safer-cheaper",
+      "official_source": "https://www.energy.gov/undersecretaryforscience/genesis-mission/delivering-nuclear-energy-faster-safer-cheaper",
+      "source": "U.S. Department of Energy",
+      "source_published_at": null,
+      "source_updated_at": "2026-12-28",
+      "source_date_basis": "DOE page last-updated date; original publication date and date of individual revisions unverified.",
+      "gih_added_at": "2026-12-31T12:04:49Z",
+      "gih_added_date": "2026-12-31",
+      "date": "2026-12-31",
+      "date_basis": "Actual first repository addition, America/New_York; immutable through refresh, imports, deduplication and edits.",
+      "project": "Prometheus: AI-Assisted Power Plant Design & Autonomous Operations",
+      "participants": [
+        "Idaho National Laboratory",
+        "Oak Ridge National Laboratory",
+        "Argonne National Laboratory",
+        "Sandia National Laboratories",
+        "North Carolina State University",
+        "Pennsylvania State University",
+        "University of Tennessee, Knoxville",
+        "University of Texas at Austin",
+        "AI for Nuclear Energy Consortium"
+      ],
+      "summary": "DOE profiles Prometheus’s use of AI agents and validated nuclear simulations across reactor development. The program targets tenfold faster design and licensing workflows and threefold faster manufacturing; these are goals, not demonstrated results.",
+      "what_changed": "New-to-GIH DOE project profile, last updated December 28, adds workflow and performance-target detail beyond existing Arco infrastructure and MARVEL milestone coverage. No new award or achieved acceleration claimed.",
+      "significance": "Clarifies how the Genesis nuclear challenge plans to connect scientific AI to reactor design, licensing and deployment.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2026-12-31T12:04:49Z",
+      "group": "DOE",
+      "kind": "discovery",
+      "category": "National challenges",
+      "categories": [
+        "National challenges",
+        "AI models"
+      ],
+      "project_ids": [],
+      "source_method": "editorially-verified-primary-source",
+      "affiliation_evidence": "DOE explicitly lists Prometheus under aligned Genesis actions on its nuclear challenge page. INL's dedicated Prometheus page independently identifies it as an effort within the DOE Genesis Mission and documents its participants.",
+      "evidence_urls": [
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/delivering-nuclear-energy-faster-safer-cheaper",
+        "https://inl.gov/super-intelligence/prometheus/"
+      ],
+      "deduplication_note": "Compared with 124 feed records and 130 review candidates. Existing Arco and MARVEL reports mention Prometheus but cover distinct infrastructure milestones; retained unchanged."
+    },
     {
       "gih_added_at": "2026-12-30T12:03:56Z",
       "gih_added_date": "2026-12-30",
