@@ -1,0 +1,51 @@
+{
+  "run_date": "2027-01-01",
+  "feed_additions": 0,
+  "review_additions": 1,
+  "archive_count": 125,
+  "findings": [
+    {
+      "id": "mit-rl-superconducting-magnets-2026-12-31",
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "source": "MIT News",
+      "author": "Zach Winn",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "original_url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "source_published_at": "2026-12-31",
+      "date": "2027-01-01",
+      "gih_added_date": "2027-01-01",
+      "date_basis": "Repository editorial review entry only; no public site publication date assigned.",
+      "classification": "Genesis-related",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "RELATED SCIENCE & SI",
+      "group": "Universities",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "National challenges"
+      ],
+      "kind": "discovery",
+      "decision": "Review",
+      "editorial_status": "held for review",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "source_method": "Original university article and full author preprint",
+      "summary": "MIT researchers combined reinforcement learning with physics simulations to optimize microscopic defect arrangements in superconducting thin films. The computational study reported up to 15 times the critical current density of randomly initialized configurations, with potential applications in fusion magnets and particle accelerators. Physical validation of the optimized designs remains outstanding.",
+      "affiliation_evidence": "The October 25, 2025 preprint predates the Genesis launch and acknowledges DOE Basic Energy Sciences awards DE-SC0021940 and DE-SC0020148, NSF and MIT Energy Initiative support; no direct Genesis award or integration established.",
+      "significance": "Scientific AI method relevant to fusion energy and predictable materials design.",
+      "editorial_note": "New MIT reporting and reported Newton publication on December 31, 2026, not a newly performed experiment. Journal DOI could not be retrieved directly; preprint corroborates simulated results. Do not describe as a 15-fold improvement in physical magnet performance.",
+      "deduplication_note": "No matching record found in 125 archive items, 131 science-discovery candidates, or 11 accessible December 24–31 collector reports; syndicated coverage consolidated.",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2510.22424",
+        "https://arxiv.org/html/2510.22424v1",
+        "https://doi.org/10.1016/j.newton.2026.100788"
+      ]
+    }
+  ],
+  "limitations": [
+    "Journal DOI inaccessible directly; university report and author preprint inspected.",
+    "Private D1 queue and live site not verified; no public archive changes."
+  ]
+}
