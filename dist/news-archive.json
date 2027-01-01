@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:01:13Z",
+  "updated_at": "2027-01-01T12:56:40.379419+00:00",
   "count": 127,
   "method": "Publisher-direct Genesis Mission collection; project links are provisional, partnership claims never public",
   "sources": [
@@ -142,48 +142,6 @@
       "kind": "discovery",
       "project_ids": [],
       "source_method": "editorially-verified-primary-source",
-      "id": "doe-genesis-year-end-totals-2026-12-30",
-      "title": "DOE year-end report updates Genesis participation and data totals",
-      "url": "https://www.energy.gov/articles/2026-another-historic-year-unleashing-american-energy-dominance",
-      "official_source": "https://www.energy.gov/articles/2026-another-historic-year-unleashing-american-energy-dominance",
-      "source": "U.S. Department of Energy",
-      "source_published_at": "2026-12-30",
-      "project": "Genesis Mission; American Science and Security Platform",
-      "participants": [
-        "U.S. Department of Energy",
-        "DOE national laboratories",
-        "Participating federal agencies and institutions"
-      ],
-      "summary": "DOE’s year-end report describes 297 projects spanning 369 institutions, 33 national challenges and 20 federal agencies. It also reports 190 priority data repositories across 14 agencies. These are DOE-reported portfolio totals, not independently audited outcomes.",
-      "what_changed": "New-to-GIH year-end accounting adds participation and data-inventory detail beyond previous milestone reports.",
-      "significance": "Provides an updated official picture of mission scale.",
-      "affiliation_evidence": "The official DOE report explicitly attributes these totals to Genesis in its SI section.",
-      "evidence_urls": [
-        "https://www.energy.gov/articles/2026-another-historic-year-unleashing-american-energy-dominance"
-      ],
-      "group": "DOE",
-      "category": "Infrastructure",
-      "categories": [
-        "Infrastructure",
-        "Partnerships"
-      ],
-      "deduplication_note": "No matching article in 125 feed records or 131 review candidates; prior milestone coverage retained."
-    },
-    {
-      "gih_added_at": "2027-01-01T12:01:13Z",
-      "gih_added_date": "2027-01-01",
-      "date": "2027-01-01",
-      "date_basis": "Actual first repository addition; America/New_York. Preserve through refresh, imports, deduplication and edits.",
-      "classification": "confirmed Genesis",
-      "verified_genesis_affiliation": true,
-      "suggested_visible_label": "",
-      "editorial_status": "approved",
-      "publication_approved": true,
-      "feed_published": true,
-      "feed_published_at": "2027-01-01T12:01:13Z",
-      "kind": "discovery",
-      "project_ids": [],
-      "source_method": "editorially-verified-primary-source",
       "id": "ornl-adac20-genesis-program-2027-04",
       "title": "ORNL posts Genesis-themed ADAC symposium program for April",
       "url": "https://adac.ornl.gov/20th-adac-symposium-workshop-spring-2027/",
@@ -215,6 +173,48 @@
         "Infrastructure"
       ],
       "deduplication_note": "No ADAC event in current feed or review queue."
+    },
+    {
+      "gih_added_at": "2027-01-01T12:01:13Z",
+      "gih_added_date": "2027-01-01",
+      "date": "2027-01-01",
+      "date_basis": "Actual first repository addition; America/New_York. Preserve through refresh, imports, deduplication and edits.",
+      "classification": "confirmed Genesis",
+      "verified_genesis_affiliation": true,
+      "suggested_visible_label": "",
+      "editorial_status": "approved",
+      "publication_approved": true,
+      "feed_published": true,
+      "feed_published_at": "2027-01-01T12:01:13Z",
+      "kind": "discovery",
+      "project_ids": [],
+      "source_method": "editorially-verified-primary-source",
+      "id": "doe-genesis-year-end-totals-2026-12-30",
+      "title": "DOE year-end report updates Genesis participation and data totals",
+      "url": "https://www.energy.gov/articles/2026-another-historic-year-unleashing-american-energy-dominance",
+      "official_source": "https://www.energy.gov/articles/2026-another-historic-year-unleashing-american-energy-dominance",
+      "source": "U.S. Department of Energy",
+      "source_published_at": "2026-12-30",
+      "project": "Genesis Mission; American Science and Security Platform",
+      "participants": [
+        "U.S. Department of Energy",
+        "DOE national laboratories",
+        "Participating federal agencies and institutions"
+      ],
+      "summary": "DOE’s year-end report describes 297 projects spanning 369 institutions, 33 national challenges and 20 federal agencies. It also reports 190 priority data repositories across 14 agencies. These are DOE-reported portfolio totals, not independently audited outcomes.",
+      "what_changed": "New-to-GIH year-end accounting adds participation and data-inventory detail beyond previous milestone reports.",
+      "significance": "Provides an updated official picture of mission scale.",
+      "affiliation_evidence": "The official DOE report explicitly attributes these totals to Genesis in its SI section.",
+      "evidence_urls": [
+        "https://www.energy.gov/articles/2026-another-historic-year-unleashing-american-energy-dominance"
+      ],
+      "group": "DOE",
+      "category": "Infrastructure",
+      "categories": [
+        "Infrastructure",
+        "Partnerships"
+      ],
+      "deduplication_note": "No matching article in 125 feed records or 131 review candidates; prior milestone coverage retained."
     },
     {
       "id": "doe-prometheus-nuclear-profile-2026-12-28",
