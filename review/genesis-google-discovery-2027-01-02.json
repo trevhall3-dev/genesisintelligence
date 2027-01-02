@@ -1,0 +1,50 @@
+{
+  "run_date": "2027-01-02",
+  "feed_additions": 0,
+  "review_additions": 1,
+  "archive_count": 127,
+  "findings": [
+    {
+      "id": "umich-espirit-experimental-know-how-2026-12-30",
+      "title": "Self-evolving AI agents acquire and transfer experimental know-how",
+      "source": "arXiv — University of Michigan research team",
+      "author": "Kailu Zhou, Abdur-Raheem Al-Hallak et al.",
+      "url": "https://arxiv.org/abs/2612.48797",
+      "original_url": "https://arxiv.org/abs/2612.48797",
+      "source_published_at": "2026-12-30",
+      "date": "2027-01-02",
+      "gih_added_date": "2027-01-02",
+      "date_basis": "Repository editorial review entry only; no public site publication date assigned.",
+      "classification": "Genesis-related",
+      "verified_genesis_affiliation": false,
+      "suggested_visible_label": "RELATED SCIENCE & SI",
+      "group": "Universities",
+      "category": "AI models",
+      "categories": [
+        "AI models",
+        "National challenges"
+      ],
+      "kind": "discovery",
+      "decision": "Review",
+      "editorial_status": "held for review",
+      "review_status": "pending",
+      "publication_approved": false,
+      "feed_published": false,
+      "project_ids": [],
+      "source_method": "Original full author preprint; independent trade coverage",
+      "summary": "University of Michigan researchers report that their eSPIRIT agent framework transfers experimental experience between AI agents working on quantum optical receivers and photonic chips. On physical receiver hardware, the authors report a 29% lower error rate than the best conventional design, and agents using prior memory reached comparable errors in less than half the learning time of agents without it. The work is a preprint and has not been independently validated here.",
+      "affiliation_evidence": "The manuscript acknowledges NSF grants 2317471 and 2330310 and University of Michigan support; it contains no Genesis reference. No direct DOE Genesis funding, project affiliation or platform integration established.",
+      "significance": "Relevant to the Genesis autonomous laboratory and quantum research challenge areas, especially reproducible transfer of experimental workflows between instruments.",
+      "editorial_note": "Reported results on specific optical platforms, not a demonstrated general-purpose autonomous laboratory. Source is an unreviewed preprint dated December 30; secondary Quantum Zeitgeist coverage is dated December 31.",
+      "deduplication_note": "No matching record in 127 feed items, 132 science-discovery candidates, or 11 recent collector reports checked.",
+      "evidence_urls": [
+        "https://arxiv.org/html/2612.48797v1",
+        "https://quantumzeitgeist.com/ai-transfers-know-how-for-quantum-experiments/",
+        "https://www.energy.gov/undersecretaryforscience/genesis-mission/achieving-ai-driven-autonomous-laboratories"
+      ]
+    }
+  ],
+  "limitations": [
+    "Private D1 review queue and live deployment not verified; no public archive change."
+  ]
+}
